@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:21:23.528148+00:00",
+  "generated_at": "2026-11-28T19:32:39.267411+00:00",
   "source": "an_anilist",
   "matched_works": 48,
   "matches": [
@@ -514,21 +514,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "cb9d62c086be0384d40da2423",
-      "work_slug": "w-536a4b0a29",
-      "anilist_id": 128757,
-      "title_native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2026-07-07",
-      "broadcast_end": "2026-09-22",
-      "studio": "diomedéa",
-      "source_url": "https://anilist.co/anime/128757",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "cd51f5d991e269dcb4330d4d4",
       "work_slug": "w-e5c3d06d11",
       "anilist_id": 155419,
@@ -572,6 +557,21 @@
       "studio": "A-1 Pictures",
       "source_url": "https://anilist.co/anime/143270",
       "adaptation_source": "original"
+    },
+    {
+      "work_id": "cb9d62c086be0384d40da2423",
+      "work_slug": "w-536a4b0a29",
+      "anilist_id": 128757,
+      "title_native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2026-07-07",
+      "broadcast_end": "2026-09-22",
+      "studio": "diomedéa",
+      "source_url": "https://anilist.co/anime/128757",
+      "adaptation_source": "manga"
     },
     {
       "work_id": "ccf486b05bdf37a29a7514020",

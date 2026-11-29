@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T01:52:08.991612+00:00",
+  "generated_at": "2026-11-29T11:29:39.271963+00:00",
   "source": "an_anilist",
-  "matched_works": 48,
+  "matched_works": 49,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -691,6 +691,21 @@
       "broadcast_end": "2022-12-25",
       "studio": "CloverWorks",
       "source_url": "https://anilist.co/anime/130003",
+      "adaptation_source": "manga"
+    },
+    {
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "work_slug": "w-4238aac837",
+      "anilist_id": 1629,
+      "title_native": "デビルマンレディー",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 26,
+      "broadcast_start": "1998-10-10",
+      "broadcast_end": "1999-05-08",
+      "studio": "TMS Entertainment",
+      "source_url": "https://anilist.co/anime/1629",
       "adaptation_source": "manga"
     },
     {

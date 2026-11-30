@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-23T09:56:33.669854+00:00",
+  "generated_at": "2026-11-30T10:43:50.808543+00:00",
   "runner": "local_dev",
   "counts": {
     "yurihime": 40,
     "galette": 4,
-    "tongli_list": 24,
-    "tongli_details": 24,
-    "total_records": 68
+    "tongli_list": 0,
+    "tongli_details": 0,
+    "total_records": 44
   },
   "records": [
     {
@@ -22,7 +22,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119441+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047519+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -37,7 +37,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119497+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047558+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -52,7 +52,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119540+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047584+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -67,7 +67,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119580+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047607+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -82,7 +82,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119619+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047630+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -97,7 +97,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119656+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047653+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -112,7 +112,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119715+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047673+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -127,7 +127,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119760+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047697+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -142,7 +142,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119798+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047718+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -157,7 +157,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119833+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047737+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -172,7 +172,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119868+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047756+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -187,7 +187,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119909+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047796+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -202,7 +202,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119944+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047817+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -217,7 +217,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.119983+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047840+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -232,7 +232,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120019+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047861+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -247,7 +247,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120054+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047884+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -262,7 +262,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120089+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047903+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -277,7 +277,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120131+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047925+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -292,7 +292,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120171+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047945+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -307,7 +307,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120208+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047966+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -322,7 +322,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120249+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.047988+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -337,7 +337,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120289+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048008+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -352,7 +352,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120331+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048032+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -367,7 +367,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120368+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048051+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -382,7 +382,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120407+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048072+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -397,7 +397,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120445+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048095+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -412,7 +412,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120481+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048115+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -427,7 +427,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120514+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048134+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -442,7 +442,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120549+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048152+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -457,7 +457,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120582+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048171+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -472,7 +472,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120615+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048191+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -487,7 +487,7 @@
       "issue_title": "コミック百合姫2027年1月号",
       "issue_date": "2026-11-18",
       "source_url": "https://www.ichijinsha.co.jp/yurihime/",
-      "retrieved_at": "2026-11-23T09:55:39.120657+00:00"
+      "retrieved_at": "2026-11-30T10:43:29.048212+00:00"
     },
     {
       "source_id": "ja_yurihime",
@@ -651,678 +651,6 @@
       "issue_date": "2026-02-22",
       "issue_spec": "B5判／190ページ",
       "source_url": "https://galetteweb.com/archives/3190"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "共譜泡沫戀曲（首刷限定版）",
-      "authors_raw": "ゆあま",
-      "volume": 5,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379005A",
-      "bd": "BM0379005A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0379/BM0379005A/BM0379005A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "比戀情更蔚藍",
-      "authors_raw": "深海紺",
-      "volume": 2,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BG0089002",
-      "bd": "BG0089002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BG0089/BG0089002/BG0089002.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "Show Me Your Bust（首刷附錄版）",
-      "authors_raw": "Team Gaji",
-      "volume": 3,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=DU0001003A",
-      "bd": "DU0001003A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/DU0001/DU0001003A/DU0001003A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "江口同學家的純情夢魔",
-      "authors_raw": "工藤える",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=HA0165001",
-      "bd": "HA0165001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/HA0165/HA0165001/HA0165001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "一夜纏綿 百合合輯",
-      "authors_raw": "合輯",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0484001",
-      "bd": "BM0484001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0484/BM0484001/BM0484001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "不記得昨天的愛愛嗎？ 百合色色短篇集",
-      "authors_raw": "焼肉定食",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0488001",
-      "bd": "BM0488001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0488/BM0488001/BM0488001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "無法拒絕孤單女孩",
-      "authors_raw": "樫風",
-      "volume": 4,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0357004",
-      "bd": "BM0357004",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0357/BM0357004/BM0357004.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "羞於流露的表情",
-      "authors_raw": "FLOWERCHILD",
-      "volume": 2,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0458002",
-      "bd": "BM0458002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0458/BM0458002/BM0458002.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "極限OL和女大學生的〇〇故事",
-      "authors_raw": "小畠 泪",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=LD0289001",
-      "bd": "LD0289001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/LD0289/LD0289001/LD0289001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "獻給妳的施虐之愛",
-      "authors_raw": "ななつ藤",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0370001",
-      "bd": "VC0370001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/VC0370/VC0370001/VC0370001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "澈底馴服嘴硬不服輸美少女的百合情節",
-      "authors_raw": "倉崎茂呂子 (漫畫) ；未幡 (角色原案) ；三上弓怜 (原作)",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=JC1453001",
-      "bd": "JC1453001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/JC1453/JC1453001/JC1453001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "與妳相戀到生命盡頭",
-      "authors_raw": "あおのなち",
-      "volume": 9,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009",
-      "bd": "BM0317009",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009/BM0317009.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "與妳相戀到生命盡頭（首刷限定版）",
-      "authors_raw": "あおのなち",
-      "volume": 9,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009A",
-      "bd": "BM0317009A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009A/BM0317009A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "與妳相戀到生命盡頭（豪華首刷限定版）",
-      "authors_raw": "あおのなち",
-      "volume": 9,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009B",
-      "bd": "BM0317009B",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009B/BM0317009B.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "與妳相戀到生命盡頭 side stories",
-      "authors_raw": "あおのなち",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001",
-      "bd": "BM0487001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0487/BM0487001/BM0487001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "與妳相戀到生命盡頭 side stories（首刷限定版）",
-      "authors_raw": "あおのなち",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001A",
-      "bd": "BM0487001A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0487/BM0487001A/BM0487001A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "鼠尾草花束 下",
-      "authors_raw": "古賀由人 (漫画)／4kaえんぴつ (原作)",
-      "volume": 2,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0477002",
-      "bd": "BM0477002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0477/BM0477002/BM0477002.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "上伊那牡丹，醉姿如百合（首刷限定版）",
-      "authors_raw": "塀",
-      "volume": 3,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=AF0323003A",
-      "bd": "AF0323003A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/AF0323/AF0323003A/AF0323003A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "共譜泡沫戀曲（首刷限定版）",
-      "authors_raw": "ゆあま",
-      "volume": 4,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379004A",
-      "bd": "BM0379004A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0379/BM0379004A/BM0379004A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "#辣妹與辣妹的百合",
-      "authors_raw": "INOUE",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001",
-      "bd": "SC1178001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/SC1178/SC1178001/SC1178001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "#辣妹與辣妹的百合（首刷限定版）",
-      "authors_raw": "INOUE",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001A",
-      "bd": "SC1178001A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/SC1178/SC1178001A/SC1178001A.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "披著狼皮的羊公主",
-      "authors_raw": "ミト",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0358001",
-      "bd": "VC0358001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/VC0358/VC0358001/VC0358001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "雨夜之月",
-      "authors_raw": "くずしろ",
-      "volume": 4,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=KD1722004",
-      "bd": "KD1722004",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/KD1722/KD1722004/KD1722004.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume",
-      "title_zh_tw": "寫給妳的吶喊之歌",
-      "authors_raw": "樫風",
-      "volume": 1,
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0479001",
-      "bd": "BM0479001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0479/BM0479001/BM0479001.jpg",
-      "publisher_zh_tw": "東立出版社",
-      "series": "百合姬",
-      "source_url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0379005A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379005A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379005A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0379/BM0379005A/BM0379005A.jpg",
-      "title_ja": "君と綴るうたかた",
-      "volume_label": "第5集",
-      "translator": "方奕勝",
-      "release_date": "2026-11-20",
-      "isbn": "9786260286378",
-      "series": "百合姬",
-      "author": "ゆあま"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BG0089002",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BG0089002",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BG0089002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BG0089/BG0089002/BG0089002.jpg",
-      "title_ja": "恋より青く",
-      "volume_label": "第2集",
-      "translator": "虫。",
-      "release_date": "2026-11-16",
-      "isbn": "9786260253745",
-      "series": "百合姬",
-      "author": "深海紺"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "DU0001003A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=DU0001003A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=DU0001003A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/DU0001/DU0001003A/DU0001003A.jpg",
-      "title_ja": "Show",
-      "volume_label": "第3集",
-      "translator": "柳小比",
-      "release_date": "2026-11-13",
-      "isbn": "9786260283926",
-      "series": "百合姬",
-      "author": "Team"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "HA0165001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=HA0165001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=HA0165001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/HA0165/HA0165001/HA0165001.jpg",
-      "title_ja": "江口さんちの純情サキュバス",
-      "volume_label": "第1集",
-      "translator": "林均鎂",
-      "release_date": "2026-11-12",
-      "isbn": "9786260287351",
-      "series": "百合姬",
-      "author": "工藤える"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0484001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0484001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0484001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0484/BM0484001/BM0484001.jpg",
-      "title_ja": "ワンナイト百合アンソロジー",
-      "volume_label": "第1集",
-      "translator": "羅筱君",
-      "release_date": "2026-11-09",
-      "isbn": "9786260269630",
-      "series": "百合姬",
-      "author": "合輯"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0488001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0488001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0488001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0488/BM0488001/BM0488001.jpg",
-      "title_ja": "昨日シたのに覚えてないの？",
-      "volume_label": "第1集",
-      "translator": "江昱霖",
-      "release_date": "2026-11-09",
-      "isbn": "9786260287436",
-      "series": "百合姬",
-      "author": "焼肉定食"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0357004",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0357004",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0357004",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0357/BM0357004/BM0357004.jpg",
-      "title_ja": "ロンリーガールに逆らえない",
-      "volume_label": "第4集",
-      "translator": "翁蛉玲",
-      "release_date": "2026-11-05",
-      "isbn": "9786260268763",
-      "series": "百合姬",
-      "author": "樫風"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0458002",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0458002",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0458002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0458/BM0458002/BM0458002.jpg",
-      "title_ja": "映しちゃダメな顔",
-      "volume_label": "第2集",
-      "translator": "翁蛉玲",
-      "release_date": "2026-10-29",
-      "isbn": "9786260258993",
-      "series": "百合姬",
-      "author": "FLOWERCHILD"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "LD0289001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=LD0289001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=LD0289001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/LD0289/LD0289001/LD0289001.jpg",
-      "title_ja": "限界OLと女子大生が〇〇する話",
-      "volume_label": "第1集",
-      "translator": "虫。",
-      "release_date": "2026-10-21",
-      "isbn": "9786260228774",
-      "series": "百合姬",
-      "author": "小畠"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "VC0370001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0370001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0370001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/VC0370/VC0370001/VC0370001.jpg",
-      "title_ja": "貴女へささげるサディスティック",
-      "volume_label": "第1集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-19",
-      "isbn": "9786260281021",
-      "series": "百合姬",
-      "author": "ななつ藤"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "JC1453001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=JC1453001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=JC1453001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/JC1453/JC1453001/JC1453001.jpg",
-      "title_ja": "負けませんからと言い張る顔のいい女の子を、全力で屈服させる百合のお話",
-      "volume_label": "第1集",
-      "translator": "虫。",
-      "release_date": "2026-10-12",
-      "isbn": "9786260280628",
-      "series": "百合姬",
-      "author": "倉崎茂呂子"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0317009",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009/BM0317009.jpg",
-      "title_ja": "きみが死ぬまで恋をしたい",
-      "volume_label": "第9集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-02",
-      "isbn": "9786260284893",
-      "series": "百合姬",
-      "author": "あおのなち"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0317009A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009A/BM0317009A.jpg",
-      "title_ja": "きみが死ぬまで恋をしたい",
-      "volume_label": "第9集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-02",
-      "isbn": "9786260284909",
-      "series": "百合姬",
-      "author": "あおのなち"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0317009B",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009B",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009B",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0317/BM0317009B/BM0317009B.jpg",
-      "title_ja": "きみが死ぬまで恋をしたい",
-      "volume_label": "第9集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-02",
-      "isbn": "9786260284916",
-      "series": "百合姬",
-      "author": "あおのなち"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0487001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0487/BM0487001/BM0487001.jpg",
-      "title_ja": "きみが死ぬまで恋をしたい",
-      "volume_label": "第1集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-02",
-      "isbn": "9786260280574",
-      "series": "百合姬",
-      "author": "あおのなち"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0487001A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0487/BM0487001A/BM0487001A.jpg",
-      "title_ja": "きみが死ぬまで恋をしたい",
-      "volume_label": "第1集",
-      "translator": "蔡夢芳",
-      "release_date": "2026-10-02",
-      "isbn": "9786260281618",
-      "series": "百合姬",
-      "author": "あおのなち"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0477002",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0477002",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0477002",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0477/BM0477002/BM0477002.jpg",
-      "title_ja": "サルビアのブーケ",
-      "volume_label": "第2集",
-      "translator": "羅筱君",
-      "release_date": "2026-09-18",
-      "isbn": "9786260281168",
-      "series": "百合姬",
-      "author": "古賀由人"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "AF0323003A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=AF0323003A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=AF0323003A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/AF0323/AF0323003A/AF0323003A.jpg",
-      "title_ja": "上伊那ぼたん、酔へる姿は百合の花",
-      "volume_label": "第3集",
-      "translator": "杜信彰",
-      "release_date": "2026-09-10",
-      "isbn": "9786260280369",
-      "series": "百合姬",
-      "author": "塀"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0379004A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379004A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379004A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0379/BM0379004A/BM0379004A.jpg",
-      "title_ja": "君と綴るうたかた",
-      "volume_label": "第4集",
-      "translator": "方奕勝",
-      "release_date": "2026-08-14",
-      "isbn": "9786260280529",
-      "series": "百合姬",
-      "author": "ゆあま"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "SC1178001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/SC1178/SC1178001/SC1178001.jpg",
-      "title_ja": "#ギャルとギャルの百合",
-      "volume_label": "第1集",
-      "translator": "叢琳",
-      "release_date": "2026-07-20",
-      "isbn": "9786260274269",
-      "series": "百合姬",
-      "author": "INOUE"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "SC1178001A",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001A",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001A",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/SC1178/SC1178001A/SC1178001A.jpg",
-      "title_ja": "#ギャルとギャルの百合",
-      "volume_label": "第1集",
-      "translator": "叢琳",
-      "release_date": "2026-07-20",
-      "isbn": "9786260274276",
-      "series": "百合姬",
-      "author": "INOUE"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "VC0358001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0358001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0358001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/VC0358/VC0358001/VC0358001.jpg",
-      "title_ja": "狼の皮をかぶった羊姫",
-      "volume_label": "第1集",
-      "translator": "加奈",
-      "release_date": "2026-07-10",
-      "isbn": "9786260259723",
-      "series": "百合姬",
-      "author": "ミト"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "KD1722004",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=KD1722004",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=KD1722004",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/KD1722/KD1722004/KD1722004.jpg",
-      "title_ja": "雨夜の月",
-      "volume_label": "第4集",
-      "translator": "羅筱君",
-      "release_date": "2026-06-29",
-      "isbn": "9786260277932",
-      "series": "百合姬",
-      "author": "くずしろ"
-    },
-    {
-      "source_id": "tw_tongli",
-      "kind": "zh_tw_volume_detail",
-      "bd": "BM0479001",
-      "detail_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0479001",
-      "source_url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0479001",
-      "cover_url": "https://www.tongli.com.tw/ComicImages/Images/BM0479/BM0479001/BM0479001.jpg",
-      "title_ja": "キミが吠えるための歌を、",
-      "volume_label": "第1集",
-      "translator": "方奕勝",
-      "release_date": "2026-06-26",
-      "isbn": "9786260254995",
-      "series": "百合姬",
-      "author": "樫風"
     }
   ]
 }

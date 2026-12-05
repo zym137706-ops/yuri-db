@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:58:20.232147+00:00",
+  "generated_at": "2026-12-05T15:22:19.874898+00:00",
   "source": "an_anilist",
   "matched_works": 49,
   "matches": [
@@ -679,21 +679,6 @@
       "adaptation_source": "other"
     },
     {
-      "work_id": "c1131ca58863ea1f56d6a6e73",
-      "work_slug": "w-7be6c5a251",
-      "anilist_id": 130003,
-      "title_native": "ぼっち・ざ・ろっく！",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2022-10-09",
-      "broadcast_end": "2022-12-25",
-      "studio": "CloverWorks",
-      "source_url": "https://anilist.co/anime/130003",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "ccbfdb54e0e24c04c45524967",
       "work_slug": "w-4238aac837",
       "anilist_id": 1629,
@@ -737,6 +722,21 @@
       "studio": "LIDENFILMS",
       "source_url": "https://anilist.co/anime/116287",
       "adaptation_source": "other"
+    },
+    {
+      "work_id": "c1131ca58863ea1f56d6a6e73",
+      "work_slug": "w-7be6c5a251",
+      "anilist_id": 130003,
+      "title_native": "ぼっち・ざ・ろっく！",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2022-10-09",
+      "broadcast_end": "2022-12-25",
+      "studio": "CloverWorks",
+      "source_url": "https://anilist.co/anime/130003",
+      "adaptation_source": "manga"
     }
   ]
 }

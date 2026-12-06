@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:50:29.508589+00:00",
+  "generated_at": "2026-12-06T05:46:44.762978+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -110,21 +110,21 @@
     {
       "page": 18,
       "status": "ok",
-      "items": 44,
-      "total": 894
+      "items": 39,
+      "total": 889
     }
   ],
-  "raw_fetched": 894,
+  "raw_fetched": 889,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 171,
+    "low_rank": 170,
     "no_title": 0
   },
-  "total": 305,
+  "total": 301,
   "distribution": {
     "format": {
-      "tv": 181,
+      "tv": 177,
       "movie": 35,
       "ova": 28,
       "ona": 24,
@@ -134,18 +134,18 @@
       "other": 2
     },
     "adaptation_source": {
-      "manga": 116,
-      "original": 111,
-      "other": 31,
+      "manga": 117,
+      "original": 107,
+      "other": 30,
       "light_novel": 28,
       "game": 9,
       "unknown": 6,
       "visual_novel": 4
     },
     "status": {
-      "finished": 292,
+      "finished": 289,
       "announced": 10,
-      "airing": 3
+      "airing": 2
     }
   },
   "entries": [
@@ -1557,74 +1557,6 @@
       "source_url": "https://anilist.co/anime/6203",
       "related_work_id": "c405c782a379988b194c22c29",
       "related_work_slug": "w-405c782a37"
-    },
-    {
-      "id": "ac95867cf5c8bfd19b8da5521",
-      "slug": "himitsu-no-aipri-ring-hen",
-      "anilist_id": 184470,
-      "mal_id": 61092,
-      "title_ja": "ひみつのアイプリ リング編",
-      "title_romaji": "Himitsu no AiPri: Ring-hen",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "other",
-      "status": "finished",
-      "start_date": "2025-04-06",
-      "end_date": "2026-03-29",
-      "season": "spring",
-      "season_year": 2025,
-      "episode_count": 51,
-      "episode_duration_min": 24,
-      "studios": [
-        "OLM",
-        "Dongwoo Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "青空ひまり",
-          "voice_actor": "藤寺美徳"
-        },
-        {
-          "character": "星川みつき",
-          "voice_actor": "平塚紗依"
-        },
-        {
-          "character": "鈴風つむぎ",
-          "voice_actor": "久保ユリカ"
-        },
-        {
-          "character": "真実夜チィ",
-          "voice_actor": "大地葉"
-        },
-        {
-          "character": "リング・クローバー",
-          "voice_actor": "喜多村英梨"
-        },
-        {
-          "character": "五十嵐じゅりあ",
-          "voice_actor": "土屋李央"
-        },
-        {
-          "character": "六堂える",
-          "voice_actor": "川口莉奈"
-        },
-        {
-          "character": "七浦すばる",
-          "voice_actor": "小林竜之"
-        }
-      ],
-      "average_score": 63,
-      "popularity": 1131,
-      "yuri_tag_rank": 93,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184470-m2izEvBeO49C.jpg",
-      "cover_source_url": "https://anilist.co/anime/184470",
-      "source_url": "https://anilist.co/anime/184470",
-      "related_work_id": null,
-      "related_work_slug": null
     },
     {
       "id": "a880ad37588b3091b76f69812",
@@ -4424,61 +4356,6 @@
       "source_url": "https://anilist.co/anime/101371",
       "related_work_id": "cc0a9280da90de49e9ed25418",
       "related_work_slug": "w-c0a9280da9"
-    },
-    {
-      "id": "a375b843f01524733822a2a14",
-      "slug": "hirogaru-sky-precure",
-      "anilist_id": 157883,
-      "mal_id": 53716,
-      "title_ja": "ひろがるスカイ！プリキュア",
-      "title_romaji": "Hirogaru Sky! Precure",
-      "title_en": "Soaring Sky! Precure",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2023-02-05",
-      "end_date": "2024-01-28",
-      "season": "winter",
-      "season_year": 2023,
-      "episode_count": 50,
-      "episode_duration_min": 24,
-      "studios": [
-        "Toei Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "ソラ・ハレワタール",
-          "voice_actor": "関根明良"
-        },
-        {
-          "character": "虹ヶ丘ましろ",
-          "voice_actor": "加隈亜衣"
-        },
-        {
-          "character": "エルちゃん",
-          "voice_actor": "古賀葵"
-        },
-        {
-          "character": "夕凪ツバサ",
-          "voice_actor": "村瀬歩"
-        },
-        {
-          "character": "聖あげは",
-          "voice_actor": "七瀬彩夏"
-        }
-      ],
-      "average_score": 74,
-      "popularity": 7630,
-      "yuri_tag_rank": 80,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx157883-ib9fXLLjUy5m.png",
-      "cover_source_url": "https://anilist.co/anime/157883",
-      "source_url": "https://anilist.co/anime/157883",
-      "related_work_id": null,
-      "related_work_slug": null
     },
     {
       "id": "a83105aa8eb62e366df3fdfd9",
@@ -8592,57 +8469,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a32cafdc2c66cd1cf57fc26b3",
-      "slug": "meitantei-precure",
-      "anilist_id": 202957,
-      "mal_id": 63042,
-      "title_ja": "名探偵プリキュア！",
-      "title_romaji": "Meitantei Precure!",
-      "title_en": "Star Detective Precure!",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "airing",
-      "start_date": "2026-02-01",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2026,
-      "episode_count": 51,
-      "episode_duration_min": 24,
-      "studios": [
-        "Toei Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "明智あんな",
-          "voice_actor": "千賀光莉"
-        },
-        {
-          "character": "小林みくる",
-          "voice_actor": "本渡楓"
-        },
-        {
-          "character": "帆羽くれあ",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "森亜るるか",
-          "voice_actor": "東山奈央"
-        }
-      ],
-      "average_score": 76,
-      "popularity": 7130,
-      "yuri_tag_rank": 74,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
-      "cover_source_url": "https://anilist.co/anime/202957",
-      "source_url": "https://anilist.co/anime/202957",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ac45b883a70e136d06e177822",
       "slug": "hoshikuzu-telepath",
       "anilist_id": 155419,
@@ -11875,6 +11701,49 @@
       "related_work_slug": null
     },
     {
+      "id": "adc1cd234b4d03456403a558a",
+      "slug": "loveless",
+      "anilist_id": 149,
+      "mal_id": 149,
+      "title_ja": "LOVELESS",
+      "title_romaji": "LOVELESS",
+      "title_en": "Loveless",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2005-04-07",
+      "end_date": "2005-06-30",
+      "season": "spring",
+      "season_year": 2005,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "main_cast": [
+        {
+          "character": "青柳立夏",
+          "voice_actor": "皆川純子"
+        },
+        {
+          "character": "我妻草灯",
+          "voice_actor": "小西克幸"
+        }
+      ],
+      "average_score": 58,
+      "popularity": 17591,
+      "yuri_tag_rank": 60,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx149-6QGLHgJc8gum.png",
+      "cover_source_url": "https://anilist.co/anime/149",
+      "source_url": "https://anilist.co/anime/149",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a52188ad22487bae94a16c004",
       "slug": "r-o-d-read-or-die",
       "anilist_id": 208,
@@ -12255,57 +12124,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx123330-AU2jllC75uSE.png",
       "cover_source_url": "https://anilist.co/anime/123330",
       "source_url": "https://anilist.co/anime/123330",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a40e00a083e16c0c2e0860d93",
-      "slug": "wonderful-precure",
-      "anilist_id": 171030,
-      "mal_id": 57390,
-      "title_ja": "わんだふるぷりきゅあ！",
-      "title_romaji": "Wonderful Precure!",
-      "title_en": "Wonderful Precure!",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2024-02-04",
-      "end_date": "2025-01-26",
-      "season": "winter",
-      "season_year": 2024,
-      "episode_count": 50,
-      "episode_duration_min": 24,
-      "studios": [
-        "Toei Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "犬飼こむぎ",
-          "voice_actor": "長縄まりあ"
-        },
-        {
-          "character": "犬飼いろは",
-          "voice_actor": "種﨑敦美"
-        },
-        {
-          "character": "猫屋敷ユキ",
-          "voice_actor": "松田颯水"
-        },
-        {
-          "character": "猫屋敷まゆ",
-          "voice_actor": "上田麗奈"
-        }
-      ],
-      "average_score": 76,
-      "popularity": 5974,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171030-U7zjkqv8pQFq.jpg",
-      "cover_source_url": "https://anilist.co/anime/171030",
-      "source_url": "https://anilist.co/anime/171030",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15172,61 +14990,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195240-hKcmllV6YHQT.jpg",
       "cover_source_url": "https://anilist.co/anime/195240",
       "source_url": "https://anilist.co/anime/195240",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a4c8a04844bbec0be06830d09",
-      "slug": "kimi-to-idol-precure",
-      "anilist_id": 185073,
-      "mal_id": 60407,
-      "title_ja": "キミとアイドルプリキュア♪",
-      "title_romaji": "Kimi to Idol Precure♪",
-      "title_en": "You and Idol Precure ♪",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2025-02-02",
-      "end_date": "2026-01-25",
-      "season": "winter",
-      "season_year": 2025,
-      "episode_count": 49,
-      "episode_duration_min": 24,
-      "studios": [
-        "Toei Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "咲良うた",
-          "voice_actor": "松岡美里"
-        },
-        {
-          "character": "蒼風なな",
-          "voice_actor": "髙橋ミナミ"
-        },
-        {
-          "character": "紫雨こころ",
-          "voice_actor": "高森奈津美"
-        },
-        {
-          "character": "プリルン",
-          "voice_actor": "南條愛乃"
-        },
-        {
-          "character": "メロロン",
-          "voice_actor": "花井美春"
-        }
-      ],
-      "average_score": 66,
-      "popularity": 5083,
-      "yuri_tag_rank": 56,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185073-m4QzzXcEqmvb.png",
-      "cover_source_url": "https://anilist.co/anime/185073",
-      "source_url": "https://anilist.co/anime/185073",
       "related_work_id": null,
       "related_work_slug": null
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:14:05.388260+00:00",
+  "generated_at": "2026-12-06T23:54:56.983848+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -3532,53 +3532,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a668e7f3e066613940bcf07d3",
-      "slug": "yuyushiki",
-      "anilist_id": 15911,
-      "mal_id": 15911,
-      "title_ja": "ゆゆ式",
-      "title_romaji": "Yuyushiki",
-      "title_en": "Yuyushiki",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2013-04-10",
-      "end_date": "2013-06-26",
-      "season": "spring",
-      "season_year": 2013,
-      "episode_count": 12,
-      "episode_duration_min": 23,
-      "studios": [
-        "Kinema Citrus"
-      ],
-      "main_cast": [
-        {
-          "character": "野々原ゆずこ",
-          "voice_actor": "大久保瑠美"
-        },
-        {
-          "character": "櫟井唯",
-          "voice_actor": "津田美波"
-        },
-        {
-          "character": "日向縁",
-          "voice_actor": "種田梨沙"
-        }
-      ],
-      "average_score": 72,
-      "popularity": 35278,
-      "yuri_tag_rank": 83,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15911-eS0Q6p7vBd0i.jpg",
-      "cover_source_url": "https://anilist.co/anime/15911",
-      "source_url": "https://anilist.co/anime/15911",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "a3887a64db8fa5c984a0c4b53",
       "slug": "yuru-yuri",
       "anilist_id": 10495,
@@ -5893,6 +5846,69 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16419-rWEwkEDnKYQ0.jpg",
       "cover_source_url": "https://anilist.co/anime/16419",
       "source_url": "https://anilist.co/anime/16419",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "ac69370c24853f43c0d83dc75",
+      "slug": "high-school-fleet",
+      "anilist_id": 21316,
+      "mal_id": 31500,
+      "title_ja": "ハイスクール・フリート",
+      "title_romaji": "High School Fleet",
+      "title_en": "High School Fleet",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2016-04-10",
+      "end_date": "2016-06-26",
+      "season": "spring",
+      "season_year": 2016,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Production IMS"
+      ],
+      "main_cast": [
+        {
+          "character": "岬明乃",
+          "voice_actor": "夏川椎菜"
+        },
+        {
+          "character": "宗谷ましろ",
+          "voice_actor": "Lynn"
+        },
+        {
+          "character": "立石志摩",
+          "voice_actor": "古木のぞみ"
+        },
+        {
+          "character": "西崎芽依",
+          "voice_actor": "種﨑敦美"
+        },
+        {
+          "character": "納沙幸子",
+          "voice_actor": "黒瀬ゆうこ"
+        },
+        {
+          "character": "知床鈴",
+          "voice_actor": "久保ユリカ"
+        },
+        {
+          "character": "ヴィルヘルミーナ・ブラウンシュヴァイク・インゲノール・フリーデブルク",
+          "voice_actor": "五十嵐裕美"
+        }
+      ],
+      "average_score": 70,
+      "popularity": 32290,
+      "yuri_tag_rank": 79,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21316-pqjWmGuDRxwL.jpg",
+      "cover_source_url": "https://anilist.co/anime/21316",
+      "source_url": "https://anilist.co/anime/21316",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -8370,6 +8386,53 @@
       "related_work_slug": null
     },
     {
+      "id": "a668e7f3e066613940bcf07d3",
+      "slug": "yuyushiki",
+      "anilist_id": 15911,
+      "mal_id": 15911,
+      "title_ja": "ゆゆ式",
+      "title_romaji": "Yuyushiki",
+      "title_en": "Yuyushiki",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2013-04-10",
+      "end_date": "2013-06-26",
+      "season": "spring",
+      "season_year": 2013,
+      "episode_count": 12,
+      "episode_duration_min": 23,
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "main_cast": [
+        {
+          "character": "野々原ゆずこ",
+          "voice_actor": "大久保瑠美"
+        },
+        {
+          "character": "櫟井唯",
+          "voice_actor": "津田美波"
+        },
+        {
+          "character": "日向縁",
+          "voice_actor": "種田梨沙"
+        }
+      ],
+      "average_score": 72,
+      "popularity": 35278,
+      "yuri_tag_rank": 74,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15911-eS0Q6p7vBd0i.jpg",
+      "cover_source_url": "https://anilist.co/anime/15911",
+      "source_url": "https://anilist.co/anime/15911",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "afd0d38c6168e7a7571c64a08",
       "slug": "assault-lily-fruits",
       "anilist_id": 128703,
@@ -9835,49 +9898,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a8fc914d1a0de50f42e2d27dd",
-      "slug": "machikado-mazoku",
-      "anilist_id": 107490,
-      "mal_id": 39071,
-      "title_ja": "まちカドまぞく",
-      "title_romaji": "Machikado Mazoku",
-      "title_en": "The Demon Girl Next Door",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2019-07-12",
-      "end_date": "2019-09-27",
-      "season": "summer",
-      "season_year": 2019,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "J.C.STAFF"
-      ],
-      "main_cast": [
-        {
-          "character": "千代田桃",
-          "voice_actor": "鬼頭明里"
-        },
-        {
-          "character": "吉田優子",
-          "voice_actor": "小原好美"
-        }
-      ],
-      "average_score": 75,
-      "popularity": 66438,
-      "yuri_tag_rank": 68,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx107490-OaUP9KSAJQt9.png",
-      "cover_source_url": "https://anilist.co/anime/107490",
-      "source_url": "https://anilist.co/anime/107490",
-      "related_work_id": "c4a1fc3c24b21d6ef397db188",
-      "related_work_slug": "w-4a1fc3c24b"
-    },
-    {
       "id": "a0abf2ce5209f61e2ea94387f",
       "slug": "ange-vierge",
       "anilist_id": 21439,
@@ -10871,6 +10891,49 @@
       "source_url": "https://anilist.co/anime/165253",
       "related_work_id": null,
       "related_work_slug": null
+    },
+    {
+      "id": "a8fc914d1a0de50f42e2d27dd",
+      "slug": "machikado-mazoku",
+      "anilist_id": 107490,
+      "mal_id": 39071,
+      "title_ja": "まちカドまぞく",
+      "title_romaji": "Machikado Mazoku",
+      "title_en": "The Demon Girl Next Door",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2019-07-12",
+      "end_date": "2019-09-27",
+      "season": "summer",
+      "season_year": 2019,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "main_cast": [
+        {
+          "character": "千代田桃",
+          "voice_actor": "鬼頭明里"
+        },
+        {
+          "character": "吉田優子",
+          "voice_actor": "小原好美"
+        }
+      ],
+      "average_score": 75,
+      "popularity": 66438,
+      "yuri_tag_rank": 65,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx107490-OaUP9KSAJQt9.png",
+      "cover_source_url": "https://anilist.co/anime/107490",
+      "source_url": "https://anilist.co/anime/107490",
+      "related_work_id": "c4a1fc3c24b21d6ef397db188",
+      "related_work_slug": "w-4a1fc3c24b"
     },
     {
       "id": "a40862fa054ffa15bbfb63aef",
@@ -12085,49 +12148,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a91dc3e7cec8dff23416f401e",
-      "slug": "machikado-mazoku-2-choume",
-      "anilist_id": 123330,
-      "mal_id": 42745,
-      "title_ja": "まちカドまぞく 2丁目",
-      "title_romaji": "Machikado Mazoku: 2-Choume",
-      "title_en": "The Demon Girl Next Door Season 2",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2022-04-08",
-      "end_date": "2022-07-01",
-      "season": "spring",
-      "season_year": 2022,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "J.C.STAFF"
-      ],
-      "main_cast": [
-        {
-          "character": "千代田桃",
-          "voice_actor": "鬼頭明里"
-        },
-        {
-          "character": "吉田優子",
-          "voice_actor": "小原好美"
-        }
-      ],
-      "average_score": 78,
-      "popularity": 29121,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx123330-AU2jllC75uSE.png",
-      "cover_source_url": "https://anilist.co/anime/123330",
-      "source_url": "https://anilist.co/anime/123330",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ada26fea00f1335eb843aacbb",
       "slug": "ace-wo-nerae",
       "anilist_id": 311,
@@ -12678,69 +12698,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx1002-W7vQj8WSzAxf.jpg",
       "cover_source_url": "https://anilist.co/anime/1002",
       "source_url": "https://anilist.co/anime/1002",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "ac69370c24853f43c0d83dc75",
-      "slug": "high-school-fleet",
-      "anilist_id": 21316,
-      "mal_id": 31500,
-      "title_ja": "ハイスクール・フリート",
-      "title_romaji": "High School Fleet",
-      "title_en": "High School Fleet",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2016-04-10",
-      "end_date": "2016-06-26",
-      "season": "spring",
-      "season_year": 2016,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Production IMS"
-      ],
-      "main_cast": [
-        {
-          "character": "岬明乃",
-          "voice_actor": "夏川椎菜"
-        },
-        {
-          "character": "宗谷ましろ",
-          "voice_actor": "Lynn"
-        },
-        {
-          "character": "立石志摩",
-          "voice_actor": "古木のぞみ"
-        },
-        {
-          "character": "西崎芽依",
-          "voice_actor": "種﨑敦美"
-        },
-        {
-          "character": "納沙幸子",
-          "voice_actor": "黒瀬ゆうこ"
-        },
-        {
-          "character": "知床鈴",
-          "voice_actor": "久保ユリカ"
-        },
-        {
-          "character": "ヴィルヘルミーナ・ブラウンシュヴァイク・インゲノール・フリーデブルク",
-          "voice_actor": "五十嵐裕美"
-        }
-      ],
-      "average_score": 70,
-      "popularity": 32290,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21316-pqjWmGuDRxwL.jpg",
-      "cover_source_url": "https://anilist.co/anime/21316",
-      "source_url": "https://anilist.co/anime/21316",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -14492,57 +14449,6 @@
       "related_work_slug": null
     },
     {
-      "id": "afb9c7a0229ba25fa40a1e023",
-      "slug": "bocchi-the-rock",
-      "anilist_id": 130003,
-      "mal_id": 47917,
-      "title_ja": "ぼっち・ざ・ろっく！",
-      "title_romaji": "Bocchi the Rock!",
-      "title_en": "BOCCHI THE ROCK!",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2022-10-09",
-      "end_date": "2022-12-25",
-      "season": "fall",
-      "season_year": 2022,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "伊地知虹夏",
-          "voice_actor": "鈴代紗弓"
-        },
-        {
-          "character": "後藤ひとり",
-          "voice_actor": "青山吉能"
-        },
-        {
-          "character": "山田リョウ",
-          "voice_actor": "水野朔"
-        },
-        {
-          "character": "喜多郁代",
-          "voice_actor": "長谷川育美"
-        }
-      ],
-      "average_score": 87,
-      "popularity": 276758,
-      "yuri_tag_rank": 58,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130003-HTDmeL4RGeJ4.png",
-      "cover_source_url": "https://anilist.co/anime/130003",
-      "source_url": "https://anilist.co/anime/130003",
-      "related_work_id": "c1131ca58863ea1f56d6a6e73",
-      "related_work_slug": "w-7be6c5a251"
-    },
-    {
       "id": "ac884b2588141728796bcac1c",
       "slug": "miru-tights",
       "anilist_id": 106967,
@@ -14898,6 +14804,57 @@
       "source_url": "https://anilist.co/anime/196356",
       "related_work_id": null,
       "related_work_slug": null
+    },
+    {
+      "id": "afb9c7a0229ba25fa40a1e023",
+      "slug": "bocchi-the-rock",
+      "anilist_id": 130003,
+      "mal_id": 47917,
+      "title_ja": "ぼっち・ざ・ろっく！",
+      "title_romaji": "Bocchi the Rock!",
+      "title_en": "BOCCHI THE ROCK!",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2022-10-09",
+      "end_date": "2022-12-25",
+      "season": "fall",
+      "season_year": 2022,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "伊地知虹夏",
+          "voice_actor": "鈴代紗弓"
+        },
+        {
+          "character": "後藤ひとり",
+          "voice_actor": "青山吉能"
+        },
+        {
+          "character": "山田リョウ",
+          "voice_actor": "水野朔"
+        },
+        {
+          "character": "喜多郁代",
+          "voice_actor": "長谷川育美"
+        }
+      ],
+      "average_score": 87,
+      "popularity": 276758,
+      "yuri_tag_rank": 56,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130003-HTDmeL4RGeJ4.png",
+      "cover_source_url": "https://anilist.co/anime/130003",
+      "source_url": "https://anilist.co/anime/130003",
+      "related_work_id": "c1131ca58863ea1f56d6a6e73",
+      "related_work_slug": "w-7be6c5a251"
     },
     {
       "id": "abe74274ba87e6cdd0271fdaa",
@@ -15335,6 +15292,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/667.jpg",
       "cover_source_url": "https://anilist.co/anime/667",
       "source_url": "https://anilist.co/anime/667",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a91dc3e7cec8dff23416f401e",
+      "slug": "machikado-mazoku-2-choume",
+      "anilist_id": 123330,
+      "mal_id": 42745,
+      "title_ja": "まちカドまぞく 2丁目",
+      "title_romaji": "Machikado Mazoku: 2-Choume",
+      "title_en": "The Demon Girl Next Door Season 2",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2022-04-08",
+      "end_date": "2022-07-01",
+      "season": "spring",
+      "season_year": 2022,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "main_cast": [
+        {
+          "character": "千代田桃",
+          "voice_actor": "鬼頭明里"
+        },
+        {
+          "character": "吉田優子",
+          "voice_actor": "小原好美"
+        }
+      ],
+      "average_score": 78,
+      "popularity": 29121,
+      "yuri_tag_rank": 55,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx123330-AU2jllC75uSE.png",
+      "cover_source_url": "https://anilist.co/anime/123330",
+      "source_url": "https://anilist.co/anime/123330",
       "related_work_id": null,
       "related_work_slug": null
     },

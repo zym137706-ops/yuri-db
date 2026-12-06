@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:14:05.399667+00:00",
+  "generated_at": "2026-12-06T23:54:56.992828+00:00",
   "source": "an_anilist",
   "matched_works": 49,
   "matches": [
@@ -619,21 +619,6 @@
       "adaptation_source": "light_novel"
     },
     {
-      "work_id": "c4a1fc3c24b21d6ef397db188",
-      "work_slug": "w-4a1fc3c24b",
-      "anilist_id": 107490,
-      "title_native": "まちカドまぞく",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2019-07-12",
-      "broadcast_end": "2019-09-27",
-      "studio": "J.C.STAFF",
-      "source_url": "https://anilist.co/anime/107490",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "c10b01b62b63b316e0e403703",
       "work_slug": "w-10b01b62b6",
       "anilist_id": 101351,
@@ -677,6 +662,21 @@
       "studio": "A-1 Pictures",
       "source_url": "https://anilist.co/anime/13125",
       "adaptation_source": "other"
+    },
+    {
+      "work_id": "c4a1fc3c24b21d6ef397db188",
+      "work_slug": "w-4a1fc3c24b",
+      "anilist_id": 107490,
+      "title_native": "まちカドまぞく",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2019-07-12",
+      "broadcast_end": "2019-09-27",
+      "studio": "J.C.STAFF",
+      "source_url": "https://anilist.co/anime/107490",
+      "adaptation_source": "manga"
     },
     {
       "work_id": "ccbfdb54e0e24c04c45524967",

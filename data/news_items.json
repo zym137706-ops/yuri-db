@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:08:06.232641+00:00",
+  "generated_at": "2026-12-07T22:28:21.272266+00:00",
   "since_days": 7,
   "keywords": [
     "百合",
@@ -10,7 +10,19 @@
     "yuri",
     "gl"
   ],
-  "count": 0,
+  "count": 1,
   "anime_announcement_candidates": 0,
-  "items": []
+  "items": [
+    {
+      "source_id": "ln_web_action_prtimes",
+      "source_label": "PR TIMES",
+      "feed_kind": "press_release",
+      "title": "乾燥でゆらぎやすい冬肌を、オイルとセラミドで守る。2種のモリンガオイル×天然ヒト型セラミド配合「デュアルモリンガ バリアオイルセラム」。2026年12月21日（月）数量限定発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000085.000032421.html",
+      "published_at": null,
+      "is_anime_announcement": false,
+      "retrieved_at": "2026-12-07T22:28:21.270989+00:00",
+      "feed_url": "https://prtimes.jp/index.rdf"
+    }
+  ]
 }

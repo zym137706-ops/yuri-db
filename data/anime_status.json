@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:09:06.347675+00:00",
+  "generated_at": "2026-12-07T22:29:21.969094+00:00",
   "source": "an_anilist",
   "matched_works": 49,
   "matches": [
@@ -514,6 +514,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c10b01b62b63b316e0e403703",
+      "work_slug": "w-10b01b62b6",
+      "anilist_id": 101351,
+      "title_native": "ハッピーシュガーライフ",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2018-07-14",
+      "broadcast_end": "2018-09-29",
+      "studio": "Ezo’la",
+      "source_url": "https://anilist.co/anime/101351",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "cd51f5d991e269dcb4330d4d4",
       "work_slug": "w-e5c3d06d11",
       "anilist_id": 155419,
@@ -617,21 +632,6 @@
       "studio": "Shaft",
       "source_url": "https://anilist.co/anime/20593",
       "adaptation_source": "light_novel"
-    },
-    {
-      "work_id": "c10b01b62b63b316e0e403703",
-      "work_slug": "w-10b01b62b6",
-      "anilist_id": 101351,
-      "title_native": "ハッピーシュガーライフ",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2018-07-14",
-      "broadcast_end": "2018-09-29",
-      "studio": "Ezo’la",
-      "source_url": "https://anilist.co/anime/101351",
-      "adaptation_source": "manga"
     },
     {
       "work_id": "c4668b49519efd37364181236",

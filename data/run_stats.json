@@ -10,7 +10,7 @@
         "http": 200,
         "bytes": 53362,
         "sha256": "f2fa4cedd62a219c",
-        "raw": "data/raw/ja_yurihime/20261130T104329-f2fa4ced.html",
+        "raw": "data/raw/ja_yurihime/20261207T103857-f2fa4ced.html",
         "error": ""
       }
     ],
@@ -29,7 +29,7 @@
         "http": 200,
         "bytes": 51662,
         "sha256": "5eeb38c195274893",
-        "raw": "data/raw/ja_galette/20261130T104330-5eeb38c1.html",
+        "raw": "data/raw/ja_galette/20261207T103900-5eeb38c1.html",
         "error": ""
       }
     ],
@@ -39,21 +39,328 @@
   },
   {
     "source_id": "tw_tongli",
-    "status": "partial",
-    "items_seen": 0,
+    "status": "ok",
+    "items_seen": 24,
     "fetches": [
       {
         "url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1",
-        "status_kind": "failed",
-        "http": 522,
-        "bytes": 7249,
-        "sha256": "7f8551ee3fd298f6",
-        "raw": "",
-        "error": "HTTP 522"
+        "status_kind": "ok",
+        "http": 200,
+        "bytes": 34940,
+        "sha256": "640325245eca406f",
+        "raw": "data/raw/tw_tongli/20261207T103900-64032524.html",
+        "error": ""
       }
     ],
     "robots": [
       "ok (75 bytes)"
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=JC1224009A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=LD0297001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379005A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BG0089002",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=DU0001003A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=HA0165001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0484001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0488001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0357004",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0458002",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=LD0289001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0370001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=JC1453001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0317009B",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0487001A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0477002",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=AF0323003A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=BM0379004A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001A",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=VC0358001",
+        "status_kind": "ok",
+        "http": 200
+      }
+    ]
+  },
+  {
+    "source_id": "ja_openbd",
+    "status": "ok",
+    "items_seen": 0,
+    "fetches": [
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260228774,9786260253745,9786260258993,9786260259495,9786260259723,9786260268763,9786260269630,9786260274269,9786260274276,9786260280369",
+        "status_kind": "ok"
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260280529,9786260280574,9786260280628,9786260281021,9786260281168,9786260281618,9786260283926,9786260284893,9786260284909,9786260284916",
+        "status_kind": "ok"
+      },
+      {
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260286378,9786260287351,9786260287436,9786260288983",
+        "status_kind": "ok"
+      }
     ]
   }
 ]

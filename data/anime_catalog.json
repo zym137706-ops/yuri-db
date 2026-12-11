@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:43:13.924962+00:00",
+  "generated_at": "2026-12-11T08:53:40.297351+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -118,14 +118,14 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 170,
+    "low_rank": 171,
     "no_title": 0
   },
-  "total": 302,
+  "total": 301,
   "distribution": {
     "format": {
       "tv": 177,
-      "movie": 36,
+      "movie": 35,
       "ova": 28,
       "ona": 24,
       "special": 20,
@@ -135,7 +135,7 @@
     },
     "adaptation_source": {
       "manga": 117,
-      "original": 107,
+      "original": 106,
       "other": 31,
       "light_novel": 28,
       "game": 9,
@@ -143,7 +143,7 @@
       "visual_novel": 4
     },
     "status": {
-      "finished": 290,
+      "finished": 289,
       "announced": 10,
       "airing": 2
     }
@@ -8311,65 +8311,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a1c078fd1caadafd15b2e3e82",
-      "slug": "mahou-shoujo-madokamagica-eien-no-monogatari",
-      "anilist_id": 11979,
-      "mal_id": 11979,
-      "title_ja": "劇場版 魔法少女まどか☆マギカ 永遠の物語",
-      "title_romaji": "Mahou Shoujo Madoka☆Magica: Eien no Monogatari",
-      "title_en": "Puella Magi Madoka Magica the Movie Part 2: Eternal",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2012-10-13",
-      "end_date": "2012-10-13",
-      "season": "fall",
-      "season_year": 2012,
-      "episode_count": 1,
-      "episode_duration_min": 109,
-      "studios": [
-        "Shaft"
-      ],
-      "main_cast": [
-        {
-          "character": "鹿目まどか",
-          "voice_actor": "悠木碧"
-        },
-        {
-          "character": "暁美ほむら",
-          "voice_actor": "斎藤千和"
-        },
-        {
-          "character": "巴マミ",
-          "voice_actor": "水橋かおり"
-        },
-        {
-          "character": "美樹さやか",
-          "voice_actor": "喜多村英梨"
-        },
-        {
-          "character": "キュゥべぇ",
-          "voice_actor": "加藤英美里"
-        },
-        {
-          "character": "佐倉杏子",
-          "voice_actor": "野中藍"
-        }
-      ],
-      "average_score": 82,
-      "popularity": 54740,
-      "yuri_tag_rank": 75,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11979-oiKvt5UXyREg.jpg",
-      "cover_source_url": "https://anilist.co/anime/11979",
-      "source_url": "https://anilist.co/anime/11979",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ac7ae604cb85d211159e0ca0a",
       "slug": "saki-zenkoku-hen",
       "anilist_id": 16123,
@@ -9046,65 +8987,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166476-2MRsdtwMRZxR.jpg",
       "cover_source_url": "https://anilist.co/anime/166476",
       "source_url": "https://anilist.co/anime/166476",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a86801e3c026a73788e9b0590",
-      "slug": "mahou-shoujo-madokamagica-hajimari-no-monogatari",
-      "anilist_id": 11977,
-      "mal_id": 11977,
-      "title_ja": "劇場版 魔法少女まどか☆マギカ 始まりの物語",
-      "title_romaji": "Mahou Shoujo Madoka☆Magica: Hajimari no Monogatari",
-      "title_en": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2012-10-06",
-      "end_date": "2012-10-06",
-      "season": "fall",
-      "season_year": 2012,
-      "episode_count": 1,
-      "episode_duration_min": 130,
-      "studios": [
-        "Shaft"
-      ],
-      "main_cast": [
-        {
-          "character": "鹿目まどか",
-          "voice_actor": "悠木碧"
-        },
-        {
-          "character": "暁美ほむら",
-          "voice_actor": "斎藤千和"
-        },
-        {
-          "character": "巴マミ",
-          "voice_actor": "水橋かおり"
-        },
-        {
-          "character": "美樹さやか",
-          "voice_actor": "喜多村英梨"
-        },
-        {
-          "character": "キュゥべぇ",
-          "voice_actor": "加藤英美里"
-        },
-        {
-          "character": "佐倉杏子",
-          "voice_actor": "野中藍"
-        }
-      ],
-      "average_score": 80,
-      "popularity": 55560,
-      "yuri_tag_rank": 73,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11977-HxMeU4kjzSnE.png",
-      "cover_source_url": "https://anilist.co/anime/11977",
-      "source_url": "https://anilist.co/anime/11977",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -13296,24 +13178,24 @@
       "related_work_slug": null
     },
     {
-      "id": "a4b5b20e5df6083e2b5bc43eb",
-      "slug": "mahou-shoujo-madokamagica-hangyaku-no-monogatari",
-      "anilist_id": 11981,
-      "mal_id": 11981,
-      "title_ja": "劇場版 魔法少女まどか☆マギカ 叛逆の物語",
-      "title_romaji": "Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari",
-      "title_en": "Puella Magi Madoka Magica the Movie -Rebellion-",
+      "id": "a1c078fd1caadafd15b2e3e82",
+      "slug": "mahou-shoujo-madokamagica-eien-no-monogatari",
+      "anilist_id": 11979,
+      "mal_id": 11979,
+      "title_ja": "劇場版 魔法少女まどか☆マギカ 永遠の物語",
+      "title_romaji": "Mahou Shoujo Madoka☆Magica: Eien no Monogatari",
+      "title_en": "Puella Magi Madoka Magica the Movie Part 2: Eternal",
       "title_zh_tw": null,
       "title_zh_cn": null,
       "format": "movie",
       "adaptation_source": "original",
       "status": "finished",
-      "start_date": "2013-10-26",
-      "end_date": "2013-10-26",
+      "start_date": "2012-10-13",
+      "end_date": "2012-10-13",
       "season": "fall",
-      "season_year": 2013,
+      "season_year": 2012,
       "episode_count": 1,
-      "episode_duration_min": 118,
+      "episode_duration_min": 109,
       "studios": [
         "Shaft"
       ],
@@ -13341,20 +13223,16 @@
         {
           "character": "佐倉杏子",
           "voice_actor": "野中藍"
-        },
-        {
-          "character": "百江なぎさ",
-          "voice_actor": "阿澄佳奈"
         }
       ],
-      "average_score": 84,
-      "popularity": 123480,
+      "average_score": 82,
+      "popularity": 54740,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b11981-koz1IoISs3eU.jpg",
-      "cover_source_url": "https://anilist.co/anime/11981",
-      "source_url": "https://anilist.co/anime/11981",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11979-oiKvt5UXyREg.jpg",
+      "cover_source_url": "https://anilist.co/anime/11979",
+      "source_url": "https://anilist.co/anime/11979",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15421,6 +15299,65 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b976-UFu2ce0hl6O8.png",
       "cover_source_url": "https://anilist.co/anime/976",
       "source_url": "https://anilist.co/anime/976",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a86801e3c026a73788e9b0590",
+      "slug": "mahou-shoujo-madokamagica-hajimari-no-monogatari",
+      "anilist_id": 11977,
+      "mal_id": 11977,
+      "title_ja": "劇場版 魔法少女まどか☆マギカ 始まりの物語",
+      "title_romaji": "Mahou Shoujo Madoka☆Magica: Hajimari no Monogatari",
+      "title_en": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2012-10-06",
+      "end_date": "2012-10-06",
+      "season": "fall",
+      "season_year": 2012,
+      "episode_count": 1,
+      "episode_duration_min": 130,
+      "studios": [
+        "Shaft"
+      ],
+      "main_cast": [
+        {
+          "character": "鹿目まどか",
+          "voice_actor": "悠木碧"
+        },
+        {
+          "character": "暁美ほむら",
+          "voice_actor": "斎藤千和"
+        },
+        {
+          "character": "巴マミ",
+          "voice_actor": "水橋かおり"
+        },
+        {
+          "character": "美樹さやか",
+          "voice_actor": "喜多村英梨"
+        },
+        {
+          "character": "キュゥべぇ",
+          "voice_actor": "加藤英美里"
+        },
+        {
+          "character": "佐倉杏子",
+          "voice_actor": "野中藍"
+        }
+      ],
+      "average_score": 80,
+      "popularity": 55560,
+      "yuri_tag_rank": 55,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11977-HxMeU4kjzSnE.png",
+      "cover_source_url": "https://anilist.co/anime/11977",
+      "source_url": "https://anilist.co/anime/11977",
       "related_work_id": null,
       "related_work_slug": null
     }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T08:53:42.109396+00:00",
-  "total": 1647,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-12T02:09:27.039120+00:00",
+  "total": 1648,
+  "latest_run_entries": 1,
   "entries": [
     {
       "entity_type": "work",
@@ -18119,6 +18119,17 @@
       "new_value": "v1 ISBN=9786260259495",
       "source_id": null,
       "detected_at": "2026-12-07T10:39:54.070628+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ceabb5e50c4b504fbf9f9afc1",
+      "work_id": "ceabb5e50c4b504fbf9f9afc1",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "none",
+      "new_value": "finished",
+      "source_id": "https://anilist.co/anime/9756",
+      "detected_at": "2026-12-12T02:09:27.039120+00:00"
     }
   ]
 }

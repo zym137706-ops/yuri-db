@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T08:53:40.306549+00:00",
+  "generated_at": "2026-12-12T02:09:24.660613+00:00",
   "source": "an_anilist",
-  "matched_works": 49,
+  "matched_works": 50,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -679,6 +679,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c94f4b14057dc29ead4b14a4d",
+      "work_slug": "w-90d6a720cf",
+      "anilist_id": 116287,
+      "title_native": "裏世界ピクニック",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2021-01-04",
+      "broadcast_end": "2021-03-22",
+      "studio": "LIDENFILMS",
+      "source_url": "https://anilist.co/anime/116287",
+      "adaptation_source": "other"
+    },
+    {
       "work_id": "ccbfdb54e0e24c04c45524967",
       "work_slug": "w-4238aac837",
       "anilist_id": 1629,
@@ -709,21 +724,6 @@
       "adaptation_source": "light_novel"
     },
     {
-      "work_id": "c94f4b14057dc29ead4b14a4d",
-      "work_slug": "w-90d6a720cf",
-      "anilist_id": 116287,
-      "title_native": "裏世界ピクニック",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2021-01-04",
-      "broadcast_end": "2021-03-22",
-      "studio": "LIDENFILMS",
-      "source_url": "https://anilist.co/anime/116287",
-      "adaptation_source": "other"
-    },
-    {
       "work_id": "c1131ca58863ea1f56d6a6e73",
       "work_slug": "w-7be6c5a251",
       "anilist_id": 130003,
@@ -737,6 +737,21 @@
       "studio": "CloverWorks",
       "source_url": "https://anilist.co/anime/130003",
       "adaptation_source": "manga"
+    },
+    {
+      "work_id": "ceabb5e50c4b504fbf9f9afc1",
+      "work_slug": "star-3",
+      "anilist_id": 9756,
+      "title_native": "魔法少女まどか☆マギカ",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2011-01-07",
+      "broadcast_end": "2011-04-22",
+      "studio": "Shaft",
+      "source_url": "https://anilist.co/anime/9756",
+      "adaptation_source": "original"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:29:59.641555+00:00",
+  "generated_at": "2026-12-14T18:30:58.596672+00:00",
   "source_records": {
     "yurihime": 40,
     "galette": 4,
@@ -8,7 +8,7 @@
     "total_records": 68
   },
   "works_total": 849,
-  "created_at_preserved": 848,
+  "created_at_preserved": 849,
   "by_media_type": {
     "manga": 754,
     "light_novel": 95
@@ -194,5 +194,5 @@
   "works_with_ja_volumes": 15,
   "merges": [],
   "schema_errors": [],
-  "raw_files": 1211
+  "raw_files": 1215
 }

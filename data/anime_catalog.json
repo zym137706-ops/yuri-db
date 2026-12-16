@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:16:07.457386+00:00",
+  "generated_at": "2026-12-16T08:22:42.582486+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -5870,6 +5870,49 @@
       "related_work_slug": null
     },
     {
+      "id": "a44c82ffcb409246c5e5551e2",
+      "slug": "flip-flappers",
+      "anilist_id": 21714,
+      "mal_id": 32979,
+      "title_ja": "フリップフラッパーズ",
+      "title_romaji": "Flip Flappers",
+      "title_en": "FLIP FLAPPERS",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2016-10-06",
+      "end_date": "2016-12-29",
+      "season": "fall",
+      "season_year": 2016,
+      "episode_count": 13,
+      "episode_duration_min": 24,
+      "studios": [
+        "Studio 3Hz"
+      ],
+      "main_cast": [
+        {
+          "character": "パピカ",
+          "voice_actor": "市道真央"
+        },
+        {
+          "character": "ココナ・ココミネ",
+          "voice_actor": "髙橋ミナミ"
+        }
+      ],
+      "average_score": 75,
+      "popularity": 69376,
+      "yuri_tag_rank": 79,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21714-wfvIxPvc2wo4.jpg",
+      "cover_source_url": "https://anilist.co/anime/21714",
+      "source_url": "https://anilist.co/anime/21714",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a0ffd6c54aaa6efc28b8f2c39",
       "slug": "pripara-2nd-season",
       "anilist_id": 20985,
@@ -7302,49 +7345,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1915-IKthftm6s36b.png",
       "cover_source_url": "https://anilist.co/anime/1915",
       "source_url": "https://anilist.co/anime/1915",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a44c82ffcb409246c5e5551e2",
-      "slug": "flip-flappers",
-      "anilist_id": 21714,
-      "mal_id": 32979,
-      "title_ja": "フリップフラッパーズ",
-      "title_romaji": "Flip Flappers",
-      "title_en": "FLIP FLAPPERS",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2016-10-06",
-      "end_date": "2016-12-29",
-      "season": "fall",
-      "season_year": 2016,
-      "episode_count": 13,
-      "episode_duration_min": 24,
-      "studios": [
-        "Studio 3Hz"
-      ],
-      "main_cast": [
-        {
-          "character": "パピカ",
-          "voice_actor": "市道真央"
-        },
-        {
-          "character": "ココナ・ココミネ",
-          "voice_actor": "髙橋ミナミ"
-        }
-      ],
-      "average_score": 75,
-      "popularity": 69376,
-      "yuri_tag_rank": 78,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21714-wfvIxPvc2wo4.jpg",
-      "cover_source_url": "https://anilist.co/anime/21714",
-      "source_url": "https://anilist.co/anime/21714",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -9046,6 +9046,53 @@
       "related_work_slug": null
     },
     {
+      "id": "ae33f6e885444561aaf336b94",
+      "slug": "kobayashi-san-chi-no-maidragon",
+      "anilist_id": 21776,
+      "mal_id": 33206,
+      "title_ja": "小林さんちのメイドラゴン",
+      "title_romaji": "Kobayashi-san Chi no Maidragon",
+      "title_en": "Miss Kobayashi's Dragon Maid",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2017-01-12",
+      "end_date": "2017-04-06",
+      "season": "winter",
+      "season_year": 2017,
+      "episode_count": 13,
+      "episode_duration_min": 24,
+      "studios": [
+        "Kyoto Animation"
+      ],
+      "main_cast": [
+        {
+          "character": "小林",
+          "voice_actor": "田村睦心"
+        },
+        {
+          "character": "トール",
+          "voice_actor": "桑原由気"
+        },
+        {
+          "character": "カンナカムイ",
+          "voice_actor": "長縄まりあ"
+        }
+      ],
+      "average_score": 77,
+      "popularity": 337021,
+      "yuri_tag_rank": 73,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21776-bwPaYKhnKfUs.png",
+      "cover_source_url": "https://anilist.co/anime/21776",
+      "source_url": "https://anilist.co/anime/21776",
+      "related_work_id": "cefa18bd5a0238eaf39e15b85",
+      "related_work_slug": "w-efa18bd5a0"
+    },
+    {
       "id": "a8c32d7b75217be74032870a0",
       "slug": "akuma-no-riddle",
       "anilist_id": 19429,
@@ -9747,53 +9794,6 @@
       "source_url": "https://anilist.co/anime/198376",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "ae33f6e885444561aaf336b94",
-      "slug": "kobayashi-san-chi-no-maidragon",
-      "anilist_id": 21776,
-      "mal_id": 33206,
-      "title_ja": "小林さんちのメイドラゴン",
-      "title_romaji": "Kobayashi-san Chi no Maidragon",
-      "title_en": "Miss Kobayashi's Dragon Maid",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2017-01-12",
-      "end_date": "2017-04-06",
-      "season": "winter",
-      "season_year": 2017,
-      "episode_count": 13,
-      "episode_duration_min": 24,
-      "studios": [
-        "Kyoto Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "小林",
-          "voice_actor": "田村睦心"
-        },
-        {
-          "character": "トール",
-          "voice_actor": "桑原由気"
-        },
-        {
-          "character": "カンナカムイ",
-          "voice_actor": "長縄まりあ"
-        }
-      ],
-      "average_score": 77,
-      "popularity": 337021,
-      "yuri_tag_rank": 70,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21776-bwPaYKhnKfUs.png",
-      "cover_source_url": "https://anilist.co/anime/21776",
-      "source_url": "https://anilist.co/anime/21776",
-      "related_work_id": "cefa18bd5a0238eaf39e15b85",
-      "related_work_slug": "w-efa18bd5a0"
     },
     {
       "id": "accc1cd97d0cca453f2f73d66",
@@ -11784,73 +11784,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9776-1JMnQWJhpKVr.png",
       "cover_source_url": "https://anilist.co/anime/9776",
       "source_url": "https://anilist.co/anime/9776",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a9d145bc0d03c23f0c86b3b83",
-      "slug": "grotesqqque",
-      "anilist_id": 178972,
-      "mal_id": 59217,
-      "title_ja": "GROTESQQQUE-グロテスク-",
-      "title_romaji": "GROTESQQQUE",
-      "title_en": "GROTESQQQUE",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-06",
-      "season": "fall",
-      "season_year": 2026,
-      "episode_count": 3,
-      "episode_duration_min": 35,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "星戯英理杏",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "國蔵謙人",
-          "voice_actor": "星野源"
-        },
-        {
-          "character": "名無し",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "ステラ",
-          "voice_actor": "南沙良"
-        },
-        {
-          "character": "アヤメ",
-          "voice_actor": "井上和"
-        },
-        {
-          "character": "シオン",
-          "voice_actor": "中西アルノ"
-        },
-        {
-          "character": "カンナ",
-          "voice_actor": "冨里奈央"
-        },
-        {
-          "character": "モモ",
-          "voice_actor": "一ノ瀬美空"
-        }
-      ],
-      "average_score": 68,
-      "popularity": 18241,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
-      "cover_source_url": "https://anilist.co/anime/178972",
-      "source_url": "https://anilist.co/anime/178972",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15285,6 +15218,73 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx129814-eXwKMTyCNge7.jpg",
       "cover_source_url": "https://anilist.co/anime/129814",
       "source_url": "https://anilist.co/anime/129814",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a9d145bc0d03c23f0c86b3b83",
+      "slug": "grotesqqque",
+      "anilist_id": 178972,
+      "mal_id": 59217,
+      "title_ja": "GROTESQQQUE-グロテスク-",
+      "title_romaji": "GROTESQQQUE",
+      "title_en": "GROTESQQQUE",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-11-06",
+      "end_date": "2026-11-06",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 3,
+      "episode_duration_min": 35,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "星戯英理杏",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "國蔵謙人",
+          "voice_actor": "星野源"
+        },
+        {
+          "character": "名無し",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "ステラ",
+          "voice_actor": "南沙良"
+        },
+        {
+          "character": "アヤメ",
+          "voice_actor": "井上和"
+        },
+        {
+          "character": "シオン",
+          "voice_actor": "中西アルノ"
+        },
+        {
+          "character": "カンナ",
+          "voice_actor": "冨里奈央"
+        },
+        {
+          "character": "モモ",
+          "voice_actor": "一ノ瀬美空"
+        }
+      ],
+      "average_score": 68,
+      "popularity": 18241,
+      "yuri_tag_rank": 55,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
+      "cover_source_url": "https://anilist.co/anime/178972",
+      "source_url": "https://anilist.co/anime/178972",
       "related_work_id": null,
       "related_work_slug": null
     },

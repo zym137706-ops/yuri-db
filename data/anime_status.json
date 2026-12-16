@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:16:07.467970+00:00",
+  "generated_at": "2026-12-16T08:22:42.593722+00:00",
   "source": "an_anilist",
   "matched_works": 50,
   "matches": [
@@ -544,6 +544,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "cefa18bd5a0238eaf39e15b85",
+      "work_slug": "w-efa18bd5a0",
+      "anilist_id": 21776,
+      "title_native": "小林さんちのメイドラゴン",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 13,
+      "broadcast_start": "2017-01-12",
+      "broadcast_end": "2017-04-06",
+      "studio": "Kyoto Animation",
+      "source_url": "https://anilist.co/anime/21776",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "cad4adcf77cdad0372a31af36",
       "work_slug": "w-ad4adcf77c",
       "anilist_id": 19429,
@@ -601,21 +616,6 @@
       "broadcast_end": "2014-09-11",
       "studio": "SILVER LINK.",
       "source_url": "https://anilist.co/anime/20467",
-      "adaptation_source": "manga"
-    },
-    {
-      "work_id": "cefa18bd5a0238eaf39e15b85",
-      "work_slug": "w-efa18bd5a0",
-      "anilist_id": 21776,
-      "title_native": "小林さんちのメイドラゴン",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 13,
-      "broadcast_start": "2017-01-12",
-      "broadcast_end": "2017-04-06",
-      "studio": "Kyoto Animation",
-      "source_url": "https://anilist.co/anime/21776",
       "adaptation_source": "manga"
     },
     {

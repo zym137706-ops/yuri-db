@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T01:43:16.128402+00:00",
+  "generated_at": "2026-12-17T09:15:22.538942+00:00",
   "source": "an_anilist",
-  "matched_works": 50,
+  "matched_works": 49,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -377,21 +377,6 @@
       "studio": "J.C.STAFF",
       "source_url": "https://anilist.co/anime/129193",
       "adaptation_source": "light_novel"
-    },
-    {
-      "work_id": "c52d04735b5afd56466458db8",
-      "work_slug": "w-fa5768cf0d",
-      "anilist_id": 201903,
-      "title_native": "超かぐや姫！",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "ona",
-      "episodes": 1,
-      "broadcast_start": "2026-01-22",
-      "broadcast_end": "2026-01-22",
-      "studio": "Studio Colorido",
-      "source_url": "https://anilist.co/anime/201903",
-      "adaptation_source": "original"
     },
     {
       "work_id": "cdcfc4563e7fe6a757d27ff0d",

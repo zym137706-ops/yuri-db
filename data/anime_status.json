@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:15:22.538942+00:00",
+  "generated_at": "2026-12-17T17:38:57.755350+00:00",
   "source": "an_anilist",
   "matched_works": 49,
   "matches": [
@@ -86,7 +86,7 @@
       "status": "announced",
       "our_status": "announced",
       "format": "tv",
-      "episodes": null,
+      "episodes": 12,
       "broadcast_start": "2027-01-08",
       "broadcast_end": null,
       "studio": "CloverWorks",
@@ -574,21 +574,6 @@
       "adaptation_source": "original"
     },
     {
-      "work_id": "cb9d62c086be0384d40da2423",
-      "work_slug": "w-536a4b0a29",
-      "anilist_id": 128757,
-      "title_native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2026-07-07",
-      "broadcast_end": "2026-09-22",
-      "studio": "diomedéa",
-      "source_url": "https://anilist.co/anime/128757",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "ccf486b05bdf37a29a7514020",
       "work_slug": "fate-kaleid-liner-star",
       "anilist_id": 20467,
@@ -617,6 +602,21 @@
       "studio": "Shaft",
       "source_url": "https://anilist.co/anime/20593",
       "adaptation_source": "light_novel"
+    },
+    {
+      "work_id": "cb9d62c086be0384d40da2423",
+      "work_slug": "w-536a4b0a29",
+      "anilist_id": 128757,
+      "title_native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2026-07-07",
+      "broadcast_end": "2026-09-22",
+      "studio": "diomedéa",
+      "source_url": "https://anilist.co/anime/128757",
+      "adaptation_source": "manga"
     },
     {
       "work_id": "c4668b49519efd37364181236",

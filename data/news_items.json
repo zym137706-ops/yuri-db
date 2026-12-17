@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:14:25.620366+00:00",
+  "generated_at": "2026-12-17T17:37:57.085019+00:00",
   "since_days": 7,
   "keywords": [
     "百合",
@@ -10,7 +10,19 @@
     "yuri",
     "gl"
   ],
-  "count": 0,
+  "count": 1,
   "anime_announcement_candidates": 0,
-  "items": []
+  "items": [
+    {
+      "source_id": "ln_web_action_prtimes",
+      "source_label": "PR TIMES",
+      "feed_kind": "press_release",
+      "title": "東京ヴェルディeスポーツ所属ゆうき選手が小池百合子東京都知事を表敬訪問",
+      "url": "https://prtimes.jp/main/html/rd/p/000000089.000052024.html",
+      "published_at": null,
+      "is_anime_announcement": false,
+      "retrieved_at": "2026-12-17T17:37:57.084001+00:00",
+      "feed_url": "https://prtimes.jp/index.rdf"
+    }
+  ]
 }

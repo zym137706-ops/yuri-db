@@ -13,7 +13,7 @@
     "source_id": "an_yahoo_rss",
     "status": "ok",
     "feed": "https://news.yahoo.co.jp/rss/topics/entertainment.xml",
-    "robots": "ok (1071 bytes)",
+    "robots": "ok (1176 bytes)",
     "matched": 0,
     "parsed": 8,
     "http": 200,
@@ -35,7 +35,7 @@
     "feed": "https://comic-action.com/rss",
     "robots": "ok (147 bytes)",
     "matched": 0,
-    "parsed": 18,
+    "parsed": 32,
     "http": 200,
     "error": ""
   },

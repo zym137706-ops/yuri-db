@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T20:52:52.052737+00:00",
-  "total": 314,
+  "generated_at": "2026-12-19T23:44:00.162710+00:00",
+  "total": 312,
   "by_format": {
-    "tv": 181,
-    "movie": 41,
+    "tv": 180,
+    "movie": 40,
     "ova": 30,
     "ona": 25,
     "special": 19,
@@ -14,21 +14,21 @@
   "by_adaptation_source": {
     "manga": 120,
     "original": 113,
-    "other": 34,
+    "other": 32,
     "light_novel": 28,
     "game": 9,
     "unknown": 6,
     "visual_novel": 4
   },
   "by_status": {
-    "finished": 300,
-    "announced": 11,
+    "finished": 299,
+    "announced": 10,
     "airing": 3
   },
   "by_year": {
     "unknown": 4,
-    "2027": 7,
-    "2026": 22,
+    "2027": 6,
+    "2026": 21,
     "2025": 20,
     "2024": 16,
     "2023": 16,
@@ -65,12 +65,12 @@
     "1973": 1,
     "1940": 1
   },
-  "with_studio": 283,
-  "with_cast": 296,
-  "with_start_date": 310,
-  "with_cover": 314,
-  "announced_not_aired": 11,
-  "movies": 41,
+  "with_studio": 281,
+  "with_cast": 294,
+  "with_start_date": 308,
+  "with_cover": 312,
+  "announced_not_aired": 10,
+  "movies": 40,
   "linked_works": 49,
   "schema_errors": [],
   "collection_note": "media(type: ANIME, tag: \"Yuri\")，按 POPULARITY_DESC；Yuri 标签相关度 >= 55；排除 R18；仅 日本制作。",
@@ -78,7 +78,7 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 167,
+    "low_rank": 169,
     "no_title": 0
   }
 }

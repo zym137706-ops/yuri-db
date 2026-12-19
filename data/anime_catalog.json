@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:52:51.865980+00:00",
+  "generated_at": "2026-12-19T23:43:59.979767+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -118,14 +118,14 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 167,
+    "low_rank": 169,
     "no_title": 0
   },
-  "total": 314,
+  "total": 312,
   "distribution": {
     "format": {
-      "tv": 181,
-      "movie": 41,
+      "tv": 180,
+      "movie": 40,
       "ova": 30,
       "ona": 25,
       "special": 19,
@@ -136,15 +136,15 @@
     "adaptation_source": {
       "manga": 120,
       "original": 113,
-      "other": 34,
+      "other": 32,
       "light_novel": 28,
       "game": 9,
       "unknown": 6,
       "visual_novel": 4
     },
     "status": {
-      "finished": 300,
-      "announced": 11,
+      "finished": 299,
+      "announced": 10,
       "airing": 3
     }
   },
@@ -929,49 +929,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a7b40f2e4b89ce24eee657536",
-      "slug": "ki-ni-natteru-hito-ga-otoko-ja-nakatta",
-      "anilist_id": 186822,
-      "mal_id": 61035,
-      "title_ja": "気になってる人が男じゃなかった",
-      "title_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
-      "title_en": "The Guy She Was Interested In Wasn't a Guy At All",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "announced",
-      "start_date": "2027-01-08",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2027,
-      "episode_count": 12,
-      "episode_duration_min": null,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "大沢綾",
-          "voice_actor": "鬼頭明里"
-        },
-        {
-          "character": "古賀美月",
-          "voice_actor": "伊瀬茉莉也"
-        }
-      ],
-      "average_score": null,
-      "popularity": 44582,
-      "yuri_tag_rank": 97,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
-      "cover_source_url": "https://anilist.co/anime/186822",
-      "source_url": "https://anilist.co/anime/186822",
-      "related_work_id": "c5c3ce4734bde4ea0f2c05fdf",
-      "related_work_slug": "w-5c3ce4734b"
-    },
-    {
       "id": "a1a294a98e14a9c20d631b717",
       "slug": "inugami-san-to-nekoyama-san",
       "anilist_id": 20604,
@@ -1346,6 +1303,49 @@
       "source_url": "https://anilist.co/anime/21116",
       "related_work_id": null,
       "related_work_slug": null
+    },
+    {
+      "id": "a7b40f2e4b89ce24eee657536",
+      "slug": "ki-ni-natteru-hito-ga-otoko-ja-nakatta",
+      "anilist_id": 186822,
+      "mal_id": 61035,
+      "title_ja": "気になってる人が男じゃなかった",
+      "title_romaji": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+      "title_en": "The Guy She Was Interested In Wasn't a Guy At All",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": "2027-01-08",
+      "end_date": null,
+      "season": "winter",
+      "season_year": 2027,
+      "episode_count": 12,
+      "episode_duration_min": null,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "大沢綾",
+          "voice_actor": "鬼頭明里"
+        },
+        {
+          "character": "古賀美月",
+          "voice_actor": "伊瀬茉莉也"
+        }
+      ],
+      "average_score": null,
+      "popularity": 44582,
+      "yuri_tag_rank": 94,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
+      "cover_source_url": "https://anilist.co/anime/186822",
+      "source_url": "https://anilist.co/anime/186822",
+      "related_work_id": "c5c3ce4734bde4ea0f2c05fdf",
+      "related_work_slug": "w-5c3ce4734b"
     },
     {
       "id": "a4cd498a66263fa983b6f0a9b",
@@ -6111,140 +6111,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx3469-Qhg8rOtTvQsF.jpg",
       "cover_source_url": "https://anilist.co/anime/3469",
       "source_url": "https://anilist.co/anime/3469",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a985b39e3d013f53e89e0862a",
-      "slug": "love-live-hasunosora-jogakuin-school-idol-club",
-      "anilist_id": 210157,
-      "mal_id": 63851,
-      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
-      "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "other",
-      "status": "announced",
-      "start_date": "2027-01-10",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2027,
-      "episode_count": 7,
-      "episode_duration_min": null,
-      "studios": [
-        "Sublimation"
-      ],
-      "main_cast": [
-        {
-          "character": "徒町小鈴",
-          "voice_actor": "葉山風花"
-        },
-        {
-          "character": "セラス 柳田 リリエンフェルト",
-          "voice_actor": "三宅美羽"
-        },
-        {
-          "character": "安養寺姫芽",
-          "voice_actor": "来栖りん"
-        },
-        {
-          "character": "百生吟子",
-          "voice_actor": "櫻井陽菜"
-        },
-        {
-          "character": "桂城泉",
-          "voice_actor": "進藤あまね"
-        },
-        {
-          "character": "錦上マイカ",
-          "voice_actor": "星宮じゅりあ"
-        },
-        {
-          "character": "令沢葵",
-          "voice_actor": "朝陽花菜"
-        },
-        {
-          "character": "紫輪みおん",
-          "voice_actor": "湯浅かなえ"
-        }
-      ],
-      "average_score": null,
-      "popularity": 1618,
-      "yuri_tag_rank": 79,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
-      "cover_source_url": "https://anilist.co/anime/210157",
-      "source_url": "https://anilist.co/anime/210157",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a270632e5abc095875dcddad1",
-      "slug": "love-live-hasunosora-jogakuin-school-idol-club-bloom-gar",
-      "anilist_id": 194167,
-      "mal_id": 61806,
-      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party",
-      "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "other",
-      "status": "finished",
-      "start_date": "2026-05-08",
-      "end_date": "2026-05-08",
-      "season": "spring",
-      "season_year": 2026,
-      "episode_count": 1,
-      "episode_duration_min": 75,
-      "studios": [
-        "Sublimation"
-      ],
-      "main_cast": [
-        {
-          "character": "藤島慈",
-          "voice_actor": "月音こな"
-        },
-        {
-          "character": "大沢瑠璃乃",
-          "voice_actor": "菅叶和"
-        },
-        {
-          "character": "乙宗梢",
-          "voice_actor": "花宮初奈"
-        },
-        {
-          "character": "夕霧綴理",
-          "voice_actor": "佐々木琴子"
-        },
-        {
-          "character": "村野さやか",
-          "voice_actor": "野中ここな"
-        },
-        {
-          "character": "日野下 花帆",
-          "voice_actor": "楡井希実"
-        },
-        {
-          "character": "徒町小鈴",
-          "voice_actor": "葉山風花"
-        },
-        {
-          "character": "セラス 柳田 リリエンフェルト",
-          "voice_actor": "三宅美羽"
-        }
-      ],
-      "average_score": 73,
-      "popularity": 3446,
-      "yuri_tag_rank": 79,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194167-kPUIZQFObAau.jpg",
-      "cover_source_url": "https://anilist.co/anime/194167",
-      "source_url": "https://anilist.co/anime/194167",
       "related_work_id": null,
       "related_work_slug": null
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:52:51.877741+00:00",
+  "generated_at": "2026-12-19T23:43:59.987770+00:00",
   "source": "an_anilist",
   "matched_works": 49,
   "matches": [
@@ -79,21 +79,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "c5c3ce4734bde4ea0f2c05fdf",
-      "work_slug": "w-5c3ce4734b",
-      "anilist_id": 186822,
-      "title_native": "気になってる人が男じゃなかった",
-      "status": "announced",
-      "our_status": "announced",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2027-01-08",
-      "broadcast_end": null,
-      "studio": "CloverWorks",
-      "source_url": "https://anilist.co/anime/186822",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "c1aff2edbd0ad70348fee7699",
       "work_slug": "w-7652541622",
       "anilist_id": 20604,
@@ -167,6 +152,21 @@
       "studio": "SILVER LINK.",
       "source_url": "https://anilist.co/anime/20827",
       "adaptation_source": "original"
+    },
+    {
+      "work_id": "c5c3ce4734bde4ea0f2c05fdf",
+      "work_slug": "w-5c3ce4734b",
+      "anilist_id": 186822,
+      "title_native": "気になってる人が男じゃなかった",
+      "status": "announced",
+      "our_status": "announced",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2027-01-08",
+      "broadcast_end": null,
+      "studio": "CloverWorks",
+      "source_url": "https://anilist.co/anime/186822",
+      "adaptation_source": "manga"
     },
     {
       "work_id": "c009677445f18827d060696ef",

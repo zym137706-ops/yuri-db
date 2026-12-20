@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:43:59.979767+00:00",
+  "generated_at": "2026-12-20T03:38:25.569821+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -110,15 +110,15 @@
     {
       "page": 18,
       "status": "ok",
-      "items": 49,
-      "total": 899
+      "items": 48,
+      "total": 898
     }
   ],
-  "raw_fetched": 899,
+  "raw_fetched": 898,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 169,
+    "low_rank": 168,
     "no_title": 0
   },
   "total": 312,

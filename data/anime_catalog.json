@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:49:38.176163+00:00",
+  "generated_at": "2026-12-20T21:05:05.569927+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -110,15 +110,15 @@
     {
       "page": 18,
       "status": "ok",
-      "items": 49,
-      "total": 899
+      "items": 48,
+      "total": 898
     }
   ],
-  "raw_fetched": 899,
+  "raw_fetched": 898,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 169,
+    "low_rank": 168,
     "no_title": 0
   },
   "total": 312,
@@ -9886,6 +9886,73 @@
       "related_work_slug": "w-bf8837f3ce"
     },
     {
+      "id": "a70f1c57eccf62e382969185b",
+      "slug": "mahou-shoujo-lyrical-nanoha-detonation",
+      "anilist_id": 99614,
+      "mal_id": 35984,
+      "title_ja": "魔法少女リリカルなのは Detonation",
+      "title_romaji": "Mahou Shoujo Lyrical Nanoha Detonation",
+      "title_en": "Magical Girl Lyrical Nanoha Detonation",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2018-10-19",
+      "end_date": "2018-10-19",
+      "season": "fall",
+      "season_year": 2018,
+      "episode_count": 1,
+      "episode_duration_min": 111,
+      "studios": [
+        "Seven Arcs Pictures"
+      ],
+      "main_cast": [
+        {
+          "character": "フェイト・テスタロッサ",
+          "voice_actor": "水樹奈々"
+        },
+        {
+          "character": "高町なのは",
+          "voice_actor": "田村ゆかり"
+        },
+        {
+          "character": "八神はやて",
+          "voice_actor": "植田佳奈"
+        },
+        {
+          "character": "アミティエ・フローリアン",
+          "voice_actor": "戸松遥"
+        },
+        {
+          "character": "キリエ・フローリアン",
+          "voice_actor": "佐藤聡美"
+        },
+        {
+          "character": "ユーリ・エーベルヴァイン",
+          "voice_actor": "阿澄佳奈"
+        },
+        {
+          "character": "Phil  Maxwell",
+          "voice_actor": "山寺宏一"
+        },
+        {
+          "character": "Iris",
+          "voice_actor": "日笠陽子"
+        }
+      ],
+      "average_score": 74,
+      "popularity": 5169,
+      "yuri_tag_rank": 70,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx99614-vINlftW9M3Xl.jpg",
+      "cover_source_url": "https://anilist.co/anime/99614",
+      "source_url": "https://anilist.co/anime/99614",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "af7a2f9b4fea9e95495bfe8f3",
       "slug": "strike-witches",
       "anilist_id": 3667,
@@ -10879,73 +10946,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/5689.jpg",
       "cover_source_url": "https://anilist.co/anime/5689",
       "source_url": "https://anilist.co/anime/5689",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a70f1c57eccf62e382969185b",
-      "slug": "mahou-shoujo-lyrical-nanoha-detonation",
-      "anilist_id": 99614,
-      "mal_id": 35984,
-      "title_ja": "魔法少女リリカルなのは Detonation",
-      "title_romaji": "Mahou Shoujo Lyrical Nanoha Detonation",
-      "title_en": "Magical Girl Lyrical Nanoha Detonation",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2018-10-19",
-      "end_date": "2018-10-19",
-      "season": "fall",
-      "season_year": 2018,
-      "episode_count": 1,
-      "episode_duration_min": 111,
-      "studios": [
-        "Seven Arcs Pictures"
-      ],
-      "main_cast": [
-        {
-          "character": "フェイト・テスタロッサ",
-          "voice_actor": "水樹奈々"
-        },
-        {
-          "character": "高町なのは",
-          "voice_actor": "田村ゆかり"
-        },
-        {
-          "character": "八神はやて",
-          "voice_actor": "植田佳奈"
-        },
-        {
-          "character": "アミティエ・フローリアン",
-          "voice_actor": "戸松遥"
-        },
-        {
-          "character": "キリエ・フローリアン",
-          "voice_actor": "佐藤聡美"
-        },
-        {
-          "character": "ユーリ・エーベルヴァイン",
-          "voice_actor": "阿澄佳奈"
-        },
-        {
-          "character": "Phil  Maxwell",
-          "voice_actor": "山寺宏一"
-        },
-        {
-          "character": "Iris",
-          "voice_actor": "日笠陽子"
-        }
-      ],
-      "average_score": 74,
-      "popularity": 5169,
-      "yuri_tag_rank": 66,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx99614-vINlftW9M3Xl.jpg",
-      "cover_source_url": "https://anilist.co/anime/99614",
-      "source_url": "https://anilist.co/anime/99614",
       "related_work_id": null,
       "related_work_slug": null
     },

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T14:13:08.322858+00:00",
-  "total": 311,
+  "generated_at": "2026-12-21T22:23:10.607803+00:00",
+  "total": 310,
   "by_format": {
-    "tv": 179,
+    "tv": 178,
     "movie": 40,
     "ova": 30,
     "ona": 25,
@@ -12,7 +12,7 @@
     "other": 2
   },
   "by_adaptation_source": {
-    "manga": 119,
+    "manga": 118,
     "original": 113,
     "other": 32,
     "light_novel": 28,
@@ -21,7 +21,7 @@
     "visual_novel": 4
   },
   "by_status": {
-    "finished": 298,
+    "finished": 297,
     "announced": 10,
     "airing": 3
   },
@@ -48,7 +48,7 @@
     "2009": 12,
     "2008": 3,
     "2007": 6,
-    "2006": 7,
+    "2006": 6,
     "2005": 3,
     "2004": 12,
     "2003": 1,
@@ -65,10 +65,10 @@
     "1973": 1,
     "1940": 1
   },
-  "with_studio": 280,
-  "with_cast": 293,
-  "with_start_date": 307,
-  "with_cover": 311,
+  "with_studio": 279,
+  "with_cast": 292,
+  "with_start_date": 306,
+  "with_cover": 310,
   "announced_not_aired": 10,
   "movies": 40,
   "linked_works": 49,
@@ -78,7 +78,7 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 170,
+    "low_rank": 171,
     "no_title": 0
   }
 }

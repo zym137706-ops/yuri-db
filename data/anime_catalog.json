@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:13:08.190408+00:00",
+  "generated_at": "2026-12-21T22:23:10.461854+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -118,13 +118,13 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 170,
+    "low_rank": 171,
     "no_title": 0
   },
-  "total": 311,
+  "total": 310,
   "distribution": {
     "format": {
-      "tv": 179,
+      "tv": 178,
       "movie": 40,
       "ova": 30,
       "ona": 25,
@@ -134,7 +134,7 @@
       "other": 2
     },
     "adaptation_source": {
-      "manga": 119,
+      "manga": 118,
       "original": 113,
       "other": 32,
       "light_novel": 28,
@@ -143,7 +143,7 @@
       "visual_novel": 4
     },
     "status": {
-      "finished": 298,
+      "finished": 297,
       "announced": 10,
       "airing": 3
     }
@@ -2272,6 +2272,66 @@
       "related_work_slug": null
     },
     {
+      "id": "a08baa78df720e72270b8ef72",
+      "slug": "saki",
+      "anilist_id": 5671,
+      "mal_id": 5671,
+      "title_ja": "咲-Saki-",
+      "title_romaji": "Saki",
+      "title_en": "Saki",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2009-04-06",
+      "end_date": "2009-09-28",
+      "season": "spring",
+      "season_year": 2009,
+      "episode_count": 25,
+      "episode_duration_min": 24,
+      "studios": [
+        "GONZO",
+        "Picture Magic"
+      ],
+      "main_cast": [
+        {
+          "character": "宮永咲",
+          "voice_actor": "植田佳奈"
+        },
+        {
+          "character": "原村和",
+          "voice_actor": "小清水亜美"
+        },
+        {
+          "character": "片岡優希",
+          "voice_actor": "釘宮理恵"
+        },
+        {
+          "character": "須賀京太郎",
+          "voice_actor": "福山潤"
+        },
+        {
+          "character": "竹井久",
+          "voice_actor": "伊藤静"
+        },
+        {
+          "character": "染谷まこ",
+          "voice_actor": "白石涼子"
+        }
+      ],
+      "average_score": 72,
+      "popularity": 26228,
+      "yuri_tag_rank": 90,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5671-XVYut4FxhrLQ.png",
+      "cover_source_url": "https://anilist.co/anime/5671",
+      "source_url": "https://anilist.co/anime/5671",
+      "related_work_id": "c16aa1742daefabd396a1f58f",
+      "related_work_slug": "saki"
+    },
+    {
       "id": "af3a7854fed1943b868ecee63",
       "slug": "watashi-ni-tenshi-ga-maiorita-ova",
       "anilist_id": 107138,
@@ -2392,66 +2452,6 @@
       "source_url": "https://anilist.co/anime/879",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "a08baa78df720e72270b8ef72",
-      "slug": "saki",
-      "anilist_id": 5671,
-      "mal_id": 5671,
-      "title_ja": "咲-Saki-",
-      "title_romaji": "Saki",
-      "title_en": "Saki",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2009-04-06",
-      "end_date": "2009-09-28",
-      "season": "spring",
-      "season_year": 2009,
-      "episode_count": 25,
-      "episode_duration_min": 24,
-      "studios": [
-        "GONZO",
-        "Picture Magic"
-      ],
-      "main_cast": [
-        {
-          "character": "宮永咲",
-          "voice_actor": "植田佳奈"
-        },
-        {
-          "character": "原村和",
-          "voice_actor": "小清水亜美"
-        },
-        {
-          "character": "片岡優希",
-          "voice_actor": "釘宮理恵"
-        },
-        {
-          "character": "須賀京太郎",
-          "voice_actor": "福山潤"
-        },
-        {
-          "character": "竹井久",
-          "voice_actor": "伊藤静"
-        },
-        {
-          "character": "染谷まこ",
-          "voice_actor": "白石涼子"
-        }
-      ],
-      "average_score": 72,
-      "popularity": 26228,
-      "yuri_tag_rank": 89,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5671-XVYut4FxhrLQ.png",
-      "cover_source_url": "https://anilist.co/anime/5671",
-      "source_url": "https://anilist.co/anime/5671",
-      "related_work_id": "c16aa1742daefabd396a1f58f",
-      "related_work_slug": "saki"
     },
     {
       "id": "a1b5c456267a382bacc1f2b93",
@@ -15229,49 +15229,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100010-FCSVBvRZ6Ifl.png",
       "cover_source_url": "https://anilist.co/anime/100010",
       "source_url": "https://anilist.co/anime/100010",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "add003b1e8d237a4b0ec4a07e",
-      "slug": "nana",
-      "anilist_id": 877,
-      "mal_id": 877,
-      "title_ja": "NANA-ナナ-",
-      "title_romaji": "NANA",
-      "title_en": "NANA",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2006-04-05",
-      "end_date": "2007-03-28",
-      "season": "spring",
-      "season_year": 2006,
-      "episode_count": 47,
-      "episode_duration_min": 23,
-      "studios": [
-        "MADHOUSE"
-      ],
-      "main_cast": [
-        {
-          "character": "小松奈々",
-          "voice_actor": "KAORI."
-        },
-        {
-          "character": "大崎ナナ",
-          "voice_actor": "朴璐美"
-        }
-      ],
-      "average_score": 85,
-      "popularity": 215921,
-      "yuri_tag_rank": 56,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx877-6BUYEWp8By8j.png",
-      "cover_source_url": "https://anilist.co/anime/877",
-      "source_url": "https://anilist.co/anime/877",
       "related_work_id": null,
       "related_work_slug": null
     },

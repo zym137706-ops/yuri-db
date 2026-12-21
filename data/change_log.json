@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T03:55:37.196985+00:00",
-  "total": 1655,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-21T08:00:47.569422+00:00",
+  "total": 1662,
+  "latest_run_entries": 7,
   "entries": [
     {
       "entity_type": "work",
@@ -18207,6 +18207,83 @@
       "new_value": "none",
       "source_id": null,
       "detected_at": "2026-12-17T09:15:24.940503+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c67b2c390d1cbf0ea74518167",
+      "work_id": "c67b2c390d1cbf0ea74518167",
+      "change_type": "updated",
+      "field_name": "title_zh_tw",
+      "old_value": "#辣妹與辣妹的百合",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c67b2c390d1cbf0ea74518167",
+      "work_id": "c67b2c390d1cbf0ea74518167",
+      "change_type": "updated",
+      "field_name": "volume_count_zh_tw",
+      "old_value": "1",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c67b2c390d1cbf0ea74518167",
+      "work_id": "c67b2c390d1cbf0ea74518167",
+      "change_type": "updated",
+      "field_name": "publisher_ja",
+      "old_value": "一迅社",
+      "new_value": "小学館",
+      "source_id": "https://ndlsearch.ndl.go.jp/books/R100000002-I034477650",
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c803245e0ff2a71825a87b6e4",
+      "work_id": "c803245e0ff2a71825a87b6e4",
+      "change_type": "updated",
+      "field_name": "volume_count_zh_tw",
+      "old_value": "3",
+      "new_value": "4",
+      "source_id": null,
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "volume",
+      "entity_id": "c803245e0ff2a71825a87b6e4:zh_tw:4",
+      "work_id": "c803245e0ff2a71825a87b6e4",
+      "change_type": "created",
+      "field_name": "zh_tw_volume",
+      "old_value": null,
+      "new_value": "v4 ISBN=9786260290498",
+      "source_id": null,
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c2c8fd4128b31369f1c6d01a0",
+      "work_id": "c2c8fd4128b31369f1c6d01a0",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "超深宇宙より愛をこめて",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ce4f2e216fa0cda0210fd9f1c",
+      "work_id": "ce4f2e216fa0cda0210fd9f1c",
+      "change_type": "deleted",
+      "field_name": null,
+      "old_value": "超深宇宙より愛をこめて",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-21T08:00:47.569422+00:00"
     }
   ]
 }

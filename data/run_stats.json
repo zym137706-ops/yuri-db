@@ -2,15 +2,15 @@
   {
     "source_id": "ja_yurihime",
     "status": "ok",
-    "items_seen": 40,
+    "items_seen": 36,
     "fetches": [
       {
         "url": "https://www.ichijinsha.co.jp/yurihime/",
         "status_kind": "ok",
         "http": 200,
-        "bytes": 53362,
-        "sha256": "f2fa4cedd62a219c",
-        "raw": "data/raw/ja_yurihime/20261214T162903-f2fa4ced.html",
+        "bytes": 50282,
+        "sha256": "f67a745b29977150",
+        "raw": "data/raw/ja_yurihime/20261221T075949-f67a745b.html",
         "error": ""
       }
     ],
@@ -29,7 +29,7 @@
         "http": 200,
         "bytes": 51662,
         "sha256": "5eeb38c195274893",
-        "raw": "data/raw/ja_galette/20261214T162906-5eeb38c1.html",
+        "raw": "data/raw/ja_galette/20261221T075952-5eeb38c1.html",
         "error": ""
       }
     ],
@@ -46,14 +46,26 @@
         "url": "https://www.tongli.com.tw/ThemeGL.aspx?page=1&s=1",
         "status_kind": "ok",
         "http": 200,
-        "bytes": 35178,
-        "sha256": "cbcabfc70f7258cb",
-        "raw": "data/raw/tw_tongli/20261214T162907-cbcabfc7.html",
+        "bytes": 35318,
+        "sha256": "512834980c1828dc",
+        "raw": "data/raw/tw_tongli/20261221T075953-51283498.html",
         "error": ""
       }
     ],
     "robots": [
       "ok (75 bytes)"
+    ]
+  },
+  {
+    "source_id": "tw_tongli",
+    "status": "ok",
+    "items_seen": 1,
+    "fetches": [
+      {
+        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=AF0323004A",
+        "status_kind": "ok",
+        "http": 200
+      }
     ]
   },
   {
@@ -333,32 +345,20 @@
     ]
   },
   {
-    "source_id": "tw_tongli",
-    "status": "ok",
-    "items_seen": 1,
-    "fetches": [
-      {
-        "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=SC1178001",
-        "status_kind": "ok",
-        "http": 200
-      }
-    ]
-  },
-  {
     "source_id": "ja_openbd",
     "status": "ok",
     "items_seen": 0,
     "fetches": [
       {
-        "url": "https://api.openbd.jp/v1/get?isbn=9786260228774,9786260253745,9786260258993,9786260259495,9786260268763,9786260269630,9786260274269,9786260275334,9786260280369,9786260280529",
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260228774,9786260253745,9786260258993,9786260259495,9786260268763,9786260269630,9786260275334,9786260280369,9786260280529,9786260280574",
         "status_kind": "ok"
       },
       {
-        "url": "https://api.openbd.jp/v1/get?isbn=9786260280574,9786260280628,9786260281021,9786260281168,9786260281618,9786260283926,9786260284893,9786260284909,9786260284916,9786260286378",
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260280628,9786260281021,9786260281168,9786260281618,9786260283926,9786260284893,9786260284909,9786260284916,9786260286378,9786260287351",
         "status_kind": "ok"
       },
       {
-        "url": "https://api.openbd.jp/v1/get?isbn=9786260287351,9786260287436,9786260288976,9786260288983",
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260287436,9786260288976,9786260288983,9786260290498",
         "status_kind": "ok"
       }
     ]

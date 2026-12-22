@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:29:28.972907+00:00",
+  "generated_at": "2026-12-22T20:41:40.186164+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -9486,6 +9486,49 @@
       "related_work_slug": null
     },
     {
+      "id": "a125fef6bb3a4eaaf485ea5c1",
+      "slug": "hanamonogatari",
+      "anilist_id": 20593,
+      "mal_id": 21855,
+      "title_ja": "花物語",
+      "title_romaji": "Hanamonogatari",
+      "title_en": "Hanamonogatari",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "light_novel",
+      "status": "finished",
+      "start_date": "2014-08-16",
+      "end_date": "2014-08-16",
+      "season": "summer",
+      "season_year": 2014,
+      "episode_count": 5,
+      "episode_duration_min": 24,
+      "studios": [
+        "Shaft"
+      ],
+      "main_cast": [
+        {
+          "character": "神原駿河",
+          "voice_actor": "沢城みゆき"
+        },
+        {
+          "character": "沼地蠟花",
+          "voice_actor": "阿澄佳奈"
+        }
+      ],
+      "average_score": 78,
+      "popularity": 125241,
+      "yuri_tag_rank": 71,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20593-ri6S0Qt3mFkv.jpg",
+      "cover_source_url": "https://anilist.co/anime/20593",
+      "source_url": "https://anilist.co/anime/20593",
+      "related_work_id": "cbf8837f3ce52407bead6870c",
+      "related_work_slug": "w-bf8837f3ce"
+    },
+    {
       "id": "a5e1987bc3f6f898ca6f14199",
       "slug": "fate-kaleid-liner-prismaillya-2wei",
       "anilist_id": 20467,
@@ -9841,49 +9884,6 @@
       "source_url": "https://anilist.co/anime/20991",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "a125fef6bb3a4eaaf485ea5c1",
-      "slug": "hanamonogatari",
-      "anilist_id": 20593,
-      "mal_id": 21855,
-      "title_ja": "花物語",
-      "title_romaji": "Hanamonogatari",
-      "title_en": "Hanamonogatari",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "light_novel",
-      "status": "finished",
-      "start_date": "2014-08-16",
-      "end_date": "2014-08-16",
-      "season": "summer",
-      "season_year": 2014,
-      "episode_count": 5,
-      "episode_duration_min": 24,
-      "studios": [
-        "Shaft"
-      ],
-      "main_cast": [
-        {
-          "character": "神原駿河",
-          "voice_actor": "沢城みゆき"
-        },
-        {
-          "character": "沼地蠟花",
-          "voice_actor": "阿澄佳奈"
-        }
-      ],
-      "average_score": 78,
-      "popularity": 125241,
-      "yuri_tag_rank": 70,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20593-ri6S0Qt3mFkv.jpg",
-      "cover_source_url": "https://anilist.co/anime/20593",
-      "source_url": "https://anilist.co/anime/20593",
-      "related_work_id": "cbf8837f3ce52407bead6870c",
-      "related_work_slug": "w-bf8837f3ce"
     },
     {
       "id": "a70f1c57eccf62e382969185b",
@@ -11582,6 +11582,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187166-ASfp7wErGrxQ.png",
       "cover_source_url": "https://anilist.co/anime/187166",
       "source_url": "https://anilist.co/anime/187166",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a676bd012e053d18b1c5d69ba",
+      "slug": "shiroi-suna-no-aquatope",
+      "anilist_id": 128545,
+      "mal_id": 46093,
+      "title_ja": "白い砂のアクアトープ",
+      "title_romaji": "Shiroi Suna no Aquatope",
+      "title_en": "The aquatope on white sand",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2021-07-09",
+      "end_date": "2021-12-17",
+      "season": "summer",
+      "season_year": 2021,
+      "episode_count": 24,
+      "episode_duration_min": 24,
+      "studios": [
+        "P.A.WORKS"
+      ],
+      "main_cast": [
+        {
+          "character": "海咲野くくる",
+          "voice_actor": "伊藤美来"
+        },
+        {
+          "character": "宮沢風花",
+          "voice_actor": "逢田梨香子"
+        }
+      ],
+      "average_score": 73,
+      "popularity": 64752,
+      "yuri_tag_rank": 62,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128545-8oL2w1DYd2ur.png",
+      "cover_source_url": "https://anilist.co/anime/128545",
+      "source_url": "https://anilist.co/anime/128545",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15025,49 +15068,6 @@
       "related_work_slug": null
     },
     {
-      "id": "ae83da6d3b58c678d61d4bd45",
-      "slug": "uma-musume-cinderella-gray-part-2",
-      "anilist_id": 195240,
-      "mal_id": 61930,
-      "title_ja": "ウマ娘 シンデレラグレイ 第2クール",
-      "title_romaji": "Uma Musume: Cinderella Gray Part 2",
-      "title_en": "Umamusume: Cinderella Gray 2nd Cour",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2025-10-05",
-      "end_date": "2025-12-21",
-      "season": "fall",
-      "season_year": 2025,
-      "episode_count": 10,
-      "episode_duration_min": 24,
-      "studios": [
-        "CygamesPictures"
-      ],
-      "main_cast": [
-        {
-          "character": "オグリキャップ",
-          "voice_actor": "高柳知葉"
-        },
-        {
-          "character": "タマモクロス",
-          "voice_actor": "大空直美"
-        }
-      ],
-      "average_score": 86,
-      "popularity": 32055,
-      "yuri_tag_rank": 57,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195240-hKcmllV6YHQT.jpg",
-      "cover_source_url": "https://anilist.co/anime/195240",
-      "source_url": "https://anilist.co/anime/195240",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "a95da59ce32b0887dc9ad39b0",
       "slug": "fairy-gone-2",
       "anilist_id": 109562,
@@ -15131,49 +15131,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx109562-IA0G6Hce2VGM.jpg",
       "cover_source_url": "https://anilist.co/anime/109562",
       "source_url": "https://anilist.co/anime/109562",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a676bd012e053d18b1c5d69ba",
-      "slug": "shiroi-suna-no-aquatope",
-      "anilist_id": 128545,
-      "mal_id": 46093,
-      "title_ja": "白い砂のアクアトープ",
-      "title_romaji": "Shiroi Suna no Aquatope",
-      "title_en": "The aquatope on white sand",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2021-07-09",
-      "end_date": "2021-12-17",
-      "season": "summer",
-      "season_year": 2021,
-      "episode_count": 24,
-      "episode_duration_min": 24,
-      "studios": [
-        "P.A.WORKS"
-      ],
-      "main_cast": [
-        {
-          "character": "海咲野くくる",
-          "voice_actor": "伊藤美来"
-        },
-        {
-          "character": "宮沢風花",
-          "voice_actor": "逢田梨香子"
-        }
-      ],
-      "average_score": 73,
-      "popularity": 64752,
-      "yuri_tag_rank": 57,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128545-8oL2w1DYd2ur.png",
-      "cover_source_url": "https://anilist.co/anime/128545",
-      "source_url": "https://anilist.co/anime/128545",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15374,6 +15331,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171099-JexoHylkSZ6r.jpg",
       "cover_source_url": "https://anilist.co/anime/171099",
       "source_url": "https://anilist.co/anime/171099",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "ae83da6d3b58c678d61d4bd45",
+      "slug": "uma-musume-cinderella-gray-part-2",
+      "anilist_id": 195240,
+      "mal_id": 61930,
+      "title_ja": "ウマ娘 シンデレラグレイ 第2クール",
+      "title_romaji": "Uma Musume: Cinderella Gray Part 2",
+      "title_en": "Umamusume: Cinderella Gray 2nd Cour",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2025-10-05",
+      "end_date": "2025-12-21",
+      "season": "fall",
+      "season_year": 2025,
+      "episode_count": 10,
+      "episode_duration_min": 24,
+      "studios": [
+        "CygamesPictures"
+      ],
+      "main_cast": [
+        {
+          "character": "オグリキャップ",
+          "voice_actor": "高柳知葉"
+        },
+        {
+          "character": "タマモクロス",
+          "voice_actor": "大空直美"
+        }
+      ],
+      "average_score": 86,
+      "popularity": 32055,
+      "yuri_tag_rank": 56,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195240-hKcmllV6YHQT.jpg",
+      "cover_source_url": "https://anilist.co/anime/195240",
+      "source_url": "https://anilist.co/anime/195240",
       "related_work_id": null,
       "related_work_slug": null
     },

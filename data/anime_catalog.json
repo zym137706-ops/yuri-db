@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:33:19.781401+00:00",
+  "generated_at": "2026-12-23T18:39:28.599794+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -180,7 +180,7 @@
         }
       ],
       "average_score": 54,
-      "popularity": 11855,
+      "popularity": 11857,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -311,7 +311,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 40270,
+      "popularity": 40281,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -401,7 +401,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 33395,
+      "popularity": 33404,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -596,7 +596,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 19264,
+      "popularity": 19266,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -639,7 +639,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 57975,
+      "popularity": 57990,
       "yuri_tag_rank": 99,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -726,7 +726,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 141740,
+      "popularity": 141772,
       "yuri_tag_rank": 98,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -820,7 +820,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 72815,
+      "popularity": 72830,
       "yuri_tag_rank": 98,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -863,7 +863,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 147574,
+      "popularity": 147607,
       "yuri_tag_rank": 97,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -965,7 +965,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 20858,
+      "popularity": 20860,
       "yuri_tag_rank": 97,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1204,7 +1204,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 17510,
+      "popularity": 17511,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1251,7 +1251,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 34497,
+      "popularity": 34498,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1294,7 +1294,7 @@
         }
       ],
       "average_score": 55,
-      "popularity": 41271,
+      "popularity": 41282,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1384,7 +1384,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 16837,
+      "popularity": 16839,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1427,8 +1427,8 @@
           "voice_actor": "上坂すみれ"
         }
       ],
-      "average_score": 65,
-      "popularity": 28075,
+      "average_score": 64,
+      "popularity": 28086,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1547,8 +1547,8 @@
           "voice_actor": "高本めぐみ"
         }
       ],
-      "average_score": 67,
-      "popularity": 20699,
+      "average_score": 68,
+      "popularity": 20705,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1591,7 +1591,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 24711,
+      "popularity": 24713,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1677,7 +1677,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 79443,
+      "popularity": 79460,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1720,7 +1720,7 @@
         }
       ],
       "average_score": 79,
-      "popularity": 22895,
+      "popularity": 22898,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1768,7 +1768,7 @@
         }
       ],
       "average_score": 52,
-      "popularity": 21590,
+      "popularity": 21591,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1856,7 +1856,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 14906,
+      "popularity": 14908,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1903,7 +1903,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 14017,
+      "popularity": 14016,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1950,7 +1950,7 @@
         }
       ],
       "average_score": 59,
-      "popularity": 7424,
+      "popularity": 7423,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2049,7 +2049,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 28439,
+      "popularity": 28444,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2210,7 +2210,7 @@
         }
       ],
       "average_score": 79,
-      "popularity": 22418,
+      "popularity": 22423,
       "yuri_tag_rank": 90,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2261,7 +2261,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 34872,
+      "popularity": 34873,
       "yuri_tag_rank": 90,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2321,7 +2321,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 26236,
+      "popularity": 26238,
       "yuri_tag_rank": 90,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2376,7 +2376,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 13518,
+      "popularity": 13519,
       "yuri_tag_rank": 90,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2443,7 +2443,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 12569,
+      "popularity": 12571,
       "yuri_tag_rank": 89,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2486,7 +2486,7 @@
         }
       ],
       "average_score": 48,
-      "popularity": 46597,
+      "popularity": 46610,
       "yuri_tag_rank": 89,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2576,7 +2576,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 40726,
+      "popularity": 40734,
       "yuri_tag_rank": 88,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2623,7 +2623,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 77021,
+      "popularity": 77041,
       "yuri_tag_rank": 88,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2704,7 +2704,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 48084,
+      "popularity": 48089,
       "yuri_tag_rank": 87,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2799,7 +2799,7 @@
         }
       ],
       "average_score": 52,
-      "popularity": 45354,
+      "popularity": 45363,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2885,7 +2885,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 83698,
+      "popularity": 83719,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2928,7 +2928,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 19975,
+      "popularity": 19981,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3059,7 +3059,7 @@
       ],
       "main_cast": [],
       "average_score": 68,
-      "popularity": 1029,
+      "popularity": 1027,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3106,7 +3106,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 10123,
+      "popularity": 10124,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3216,7 +3216,7 @@
         }
       ],
       "average_score": 50,
-      "popularity": 6861,
+      "popularity": 6862,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3398,7 +3398,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 47702,
+      "popularity": 47706,
       "yuri_tag_rank": 84,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3430,7 +3430,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 63,
-      "popularity": 6231,
+      "popularity": 6230,
       "yuri_tag_rank": 84,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3524,7 +3524,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 90427,
+      "popularity": 90433,
       "yuri_tag_rank": 83,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3567,7 +3567,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 36271,
+      "popularity": 36275,
       "yuri_tag_rank": 83,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3736,7 +3736,7 @@
         }
       ],
       "average_score": 59,
-      "popularity": 5255,
+      "popularity": 5253,
       "yuri_tag_rank": 83,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3787,7 +3787,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 18981,
+      "popularity": 18982,
       "yuri_tag_rank": 82,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3855,7 +3855,7 @@
         }
       ],
       "average_score": 51,
-      "popularity": 6498,
+      "popularity": 6499,
       "yuri_tag_rank": 82,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3922,7 +3922,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 52798,
+      "popularity": 52805,
       "yuri_tag_rank": 82,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4077,7 +4077,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 1061,
+      "popularity": 1059,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4128,7 +4128,7 @@
         }
       ],
       "average_score": 49,
-      "popularity": 2883,
+      "popularity": 2882,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4255,7 +4255,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 50281,
+      "popularity": 50285,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4307,7 +4307,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 36890,
+      "popularity": 36892,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4393,7 +4393,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 18239,
+      "popularity": 18236,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4460,7 +4460,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 5267,
+      "popularity": 5266,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4608,7 +4608,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 6692,
+      "popularity": 6691,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4649,7 +4649,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 6081,
+      "popularity": 6078,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4690,7 +4690,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 7784,
+      "popularity": 7783,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4737,7 +4737,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 37996,
+      "popularity": 38002,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4784,7 +4784,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 14266,
+      "popularity": 14269,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4839,7 +4839,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 19955,
+      "popularity": 19954,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4882,7 +4882,7 @@
         }
       ],
       "average_score": 57,
-      "popularity": 5700,
+      "popularity": 5701,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4968,7 +4968,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 37950,
+      "popularity": 37948,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5062,7 +5062,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 77737,
+      "popularity": 77773,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5117,7 +5117,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 41708,
+      "popularity": 41712,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5202,7 +5202,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 4848,
+      "popularity": 4847,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5241,7 +5241,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 8623,
+      "popularity": 8621,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5292,7 +5292,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 5549,
+      "popularity": 5547,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5343,7 +5343,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 2977,
+      "popularity": 2976,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5473,7 +5473,7 @@
         }
       ],
       "average_score": 58,
-      "popularity": 57477,
+      "popularity": 57482,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5555,7 +5555,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 3731,
+      "popularity": 3729,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5748,7 +5748,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 11107,
+      "popularity": 11111,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5811,7 +5811,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 32373,
+      "popularity": 32377,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5854,7 +5854,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 69451,
+      "popularity": 69459,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5978,7 +5978,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 72036,
+      "popularity": 72044,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6041,7 +6041,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 2836,
+      "popularity": 2834,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6104,7 +6104,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 2223,
+      "popularity": 2221,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6214,7 +6214,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 2721,
+      "popularity": 2719,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6269,7 +6269,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 140797,
+      "popularity": 140826,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6324,7 +6324,7 @@
         }
       ],
       "average_score": 54,
-      "popularity": 1182,
+      "popularity": 1184,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6461,7 +6461,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 7800,
+      "popularity": 7801,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6529,7 +6529,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 4102,
+      "popularity": 4103,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6596,7 +6596,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 17438,
+      "popularity": 17439,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6659,7 +6659,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 3713,
+      "popularity": 3711,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6718,7 +6718,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 5644,
+      "popularity": 5643,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6844,7 +6844,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 4368,
+      "popularity": 4367,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6905,7 +6905,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 3191,
+      "popularity": 3189,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7038,7 +7038,7 @@
         }
       ],
       "average_score": 50,
-      "popularity": 1940,
+      "popularity": 1939,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7084,7 +7084,7 @@
           "voice_actor": "大坪由佳"
         }
       ],
-      "average_score": 61,
+      "average_score": 60,
       "popularity": 5162,
       "yuri_tag_rank": 79,
       "is_adult": false,
@@ -7140,7 +7140,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 50612,
+      "popularity": 50619,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7185,7 +7185,7 @@
         }
       ],
       "average_score": 49,
-      "popularity": 1315,
+      "popularity": 1314,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7279,7 +7279,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 9727,
+      "popularity": 9726,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7346,7 +7346,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 13306,
+      "popularity": 13304,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7389,7 +7389,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 74469,
+      "popularity": 74494,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7428,7 +7428,7 @@
         }
       ],
       "average_score": 52,
-      "popularity": 4334,
+      "popularity": 4336,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7475,7 +7475,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 78901,
+      "popularity": 78913,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7526,7 +7526,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 66040,
+      "popularity": 66045,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7620,7 +7620,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 13756,
+      "popularity": 13758,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7671,7 +7671,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 23313,
+      "popularity": 23314,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7805,7 +7805,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 19931,
+      "popularity": 19937,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7872,7 +7872,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 6775,
+      "popularity": 6773,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7931,7 +7931,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 52839,
+      "popularity": 52869,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8033,7 +8033,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 17275,
+      "popularity": 17276,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8139,7 +8139,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 9236,
+      "popularity": 9235,
       "yuri_tag_rank": 76,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8233,7 +8233,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 13896,
+      "popularity": 13899,
       "yuri_tag_rank": 75,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8276,7 +8276,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 104265,
+      "popularity": 104287,
       "yuri_tag_rank": 75,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8343,7 +8343,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 5273,
+      "popularity": 5272,
       "yuri_tag_rank": 75,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8398,7 +8398,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 11193,
+      "popularity": 11197,
       "yuri_tag_rank": 75,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8449,7 +8449,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 30099,
+      "popularity": 30100,
       "yuri_tag_rank": 75,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8496,7 +8496,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 35375,
+      "popularity": 35382,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8666,7 +8666,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 75669,
+      "popularity": 75677,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8760,7 +8760,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 72562,
+      "popularity": 72571,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8823,7 +8823,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 46424,
+      "popularity": 46436,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8866,7 +8866,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 9443,
+      "popularity": 9441,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8980,7 +8980,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 33395,
+      "popularity": 33396,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9090,7 +9090,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 337517,
+      "popularity": 337593,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9133,7 +9133,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 63632,
+      "popularity": 63648,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9196,7 +9196,7 @@
         }
       ],
       "average_score": 80,
-      "popularity": 7829,
+      "popularity": 7827,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9291,7 +9291,7 @@
         }
       ],
       "average_score": 51,
-      "popularity": 10364,
+      "popularity": 10365,
       "yuri_tag_rank": 72,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9334,7 +9334,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 14414,
+      "popularity": 14418,
       "yuri_tag_rank": 72,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9377,7 +9377,7 @@
         }
       ],
       "average_score": 81,
-      "popularity": 218245,
+      "popularity": 218296,
       "yuri_tag_rank": 72,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9518,7 +9518,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 125241,
+      "popularity": 125258,
       "yuri_tag_rank": 71,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9573,7 +9573,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 45725,
+      "popularity": 45734,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9620,7 +9620,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 14203,
+      "popularity": 14208,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9675,7 +9675,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 18142,
+      "popularity": 18140,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9832,7 +9832,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 28214,
+      "popularity": 28217,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9875,7 +9875,7 @@
         }
       ],
       "average_score": 59,
-      "popularity": 23972,
+      "popularity": 23976,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9941,8 +9941,8 @@
           "voice_actor": "日笠陽子"
         }
       ],
-      "average_score": 74,
-      "popularity": 5176,
+      "average_score": 75,
+      "popularity": 5175,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10056,7 +10056,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 22314,
+      "popularity": 22315,
       "yuri_tag_rank": 69,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10107,7 +10107,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 31898,
+      "popularity": 31927,
       "yuri_tag_rank": 69,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10158,7 +10158,7 @@
         }
       ],
       "average_score": 81,
-      "popularity": 169467,
+      "popularity": 169502,
       "yuri_tag_rank": 69,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10213,7 +10213,7 @@
         }
       ],
       "average_score": 55,
-      "popularity": 15732,
+      "popularity": 15731,
       "yuri_tag_rank": 68,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10272,13 +10272,68 @@
         }
       ],
       "average_score": 56,
-      "popularity": 24908,
+      "popularity": 24909,
       "yuri_tag_rank": 68,
       "is_adult": false,
       "country_of_origin": "JP",
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx4719-je2iLM7t0jsd.jpg",
       "cover_source_url": "https://anilist.co/anime/4719",
       "source_url": "https://anilist.co/anime/4719",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a40862fa054ffa15bbfb63aef",
+      "slug": "girls-band-cry",
+      "anilist_id": 164212,
+      "mal_id": 55102,
+      "title_ja": "ガールズバンドクライ",
+      "title_romaji": "GIRLS BAND CRY",
+      "title_en": "Girls Band Cry",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2024-04-06",
+      "end_date": "2024-06-29",
+      "season": "spring",
+      "season_year": 2024,
+      "episode_count": 13,
+      "episode_duration_min": 24,
+      "studios": [
+        "Toei Animation"
+      ],
+      "main_cast": [
+        {
+          "character": "井芹仁菜",
+          "voice_actor": "理名"
+        },
+        {
+          "character": "河原木桃香",
+          "voice_actor": "夕莉"
+        },
+        {
+          "character": "安和すばる",
+          "voice_actor": "美怜"
+        },
+        {
+          "character": "海老塚智",
+          "voice_actor": "凪都"
+        },
+        {
+          "character": "ルパ",
+          "voice_actor": "朱李"
+        }
+      ],
+      "average_score": 83,
+      "popularity": 70053,
+      "yuri_tag_rank": 67,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx164212-eKh15LQxkTEx.jpg",
+      "cover_source_url": "https://anilist.co/anime/164212",
+      "source_url": "https://anilist.co/anime/164212",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -10339,7 +10394,7 @@
         }
       ],
       "average_score": 52,
-      "popularity": 7685,
+      "popularity": 7684,
       "yuri_tag_rank": 67,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10571,7 +10626,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 29739,
+      "popularity": 29741,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10626,68 +10681,13 @@
         }
       ],
       "average_score": 66,
-      "popularity": 16956,
+      "popularity": 16954,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx101013-hFT0b0mqC1oY.jpg",
       "cover_source_url": "https://anilist.co/anime/101013",
       "source_url": "https://anilist.co/anime/101013",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a40862fa054ffa15bbfb63aef",
-      "slug": "girls-band-cry",
-      "anilist_id": 164212,
-      "mal_id": 55102,
-      "title_ja": "ガールズバンドクライ",
-      "title_romaji": "GIRLS BAND CRY",
-      "title_en": "Girls Band Cry",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2024-04-06",
-      "end_date": "2024-06-29",
-      "season": "spring",
-      "season_year": 2024,
-      "episode_count": 13,
-      "episode_duration_min": 24,
-      "studios": [
-        "Toei Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "井芹仁菜",
-          "voice_actor": "理名"
-        },
-        {
-          "character": "河原木桃香",
-          "voice_actor": "夕莉"
-        },
-        {
-          "character": "安和すばる",
-          "voice_actor": "美怜"
-        },
-        {
-          "character": "海老塚智",
-          "voice_actor": "凪都"
-        },
-        {
-          "character": "ルパ",
-          "voice_actor": "朱李"
-        }
-      ],
-      "average_score": 83,
-      "popularity": 70053,
-      "yuri_tag_rank": 66,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx164212-eKh15LQxkTEx.jpg",
-      "cover_source_url": "https://anilist.co/anime/164212",
-      "source_url": "https://anilist.co/anime/164212",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -10744,7 +10744,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 11467,
+      "popularity": 11468,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10799,7 +10799,7 @@
         }
       ],
       "average_score": 60,
-      "popularity": 17255,
+      "popularity": 17253,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10905,7 +10905,7 @@
         }
       ],
       "average_score": 80,
-      "popularity": 182997,
+      "popularity": 183048,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10939,7 +10939,7 @@
       ],
       "main_cast": [],
       "average_score": 55,
-      "popularity": 1143,
+      "popularity": 1142,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11033,7 +11033,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 66693,
+      "popularity": 66695,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11120,7 +11120,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 49596,
+      "popularity": 49606,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11171,7 +11171,7 @@
         }
       ],
       "average_score": 80,
-      "popularity": 155818,
+      "popularity": 155859,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11351,7 +11351,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 31373,
+      "popularity": 31384,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11474,7 +11474,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 25151,
+      "popularity": 25156,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11618,7 +11618,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 64752,
+      "popularity": 64762,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11665,7 +11665,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 21984,
+      "popularity": 21986,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11728,7 +11728,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 16432,
+      "popularity": 16430,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11916,7 +11916,7 @@
         }
       ],
       "average_score": 58,
-      "popularity": 17643,
+      "popularity": 17645,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11967,7 +11967,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 21491,
+      "popularity": 21497,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12006,7 +12006,7 @@
         }
       ],
       "average_score": 80,
-      "popularity": 263137,
+      "popularity": 263228,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12094,7 +12094,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 3478,
+      "popularity": 3477,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12141,7 +12141,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 27028,
+      "popularity": 27030,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12200,7 +12200,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 39713,
+      "popularity": 39725,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12310,7 +12310,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 8712,
+      "popularity": 8711,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12398,7 +12398,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 37,
-      "popularity": 651,
+      "popularity": 649,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12441,7 +12441,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 36330,
+      "popularity": 36332,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12500,7 +12500,7 @@
         }
       ],
       "average_score": 62,
-      "popularity": 14327,
+      "popularity": 14326,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12567,7 +12567,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 19139,
+      "popularity": 19140,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12634,7 +12634,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 51418,
+      "popularity": 51435,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12766,7 +12766,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 8150,
+      "popularity": 8146,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12911,7 +12911,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 18489,
+      "popularity": 18490,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13021,7 +13021,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 7361,
+      "popularity": 7365,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13167,7 +13167,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 13083,
+      "popularity": 13096,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13232,7 +13232,7 @@
         }
       ],
       "average_score": 66,
-      "popularity": 1747,
+      "popularity": 1745,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13297,7 +13297,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 1978,
+      "popularity": 1976,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13344,7 +13344,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 17858,
+      "popularity": 17860,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13411,7 +13411,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 17723,
+      "popularity": 17724,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13521,7 +13521,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 81706,
+      "popularity": 81726,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13580,7 +13580,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 54937,
+      "popularity": 54949,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13639,7 +13639,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 5076,
+      "popularity": 5077,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13773,7 +13773,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 33905,
+      "popularity": 33908,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13840,7 +13840,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 5984,
+      "popularity": 5983,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14060,7 +14060,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 50064,
+      "popularity": 50085,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14127,7 +14127,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 10823,
+      "popularity": 10825,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14247,7 +14247,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 33265,
+      "popularity": 33268,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14306,7 +14306,7 @@
         }
       ],
       "average_score": 55,
-      "popularity": 64958,
+      "popularity": 64976,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14436,7 +14436,7 @@
         }
       ],
       "average_score": 59,
-      "popularity": 5612,
+      "popularity": 5611,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14483,7 +14483,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 79451,
+      "popularity": 79473,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14609,7 +14609,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 338116,
+      "popularity": 338237,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14723,7 +14723,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 6331,
+      "popularity": 6329,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14837,7 +14837,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 50303,
+      "popularity": 50309,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14888,7 +14888,7 @@
         }
       ],
       "average_score": 79,
-      "popularity": 425238,
+      "popularity": 425338,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15006,7 +15006,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 112423,
+      "popularity": 112449,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15179,7 +15179,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 77310,
+      "popularity": 77324,
       "yuri_tag_rank": 57,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15406,7 +15406,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 55040,
+      "popularity": 55053,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15461,7 +15461,7 @@
         }
       ],
       "average_score": 67,
-      "popularity": 38024,
+      "popularity": 38029,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15516,7 +15516,7 @@
         }
       ],
       "average_score": 63,
-      "popularity": 13620,
+      "popularity": 13623,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15610,7 +15610,7 @@
         }
       ],
       "average_score": 87,
-      "popularity": 278838,
+      "popularity": 278991,
       "yuri_tag_rank": 55,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15653,7 +15653,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 29232,
+      "popularity": 29234,
       "yuri_tag_rank": 55,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15700,7 +15700,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 26728,
+      "popularity": 26730,
       "yuri_tag_rank": 55,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15798,7 +15798,7 @@
         }
       ],
       "average_score": 80,
-      "popularity": 55777,
+      "popularity": 55790,
       "yuri_tag_rank": 55,
       "is_adult": false,
       "country_of_origin": "JP",

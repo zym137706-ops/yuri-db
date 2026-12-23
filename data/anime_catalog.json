@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:01:22.250107+00:00",
+  "generated_at": "2026-12-23T09:33:19.781401+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -438,7 +438,7 @@
         }
       ],
       "average_score": 57,
-      "popularity": 1875,
+      "popularity": 1873,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -470,7 +470,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 60,
-      "popularity": 766,
+      "popularity": 767,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -683,7 +683,7 @@
         }
       ],
       "average_score": 65,
-      "popularity": 48117,
+      "popularity": 48134,
       "yuri_tag_rank": 98,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -777,7 +777,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 59255,
+      "popularity": 59279,
       "yuri_tag_rank": 98,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -918,7 +918,7 @@
         }
       ],
       "average_score": 79,
-      "popularity": 24882,
+      "popularity": 24899,
       "yuri_tag_rank": 97,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1008,7 +1008,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 71084,
+      "popularity": 71114,
       "yuri_tag_rank": 97,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1051,7 +1051,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 61875,
+      "popularity": 61928,
       "yuri_tag_rank": 96,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1085,24 +1085,24 @@
       ],
       "main_cast": [
         {
-          "character": "瑠璃葉るら",
-          "voice_actor": "花井美春"
-        },
-        {
-          "character": "涼風涼",
-          "voice_actor": "松岡美里"
-        },
-        {
           "character": "優谷優",
           "voice_actor": "橘杏咲"
         },
         {
           "character": "水鳥亜鳥",
           "voice_actor": "花宮初奈"
+        },
+        {
+          "character": "涼風涼",
+          "voice_actor": "松岡美里"
+        },
+        {
+          "character": "瑠璃葉るら",
+          "voice_actor": "花井美春"
         }
       ],
       "average_score": 72,
-      "popularity": 21335,
+      "popularity": 21344,
       "yuri_tag_rank": 95,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1157,7 +1157,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 82011,
+      "popularity": 82036,
       "yuri_tag_rank": 95,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1337,7 +1337,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 45960,
+      "popularity": 46389,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1471,7 +1471,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 8758,
+      "popularity": 8776,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1505,7 +1505,7 @@
       ],
       "main_cast": [],
       "average_score": 74,
-      "popularity": 6321,
+      "popularity": 6322,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1634,7 +1634,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 40790,
+      "popularity": 40882,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2104,7 +2104,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 15057,
+      "popularity": 15075,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2155,7 +2155,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 93633,
+      "popularity": 93655,
       "yuri_tag_rank": 91,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2520,12 +2520,12 @@
       ],
       "main_cast": [
         {
-          "character": "ヴィルヘイズ",
-          "voice_actor": "鈴代紗弓"
-        },
-        {
           "character": "テラコマリ・ガンデスブラッド",
           "voice_actor": "楠木ともり"
+        },
+        {
+          "character": "ヴィルヘイズ",
+          "voice_actor": "鈴代紗弓"
         },
         {
           "character": "カレン・エルヴェシアス",
@@ -2533,7 +2533,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 56437,
+      "popularity": 56455,
       "yuri_tag_rank": 88,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2655,7 +2655,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 78,
-      "popularity": 1540,
+      "popularity": 1538,
       "yuri_tag_rank": 88,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2752,7 +2752,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 2501,
+      "popularity": 2500,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2833,16 +2833,16 @@
       ],
       "main_cast": [
         {
-          "character": "ミルキット",
-          "voice_actor": "伊藤美来"
-        },
-        {
           "character": "フラム・アプリコット",
           "voice_actor": "七瀬彩夏"
+        },
+        {
+          "character": "ミルキット",
+          "voice_actor": "伊藤美来"
         }
       ],
       "average_score": 64,
-      "popularity": 30492,
+      "popularity": 30517,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2983,7 +2983,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 30067,
+      "popularity": 30069,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3024,7 +3024,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 605,
+      "popularity": 603,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3331,7 +3331,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 9273,
+      "popularity": 9271,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3473,7 +3473,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 1773,
+      "popularity": 1771,
       "yuri_tag_rank": 83,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4040,7 +4040,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 21977,
+      "popularity": 21986,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4167,7 +4167,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 33804,
+      "popularity": 33811,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4507,7 +4507,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 45988,
+      "popularity": 46005,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4567,7 +4567,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 3295,
+      "popularity": 3294,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6163,7 +6163,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 2941,
+      "popularity": 2939,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6952,7 +6952,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 3695,
+      "popularity": 3698,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6995,7 +6995,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 45152,
+      "popularity": 45161,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7974,7 +7974,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 31223,
+      "popularity": 31224,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8088,7 +8088,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 4266,
+      "popularity": 4278,
       "yuri_tag_rank": 76,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8540,7 +8540,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 6557,
+      "popularity": 6642,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8572,7 +8572,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": null,
-      "popularity": 19691,
+      "popularity": 19702,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8623,7 +8623,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 26671,
+      "popularity": 26677,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8657,12 +8657,12 @@
       ],
       "main_cast": [
         {
-          "character": "ミオリネ・レンブラン",
-          "voice_actor": "Lynn"
-        },
-        {
           "character": "スレッタ・マーキュリー",
           "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "ミオリネ・レンブラン",
+          "voice_actor": "Lynn"
         }
       ],
       "average_score": 78,
@@ -9458,24 +9458,24 @@
           "voice_actor": "天城サリー"
         },
         {
-          "character": "禰智禍さま",
-          "voice_actor": "星希成奏"
-        },
-        {
           "character": "猛毒電波少女☆パープル・ロリポップ",
           "voice_actor": "川口莉奈"
         },
         {
-          "character": "かちぇ",
-          "voice_actor": "永瀬アンナ"
-        },
-        {
           "character": "獄薔薇美血華",
           "voice_actor": "椎名桜月"
+        },
+        {
+          "character": "禰智禍さま",
+          "voice_actor": "星希成奏"
+        },
+        {
+          "character": "かちぇ",
+          "voice_actor": "永瀬アンナ"
         }
       ],
       "average_score": 68,
-      "popularity": 43008,
+      "popularity": 43036,
       "yuri_tag_rank": 71,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9730,7 +9730,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 5098,
+      "popularity": 5100,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9785,7 +9785,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 9002,
+      "popularity": 9000,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10453,7 +10453,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 23546,
+      "popularity": 23555,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10520,7 +10520,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 5727,
+      "popularity": 5742,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10681,7 +10681,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 70017,
+      "popularity": 70053,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10833,12 +10833,12 @@
       ],
       "main_cast": [
         {
-          "character": "黒鉄音羽",
-          "voice_actor": "島袋美由利"
-        },
-        {
           "character": "鈴ノ宮りりさ",
           "voice_actor": "関根明良"
+        },
+        {
+          "character": "黒鉄音羽",
+          "voice_actor": "島袋美由利"
         },
         {
           "character": "白矢環",
@@ -10850,7 +10850,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 41101,
+      "popularity": 41119,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10990,7 +10990,7 @@
         }
       ],
       "average_score": 83,
-      "popularity": 26828,
+      "popularity": 26835,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11075,8 +11075,8 @@
           "voice_actor": "若山詩音"
         }
       ],
-      "average_score": 77,
-      "popularity": 30116,
+      "average_score": 78,
+      "popularity": 30131,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11308,7 +11308,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 44768,
+      "popularity": 44820,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11388,7 +11388,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 5963,
+      "popularity": 5964,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11431,7 +11431,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 10848,
+      "popularity": 10858,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11575,7 +11575,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 2706,
+      "popularity": 2705,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11771,7 +11771,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 38617,
+      "popularity": 38656,
       "yuri_tag_rank": 61,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11822,7 +11822,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 64226,
+      "popularity": 64235,
       "yuri_tag_rank": 61,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12366,7 +12366,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 4424,
+      "popularity": 4425,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12813,7 +12813,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 5565,
+      "popularity": 5566,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12856,7 +12856,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 21220,
+      "popularity": 21230,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13076,7 +13076,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 3555,
+      "popularity": 3556,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13108,7 +13108,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 52,
-      "popularity": 575,
+      "popularity": 576,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13462,7 +13462,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 10299,
+      "popularity": 10302,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13714,7 +13714,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 29438,
+      "popularity": 29457,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13748,6 +13748,10 @@
       ],
       "main_cast": [
         {
+          "character": "カンナカムイ",
+          "voice_actor": "長縄まりあ"
+        },
+        {
           "character": "クロエ",
           "voice_actor": "上坂すみれ"
         },
@@ -13760,16 +13764,12 @@
           "voice_actor": "田村睦心"
         },
         {
-          "character": "才川リコ",
-          "voice_actor": "加藤英美里"
-        },
-        {
-          "character": "カンナカムイ",
-          "voice_actor": "長縄まりあ"
-        },
-        {
           "character": "イルル",
           "voice_actor": "嶺内ともみ"
+        },
+        {
+          "character": "才川リコ",
+          "voice_actor": "加藤英美里"
         }
       ],
       "average_score": 77,
@@ -14017,7 +14017,7 @@
         }
       ],
       "average_score": 60,
-      "popularity": 1049,
+      "popularity": 1051,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14383,7 +14383,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 67,
-      "popularity": 683,
+      "popularity": 684,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14550,7 +14550,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 4412,
+      "popularity": 4414,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14664,7 +14664,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 10978,
+      "popularity": 10983,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14790,7 +14790,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 18602,
+      "popularity": 18646,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14955,7 +14955,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 13991,
+      "popularity": 14006,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15057,7 +15057,7 @@
         }
       ],
       "average_score": 61,
-      "popularity": 4930,
+      "popularity": 4936,
       "yuri_tag_rank": 57,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15213,16 +15213,16 @@
       ],
       "main_cast": [
         {
-          "character": "冬村四織",
-          "voice_actor": "庄司宇芽香"
-        },
-        {
           "character": "三田一重",
           "voice_actor": "村瀬歩"
+        },
+        {
+          "character": "冬村四織",
+          "voice_actor": "庄司宇芽香"
         }
       ],
       "average_score": 74,
-      "popularity": 52073,
+      "popularity": 52091,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15273,7 +15273,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 14373,
+      "popularity": 14378,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15324,7 +15324,7 @@
         }
       ],
       "average_score": 84,
-      "popularity": 14304,
+      "popularity": 14302,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15367,7 +15367,7 @@
         }
       ],
       "average_score": 86,
-      "popularity": 32055,
+      "popularity": 32075,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15593,12 +15593,12 @@
       ],
       "main_cast": [
         {
-          "character": "伊地知虹夏",
-          "voice_actor": "鈴代紗弓"
-        },
-        {
           "character": "後藤ひとり",
           "voice_actor": "青山吉能"
+        },
+        {
+          "character": "伊地知虹夏",
+          "voice_actor": "鈴代紗弓"
         },
         {
           "character": "山田リョウ",

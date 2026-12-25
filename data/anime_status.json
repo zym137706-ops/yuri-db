@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:53:32.665400+00:00",
+  "generated_at": "2026-12-25T18:19:41.671532+00:00",
   "source": "an_anilist",
   "matched_works": 52,
   "matches": [
@@ -529,21 +529,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "cd51f5d991e269dcb4330d4d4",
-      "work_slug": "w-e5c3d06d11",
-      "anilist_id": 155419,
-      "title_native": "星屑テレパス",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2023-10-09",
-      "broadcast_end": "2023-12-25",
-      "studio": "Studio Gokumi",
-      "source_url": "https://anilist.co/anime/155419",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "cefa18bd5a0238eaf39e15b85",
       "work_slug": "w-efa18bd5a0",
       "anilist_id": 21776,
@@ -556,6 +541,21 @@
       "broadcast_end": "2017-04-06",
       "studio": "Kyoto Animation",
       "source_url": "https://anilist.co/anime/21776",
+      "adaptation_source": "manga"
+    },
+    {
+      "work_id": "cd51f5d991e269dcb4330d4d4",
+      "work_slug": "w-e5c3d06d11",
+      "anilist_id": 155419,
+      "title_native": "星屑テレパス",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2023-10-09",
+      "broadcast_end": "2023-12-25",
+      "studio": "Studio Gokumi",
+      "source_url": "https://anilist.co/anime/155419",
       "adaptation_source": "manga"
     },
     {

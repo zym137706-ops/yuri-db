@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:17:58.231110+00:00",
+  "generated_at": "2026-12-25T01:04:30.536511+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -8044,6 +8044,57 @@
       "related_work_slug": null
     },
     {
+      "id": "a3b0457f0a7cc3d5d735c7a5e",
+      "slug": "mahou-shoujo-lyrical-nanoha",
+      "anilist_id": 76,
+      "mal_id": 76,
+      "title_ja": "魔法少女リリカルなのは",
+      "title_romaji": "Mahou Shoujo Lyrical Nanoha",
+      "title_en": "Magical Girl Lyrical Nanoha",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2004-10-03",
+      "end_date": "2004-12-26",
+      "season": "fall",
+      "season_year": 2004,
+      "episode_count": 13,
+      "episode_duration_min": 25,
+      "studios": [
+        "Seven Arcs"
+      ],
+      "main_cast": [
+        {
+          "character": "フェイト・テスタロッサ",
+          "voice_actor": "水樹奈々"
+        },
+        {
+          "character": "高町なのは",
+          "voice_actor": "田村ゆかり"
+        },
+        {
+          "character": "アルフ",
+          "voice_actor": "桑谷夏子"
+        },
+        {
+          "character": "ユーノ・スクライア",
+          "voice_actor": "水橋かおり"
+        }
+      ],
+      "average_score": 72,
+      "popularity": 30105,
+      "yuri_tag_rank": 77,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx76-wRwZobrx9MPj.jpg",
+      "cover_source_url": "https://anilist.co/anime/76",
+      "source_url": "https://anilist.co/anime/76",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a3c5642668316c4b8e9ad1cac",
       "slug": "bang-dream-ave-mujica-prima-aurora",
       "anilist_id": 197543,
@@ -8405,57 +8456,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16123-75d67lQpU80z.png",
       "cover_source_url": "https://anilist.co/anime/16123",
       "source_url": "https://anilist.co/anime/16123",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a3b0457f0a7cc3d5d735c7a5e",
-      "slug": "mahou-shoujo-lyrical-nanoha",
-      "anilist_id": 76,
-      "mal_id": 76,
-      "title_ja": "魔法少女リリカルなのは",
-      "title_romaji": "Mahou Shoujo Lyrical Nanoha",
-      "title_en": "Magical Girl Lyrical Nanoha",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2004-10-03",
-      "end_date": "2004-12-26",
-      "season": "fall",
-      "season_year": 2004,
-      "episode_count": 13,
-      "episode_duration_min": 25,
-      "studios": [
-        "Seven Arcs"
-      ],
-      "main_cast": [
-        {
-          "character": "フェイト・テスタロッサ",
-          "voice_actor": "水樹奈々"
-        },
-        {
-          "character": "高町なのは",
-          "voice_actor": "田村ゆかり"
-        },
-        {
-          "character": "アルフ",
-          "voice_actor": "桑谷夏子"
-        },
-        {
-          "character": "ユーノ・スクライア",
-          "voice_actor": "水橋かおり"
-        }
-      ],
-      "average_score": 72,
-      "popularity": 30105,
-      "yuri_tag_rank": 75,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx76-wRwZobrx9MPj.jpg",
-      "cover_source_url": "https://anilist.co/anime/76",
-      "source_url": "https://anilist.co/anime/76",
       "related_work_id": null,
       "related_work_slug": null
     },

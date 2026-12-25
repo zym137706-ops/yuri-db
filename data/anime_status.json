@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T07:27:17.655407+00:00",
+  "generated_at": "2026-12-25T09:53:32.665400+00:00",
   "source": "an_anilist",
-  "matched_works": 48,
+  "matched_works": 52,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -181,6 +181,21 @@
       "broadcast_end": "2023-06-22",
       "studio": "Passione",
       "source_url": "https://anilist.co/anime/149028",
+      "adaptation_source": "manga"
+    },
+    {
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "work_slug": "w-cdf24065f7",
+      "anilist_id": 184321,
+      "title_native": "雨夜の月",
+      "status": "announced",
+      "our_status": "announced",
+      "format": "tv",
+      "episodes": null,
+      "broadcast_start": "2027-01-01",
+      "broadcast_end": null,
+      "studio": "CompTown",
+      "source_url": "https://anilist.co/anime/184321",
       "adaptation_source": "manga"
     },
     {
@@ -439,6 +454,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c89106adb5478c66e98fa9286",
+      "work_slug": "w-a0f668b4cf",
+      "anilist_id": 147864,
+      "title_native": "お兄ちゃんはおしまい！",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2023-01-05",
+      "broadcast_end": "2023-03-23",
+      "studio": "Studio Bind",
+      "source_url": "https://anilist.co/anime/147864",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "c3b021dd6ab14a6ce8fa13136",
       "work_slug": "w-e6575916a8",
       "anilist_id": 102680,
@@ -664,6 +694,36 @@
       "adaptation_source": "other"
     },
     {
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "work_slug": "w-4238aac837",
+      "anilist_id": 1629,
+      "title_native": "デビルマンレディー",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 26,
+      "broadcast_start": "1998-10-10",
+      "broadcast_end": "1999-05-08",
+      "studio": "TMS Entertainment",
+      "source_url": "https://anilist.co/anime/1629",
+      "adaptation_source": "manga"
+    },
+    {
+      "work_id": "c387ae0b492b8d4e72077893d",
+      "work_slug": "w-387ae0b492",
+      "anilist_id": 185519,
+      "title_native": "フードコートで、また明日。",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 6,
+      "broadcast_start": "2025-07-07",
+      "broadcast_end": "2025-08-11",
+      "studio": "Atelier Pontdarc",
+      "source_url": "https://anilist.co/anime/185519",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "c1c45fd312e4b20e72fadc39a",
       "work_slug": "w-149b406edb",
       "anilist_id": 159039,
@@ -695,7 +755,7 @@
     },
     {
       "work_id": "ceabb5e50c4b504fbf9f9afc1",
-      "work_slug": "star-3",
+      "work_slug": "star-4",
       "anilist_id": 9756,
       "title_native": "魔法少女まどか☆マギカ",
       "status": "finished",

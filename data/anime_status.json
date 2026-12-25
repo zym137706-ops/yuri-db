@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T01:04:30.547506+00:00",
+  "generated_at": "2026-12-25T07:27:17.655407+00:00",
   "source": "an_anilist",
-  "matched_works": 49,
+  "matched_works": 48,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -181,21 +181,6 @@
       "broadcast_end": "2023-06-22",
       "studio": "Passione",
       "source_url": "https://anilist.co/anime/149028",
-      "adaptation_source": "manga"
-    },
-    {
-      "work_id": "c7573b39178e7c44403d0b66d",
-      "work_slug": "w-cdf24065f7",
-      "anilist_id": 184321,
-      "title_native": "雨夜の月",
-      "status": "announced",
-      "our_status": "announced",
-      "format": "tv",
-      "episodes": null,
-      "broadcast_start": "2027-01-01",
-      "broadcast_end": null,
-      "studio": "CompTown",
-      "source_url": "https://anilist.co/anime/184321",
       "adaptation_source": "manga"
     },
     {
@@ -679,21 +664,6 @@
       "adaptation_source": "other"
     },
     {
-      "work_id": "ccbfdb54e0e24c04c45524967",
-      "work_slug": "w-4238aac837",
-      "anilist_id": 1629,
-      "title_native": "デビルマンレディー",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 26,
-      "broadcast_start": "1998-10-10",
-      "broadcast_end": "1999-05-08",
-      "studio": "TMS Entertainment",
-      "source_url": "https://anilist.co/anime/1629",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "c1c45fd312e4b20e72fadc39a",
       "work_slug": "w-149b406edb",
       "anilist_id": 159039,
@@ -707,6 +677,21 @@
       "studio": "CONNECT",
       "source_url": "https://anilist.co/anime/159039",
       "adaptation_source": "light_novel"
+    },
+    {
+      "work_id": "c52d04735b5afd56466458db8",
+      "work_slug": "w-fa5768cf0d",
+      "anilist_id": 201903,
+      "title_native": "超かぐや姫！",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "ona",
+      "episodes": 1,
+      "broadcast_start": "2026-01-22",
+      "broadcast_end": "2026-01-22",
+      "studio": "Studio Colorido",
+      "source_url": "https://anilist.co/anime/201903",
+      "adaptation_source": "original"
     },
     {
       "work_id": "ceabb5e50c4b504fbf9f9afc1",

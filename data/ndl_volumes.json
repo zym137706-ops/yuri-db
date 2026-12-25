@@ -1,719 +1,545 @@
 {
-  "generated_at": "2026-11-03T02:34:10.340069+00:00",
+  "generated_at": "2026-12-25T07:40:33.524745+00:00",
   "source": "ja_ndl_search_sru_opensearch",
   "endpoint": "https://ndlsearch.ndl.go.jp/api/opensearch",
   "verified_locally": true,
   "note": "NDL は 429 を返しやすいため、出力は毎回マージされる（前回取得分を失わない）。",
   "last_run_summary": {
-    "ok": 48,
-    "no_results": 11,
+    "ok": 0,
+    "no_results": 0,
     "unexpected_empty": 0,
     "rate_limited": 0,
     "network_error": 0,
-    "failed": 0
+    "failed": 59
   },
   "last_run_runs": [
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 2,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "w-67b2c390d1",
       "query_title": "#ギャルとギャルの百合"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 143,
-      "total_results": 2780,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "925",
       "query_title": ".925"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "16",
       "query_title": "16歳の身体地図"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 8,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "2dkg",
       "query_title": "2DK、Gペン、目覚まし時計。"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "w-6e2b52b6cc",
       "query_title": "4時半、コインランドリーにて。"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 135,
-      "total_results": 11242,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "aliens",
       "query_title": "Aliens"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 19,
-      "total_results": 19,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "cast-a-spell",
       "query_title": "Cast a Spell"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 6,
-      "total_results": 6,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "cherry-lip",
       "query_title": "Cherry Lip"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 111,
-      "total_results": 121,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "cry-for-the-moon",
       "query_title": "Cry for the Moon"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 134,
-      "total_results": 168,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "erena",
       "query_title": "ERENA"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 6,
-      "total_results": 21,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "ex-arm",
       "query_title": "EX-ARM"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "flowers-le-volume-sur-printemps",
       "query_title": "FLOWERS ―Le volume sur printemps- フラワーズ〈春篇〉"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 10,
-      "total_results": 15,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "fate-kaleid-liner-star",
       "query_title": "Fate/kaleid liner プリズマ☆イリヤ ツヴァイ!"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "girl-friends",
       "query_title": "GIRL FRIENDS-ガールフレンズ"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 1,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "jk-3",
       "query_title": "JKとともだちのオカン"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 76,
-      "total_results": 77,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "jewel-of-you",
       "query_title": "Jewel of you"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "liberta",
       "query_title": "LIBERTA-リベルタ"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 138,
-      "total_results": 535,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "love-fool",
       "query_title": "LOVE FOOL"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 138,
-      "total_results": 420,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "like-a-flower",
       "query_title": "Like a Flower"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 129,
-      "total_results": 3672,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "lily",
       "query_title": "Lily"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 17,
-      "total_results": 20,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "lit-a-light",
       "query_title": "Lit a Light"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 149,
-      "total_results": 2045,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "love-my-life",
       "query_title": "Love My Life"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 1,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "murcielago",
       "query_title": "MURCIÉLAGO-ムルシエラゴ-"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 115,
-      "total_results": 20271,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "mama-mama",
       "query_title": "Mama Mama"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 122,
-      "total_results": 181819,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "memories",
       "query_title": "Memories"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 1,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "moonlight-flowers",
       "query_title": "Moonlight flowers: 月下美人"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 6,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "mr",
       "query_title": "Mr.マロウブルー"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 130,
-      "total_results": 2293,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "new-game",
       "query_title": "NEW GAME!"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 19,
-      "total_results": 21,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "nomia",
       "query_title": "NOMIA"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 6,
-      "total_results": 9,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "nightmare-after-school",
       "query_title": "Nightmare After School"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 8,
-      "total_results": 8,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "nightmare-syndrome",
       "query_title": "Nightmare Syndrome"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 4,
-      "total_results": 4,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "no-marriage-no-magic",
       "query_title": "No marriage, No magic"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 4,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "obstacle",
       "query_title": "OBSTACLEシリーズ 激突のヘクセンナハト"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 85,
-      "total_results": 90,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "p-np",
       "query_title": "P=NP?"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 97,
-      "total_results": 46425,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "show",
       "query_title": "Show"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 61,
-      "total_results": 63,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "soulmate",
       "query_title": "Soulmate"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 31,
-      "total_results": 33,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "still-sick",
       "query_title": "Still Sick"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "sweetspicy-loveliptint",
       "query_title": "Sweet♡Spicy LoveLipTint"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 144,
-      "total_results": 175,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "under-the-rose",
       "query_title": "Under the Rose"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 3,
-      "total_results": 7,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "vampire-girl",
       "query_title": "Vampire girl ヴァンパイアガール"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 1,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "w-83ff1f689a",
       "query_title": "Vハンター"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 3,
-      "total_results": 3,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok"
+        "failed"
       ],
       "work_slug": "blue",
       "query_title": "blue-ブルー"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 135,
-      "total_results": 560,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "cherish",
       "query_title": "cherish"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 139,
-      "total_results": 12885,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "citrus",
       "query_title": "citrus"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "citrus-wedding-invitation",
       "query_title": "citrus Wedding Invitation"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 139,
-      "total_results": 12885,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "citrus-plus",
       "query_title": "citrus+"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 135,
-      "total_results": 42885,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "define",
       "query_title": "define"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 68,
-      "total_results": 81,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "ma-cherie",
       "query_title": "ma cherie"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "missing-rink-side-rina",
       "query_title": "missing rink: side rina"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "missing-rink-side-syuri",
       "query_title": "missing rink: side syuri"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 116,
-      "total_results": 3350,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "philosophia",
       "query_title": "philosophia"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 137,
-      "total_results": 2052,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "pretender",
       "query_title": "pretender"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 135,
-      "total_results": 7124,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "prism",
       "query_title": "prism"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 60,
-      "total_results": 68,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "she-is-beautiful",
       "query_title": "she is beautiful"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 58,
-      "total_results": 76,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "trash",
       "query_title": "trash. トラッシュ"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "urbane",
       "query_title": "urbaneー雪女ー"
     },
     {
-      "status": "no_results",
-      "total_results": 0,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "no_results"
+        "failed"
       ],
       "work_slug": "w-95cbb38275",
       "query_title": "시선의 끝"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 117,
-      "total_results": 107804687,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "ok",
-        "ok"
+        "failed"
       ],
       "work_slug": "w-4cdfa4da9d",
       "query_title": "♀×♀=♥"
     },
     {
-      "status": "ok",
-      "pages": 3,
-      "items": 1,
-      "total_results": 6,
+      "status": "failed",
+      "total_results": null,
       "page_statuses": [
-        "ok",
-        "unexpected_empty",
-        "unexpected_empty"
+        "failed"
       ],
       "work_slug": "w-5b23d8e987",
       "query_title": "〆切前には百合が捗る"

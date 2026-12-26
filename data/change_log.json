@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T07:14:10.918214+00:00",
-  "total": 1732,
-  "latest_run_entries": 11,
+  "generated_at": "2026-12-26T09:25:55.129902+00:00",
+  "total": 1734,
+  "latest_run_entries": 2,
   "entries": [
     {
       "entity_type": "work",
@@ -19054,6 +19054,28 @@
       "new_value": null,
       "source_id": null,
       "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccbfdb54e0e24c04c45524967",
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "none",
+      "new_value": "finished",
+      "source_id": "https://anilist.co/anime/1629",
+      "detected_at": "2026-12-26T09:25:55.129902+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7573b39178e7c44403d0b66d",
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "none",
+      "new_value": "announced",
+      "source_id": "https://anilist.co/anime/184321",
+      "detected_at": "2026-12-26T09:25:55.129902+00:00"
     }
   ]
 }

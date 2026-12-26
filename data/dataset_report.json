@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:14:09.545842+00:00",
+  "generated_at": "2026-12-26T09:25:53.822721+00:00",
   "source_records": {
     "yurihime": 36,
     "galette": 4,
@@ -8,7 +8,7 @@
     "total_records": 64
   },
   "works_total": 868,
-  "created_at_preserved": 865,
+  "created_at_preserved": 868,
   "by_media_type": {
     "manga": 765,
     "light_novel": 103
@@ -188,11 +188,11 @@
   "works_with_cover": 845,
   "works_with_title_zh_tw": 17,
   "works_with_title_zh_cn": 0,
-  "anime_matched": 50,
-  "works_with_anime": 50,
+  "anime_matched": 52,
+  "works_with_anime": 52,
   "ndl_volumes_added": 8,
   "works_with_ja_volumes": 15,
   "merges": [],
   "schema_errors": [],
-  "raw_files": 1419
+  "raw_files": 1393
 }

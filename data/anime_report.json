@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:54:07.927037+00:00",
+  "generated_at": "2026-12-26T09:25:53.401412+00:00",
   "total": 315,
   "by_format": {
     "tv": 180,
@@ -74,11 +74,11 @@
   "linked_works": 52,
   "schema_errors": [],
   "collection_note": "media(type: ANIME, tag: \"Yuri\")，按 POPULARITY_DESC；Yuri 标签相关度 >= 55；排除 R18；仅 日本制作。",
-  "raw_fetched": 899,
+  "raw_fetched": 900,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 166,
+    "low_rank": 167,
     "no_title": 0
   }
 }

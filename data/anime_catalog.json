@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:54:07.767193+00:00",
+  "generated_at": "2026-12-26T09:25:53.256018+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -110,15 +110,15 @@
     {
       "page": 18,
       "status": "ok",
-      "items": 49,
-      "total": 899
+      "items": 50,
+      "total": 5000
     }
   ],
-  "raw_fetched": 899,
+  "raw_fetched": 900,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 166,
+    "low_rank": 167,
     "no_title": 0
   },
   "total": 315,
@@ -438,7 +438,7 @@
         }
       ],
       "average_score": 57,
-      "popularity": 1875,
+      "popularity": 1877,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -470,7 +470,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 60,
-      "popularity": 770,
+      "popularity": 771,
       "yuri_tag_rank": 100,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -777,7 +777,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 59335,
+      "popularity": 59370,
       "yuri_tag_rank": 98,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -918,7 +918,7 @@
         }
       ],
       "average_score": 79,
-      "popularity": 24923,
+      "popularity": 24945,
       "yuri_tag_rank": 97,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1051,7 +1051,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 62006,
+      "popularity": 62038,
       "yuri_tag_rank": 96,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1102,7 +1102,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 21368,
+      "popularity": 21384,
       "yuri_tag_rank": 95,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1337,7 +1337,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 47126,
+      "popularity": 47591,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1471,7 +1471,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 8798,
+      "popularity": 8810,
       "yuri_tag_rank": 94,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1634,7 +1634,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 40994,
+      "popularity": 41047,
       "yuri_tag_rank": 93,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -1998,7 +1998,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 5095,
+      "popularity": 5099,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2104,7 +2104,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 15109,
+      "popularity": 15128,
       "yuri_tag_rank": 92,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2655,7 +2655,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 78,
-      "popularity": 1540,
+      "popularity": 1541,
       "yuri_tag_rank": 88,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2752,7 +2752,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 2507,
+      "popularity": 2512,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2842,7 +2842,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 30557,
+      "popularity": 30579,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -2983,7 +2983,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 30089,
+      "popularity": 30100,
       "yuri_tag_rank": 86,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3024,7 +3024,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 603,
+      "popularity": 605,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3331,7 +3331,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 9274,
+      "popularity": 9277,
       "yuri_tag_rank": 85,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -3473,7 +3473,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 1773,
+      "popularity": 1776,
       "yuri_tag_rank": 83,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4040,7 +4040,7 @@
         }
       ],
       "average_score": 82,
-      "popularity": 22011,
+      "popularity": 22031,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4204,7 +4204,7 @@
         }
       ],
       "average_score": 54,
-      "popularity": 1384,
+      "popularity": 1385,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -4471,6 +4471,61 @@
       "related_work_slug": null
     },
     {
+      "id": "ac7ae604cb85d211159e0ca0a",
+      "slug": "saki-zenkoku-hen",
+      "anilist_id": 16123,
+      "mal_id": 16123,
+      "title_ja": "咲-Saki-全国編",
+      "title_romaji": "Saki: Zenkoku-hen",
+      "title_en": "Saki: The Nationals",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2014-01-06",
+      "end_date": "2014-04-06",
+      "season": "winter",
+      "season_year": 2014,
+      "episode_count": 13,
+      "episode_duration_min": 24,
+      "studios": [
+        "Studio Gokumi"
+      ],
+      "main_cast": [
+        {
+          "character": "宮永咲",
+          "voice_actor": "植田佳奈"
+        },
+        {
+          "character": "原村和",
+          "voice_actor": "小清水亜美"
+        },
+        {
+          "character": "片岡優希",
+          "voice_actor": "釘宮理恵"
+        },
+        {
+          "character": "竹井久",
+          "voice_actor": "伊藤静"
+        },
+        {
+          "character": "染谷まこ",
+          "voice_actor": "白石涼子"
+        }
+      ],
+      "average_score": 73,
+      "popularity": 11201,
+      "yuri_tag_rank": 80,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16123-75d67lQpU80z.png",
+      "cover_source_url": "https://anilist.co/anime/16123",
+      "source_url": "https://anilist.co/anime/16123",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a84bef41f4d204650b5268764",
       "slug": "watashi-ni-tenshi-ga-maiorita",
       "anilist_id": 102680,
@@ -4558,7 +4613,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 46045,
+      "popularity": 46066,
       "yuri_tag_rank": 80,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -5559,7 +5614,7 @@
       ],
       "main_cast": [],
       "average_score": 61,
-      "popularity": 810,
+      "popularity": 812,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6214,7 +6269,7 @@
         }
       ],
       "average_score": 78,
-      "popularity": 2947,
+      "popularity": 2954,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -6452,7 +6507,7 @@
       ],
       "main_cast": [],
       "average_score": null,
-      "popularity": 135,
+      "popularity": 137,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7003,7 +7058,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 3708,
+      "popularity": 3710,
       "yuri_tag_rank": 79,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -7974,7 +8029,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 31237,
+      "popularity": 31255,
       "yuri_tag_rank": 77,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8139,7 +8194,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 4302,
+      "popularity": 4329,
       "yuri_tag_rank": 76,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8405,61 +8460,6 @@
       "related_work_slug": null
     },
     {
-      "id": "ac7ae604cb85d211159e0ca0a",
-      "slug": "saki-zenkoku-hen",
-      "anilist_id": 16123,
-      "mal_id": 16123,
-      "title_ja": "咲-Saki-全国編",
-      "title_romaji": "Saki: Zenkoku-hen",
-      "title_en": "Saki: The Nationals",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2014-01-06",
-      "end_date": "2014-04-06",
-      "season": "winter",
-      "season_year": 2014,
-      "episode_count": 13,
-      "episode_duration_min": 24,
-      "studios": [
-        "Studio Gokumi"
-      ],
-      "main_cast": [
-        {
-          "character": "宮永咲",
-          "voice_actor": "植田佳奈"
-        },
-        {
-          "character": "原村和",
-          "voice_actor": "小清水亜美"
-        },
-        {
-          "character": "片岡優希",
-          "voice_actor": "釘宮理恵"
-        },
-        {
-          "character": "竹井久",
-          "voice_actor": "伊藤静"
-        },
-        {
-          "character": "染谷まこ",
-          "voice_actor": "白石涼子"
-        }
-      ],
-      "average_score": 73,
-      "popularity": 11201,
-      "yuri_tag_rank": 75,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16123-75d67lQpU80z.png",
-      "cover_source_url": "https://anilist.co/anime/16123",
-      "source_url": "https://anilist.co/anime/16123",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ae33f6e885444561aaf336b94",
       "slug": "kobayashi-san-chi-no-maidragon",
       "anilist_id": 21776,
@@ -8587,7 +8587,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 6803,
+      "popularity": 6919,
       "yuri_tag_rank": 74,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -8960,7 +8960,7 @@
         }
       ],
       "average_score": 56,
-      "popularity": 6255,
+      "popularity": 6262,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9090,7 +9090,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 5271,
+      "popularity": 5276,
       "yuri_tag_rank": 73,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9475,7 +9475,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 43080,
+      "popularity": 43103,
       "yuri_tag_rank": 71,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9730,7 +9730,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 5102,
+      "popularity": 5103,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -9785,7 +9785,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 9016,
+      "popularity": 9024,
       "yuri_tag_rank": 70,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10575,7 +10575,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 5782,
+      "popularity": 5821,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -10850,7 +10850,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 41142,
+      "popularity": 41157,
       "yuri_tag_rank": 66,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11076,7 +11076,7 @@
         }
       ],
       "average_score": 77,
-      "popularity": 30148,
+      "popularity": 30163,
       "yuri_tag_rank": 65,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11308,7 +11308,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 44932,
+      "popularity": 44980,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11388,7 +11388,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 5995,
+      "popularity": 6005,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11431,7 +11431,7 @@
         }
       ],
       "average_score": 68,
-      "popularity": 10871,
+      "popularity": 10877,
       "yuri_tag_rank": 64,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11508,7 +11508,7 @@
       ],
       "main_cast": [],
       "average_score": null,
-      "popularity": 3078,
+      "popularity": 3082,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11575,7 +11575,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 2707,
+      "popularity": 2710,
       "yuri_tag_rank": 62,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -11771,7 +11771,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 38714,
+      "popularity": 38744,
       "yuri_tag_rank": 61,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12366,7 +12366,7 @@
         }
       ],
       "average_score": 75,
-      "popularity": 4441,
+      "popularity": 4452,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12813,7 +12813,7 @@
         }
       ],
       "average_score": 69,
-      "popularity": 5568,
+      "popularity": 5571,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12856,7 +12856,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 21244,
+      "popularity": 21254,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13076,7 +13076,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 3561,
+      "popularity": 3564,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13108,7 +13108,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": 52,
-      "popularity": 577,
+      "popularity": 578,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13411,7 +13411,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 1758,
+      "popularity": 1783,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13478,7 +13478,7 @@
         }
       ],
       "average_score": 73,
-      "popularity": 3485,
+      "popularity": 3497,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13596,7 +13596,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 10309,
+      "popularity": 10313,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -13765,7 +13765,7 @@
         }
       ],
       "average_score": 76,
-      "popularity": 7267,
+      "popularity": 7278,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14124,7 +14124,7 @@
       "studios": [],
       "main_cast": [],
       "average_score": null,
-      "popularity": 233,
+      "popularity": 234,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14651,7 +14651,7 @@
         }
       ],
       "average_score": 84,
-      "popularity": 68823,
+      "popularity": 68908,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14850,7 +14850,7 @@
         }
       ],
       "average_score": 71,
-      "popularity": 4419,
+      "popularity": 4422,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -14964,7 +14964,7 @@
         }
       ],
       "average_score": 64,
-      "popularity": 10991,
+      "popularity": 10999,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15188,7 +15188,7 @@
         }
       ],
       "average_score": 72,
-      "popularity": 14022,
+      "popularity": 14030,
       "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15289,8 +15289,8 @@
           "voice_actor": "橘めい"
         }
       ],
-      "average_score": 62,
-      "popularity": 4995,
+      "average_score": 63,
+      "popularity": 5028,
       "yuri_tag_rank": 57,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15478,8 +15478,8 @@
           "voice_actor": "一ノ瀬美空"
         }
       ],
-      "average_score": 72,
-      "popularity": 19424,
+      "average_score": 74,
+      "popularity": 20321,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15522,7 +15522,7 @@
         }
       ],
       "average_score": 74,
-      "popularity": 52181,
+      "popularity": 52235,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15573,7 +15573,7 @@
         }
       ],
       "average_score": 70,
-      "popularity": 14402,
+      "popularity": 14410,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15624,7 +15624,7 @@
         }
       ],
       "average_score": 84,
-      "popularity": 14319,
+      "popularity": 14324,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -15667,7 +15667,7 @@
         }
       ],
       "average_score": 86,
-      "popularity": 32124,
+      "popularity": 32151,
       "yuri_tag_rank": 56,
       "is_adult": false,
       "country_of_origin": "JP",

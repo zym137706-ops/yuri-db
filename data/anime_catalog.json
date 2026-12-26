@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:19:41.660912+00:00",
+  "generated_at": "2026-12-26T00:54:07.767193+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -118,13 +118,13 @@
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 167,
+    "low_rank": 166,
     "no_title": 0
   },
-  "total": 314,
+  "total": 315,
   "distribution": {
     "format": {
-      "tv": 179,
+      "tv": 180,
       "movie": 41,
       "ova": 30,
       "ona": 26,
@@ -135,7 +135,7 @@
     },
     "adaptation_source": {
       "manga": 119,
-      "original": 114,
+      "original": 115,
       "other": 34,
       "light_novel": 28,
       "game": 9,
@@ -145,7 +145,7 @@
     "status": {
       "finished": 302,
       "announced": 11,
-      "airing": 1
+      "airing": 2
     }
   },
   "entries": [
@@ -4471,6 +4471,57 @@
       "related_work_slug": null
     },
     {
+      "id": "a84bef41f4d204650b5268764",
+      "slug": "watashi-ni-tenshi-ga-maiorita",
+      "anilist_id": 102680,
+      "mal_id": 37993,
+      "title_ja": "私に天使が舞い降りた！",
+      "title_romaji": "Watashi ni Tenshi ga Maiorita!",
+      "title_en": "WATATEN!: an Angel Flew Down to Me",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2019-01-08",
+      "end_date": "2019-03-26",
+      "season": "winter",
+      "season_year": 2019,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Doga Kobo"
+      ],
+      "main_cast": [
+        {
+          "character": "星野みやこ",
+          "voice_actor": "上田麗奈"
+        },
+        {
+          "character": "白咲花",
+          "voice_actor": "指出毬亜"
+        },
+        {
+          "character": "星野ひなた",
+          "voice_actor": "長江里加"
+        },
+        {
+          "character": "姫坂乃愛",
+          "voice_actor": "鬼頭明里"
+        }
+      ],
+      "average_score": 69,
+      "popularity": 66057,
+      "yuri_tag_rank": 80,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx102680-75Mgrnn65PAg.png",
+      "cover_source_url": "https://anilist.co/anime/102680",
+      "source_url": "https://anilist.co/anime/102680",
+      "related_work_id": "c3b021dd6ab14a6ce8fa13136",
+      "related_work_slug": "w-e6575916a8"
+    },
+    {
       "id": "a3d2daacf8fb4a451772f318a",
       "slug": "watashi-wo-tabetai-hitodenashi",
       "anilist_id": 183385,
@@ -7486,57 +7537,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a84bef41f4d204650b5268764",
-      "slug": "watashi-ni-tenshi-ga-maiorita",
-      "anilist_id": 102680,
-      "mal_id": 37993,
-      "title_ja": "私に天使が舞い降りた！",
-      "title_romaji": "Watashi ni Tenshi ga Maiorita!",
-      "title_en": "WATATEN!: an Angel Flew Down to Me",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2019-01-08",
-      "end_date": "2019-03-26",
-      "season": "winter",
-      "season_year": 2019,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Doga Kobo"
-      ],
-      "main_cast": [
-        {
-          "character": "星野みやこ",
-          "voice_actor": "上田麗奈"
-        },
-        {
-          "character": "白咲花",
-          "voice_actor": "指出毬亜"
-        },
-        {
-          "character": "星野ひなた",
-          "voice_actor": "長江里加"
-        },
-        {
-          "character": "姫坂乃愛",
-          "voice_actor": "鬼頭明里"
-        }
-      ],
-      "average_score": 69,
-      "popularity": 66057,
-      "yuri_tag_rank": 78,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx102680-75Mgrnn65PAg.png",
-      "cover_source_url": "https://anilist.co/anime/102680",
-      "source_url": "https://anilist.co/anime/102680",
-      "related_work_id": "c3b021dd6ab14a6ce8fa13136",
-      "related_work_slug": "w-e6575916a8"
-    },
-    {
       "id": "ab9e477567e09d761f2c226f9",
       "slug": "watashi-ni-tenshi-ga-maiorita-precious-friends",
       "anilist_id": 126425,
@@ -9796,6 +9796,57 @@
       "related_work_slug": null
     },
     {
+      "id": "a4a4d8fbe32fc2fa2e2583dd5",
+      "slug": "tai-ari-deshita-ojou-sama-wa-kakutou-game-nante-shinai",
+      "anilist_id": 128757,
+      "mal_id": 46488,
+      "title_ja": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
+      "title_romaji": "Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai",
+      "title_en": "Young Ladies Don't Play Fighting Games",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2026-07-07",
+      "end_date": "2026-09-22",
+      "season": "summer",
+      "season_year": 2026,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "diomedéa"
+      ],
+      "main_cast": [
+        {
+          "character": "深月綾",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "夜絵美緒",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "犬井夕",
+          "voice_actor": "千本木彩花"
+        },
+        {
+          "character": "一ノ瀬珠樹",
+          "voice_actor": "下地紫野"
+        }
+      ],
+      "average_score": 75,
+      "popularity": 31986,
+      "yuri_tag_rank": 70,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128757-Iqc6hTjEYIz4.png",
+      "cover_source_url": "https://anilist.co/anime/128757",
+      "source_url": "https://anilist.co/anime/128757",
+      "related_work_id": "cb9d62c086be0384d40da2423",
+      "related_work_slug": "w-536a4b0a29"
+    },
+    {
       "id": "accc1cd97d0cca453f2f73d66",
       "slug": "kobayashi-san-chi-no-maidragon-s-mini-dra",
       "anilist_id": 132096,
@@ -10065,57 +10116,6 @@
       "source_url": "https://anilist.co/anime/20983",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "a4a4d8fbe32fc2fa2e2583dd5",
-      "slug": "tai-ari-deshita-ojou-sama-wa-kakutou-game-nante-shinai",
-      "anilist_id": 128757,
-      "mal_id": 46488,
-      "title_ja": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
-      "title_romaji": "Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai",
-      "title_en": "Young Ladies Don't Play Fighting Games",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2026-07-07",
-      "end_date": "2026-09-22",
-      "season": "summer",
-      "season_year": 2026,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "diomedéa"
-      ],
-      "main_cast": [
-        {
-          "character": "深月綾",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "夜絵美緒",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "犬井夕",
-          "voice_actor": "千本木彩花"
-        },
-        {
-          "character": "一ノ瀬珠樹",
-          "voice_actor": "下地紫野"
-        }
-      ],
-      "average_score": 75,
-      "popularity": 31986,
-      "yuri_tag_rank": 69,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx128757-Iqc6hTjEYIz4.png",
-      "cover_source_url": "https://anilist.co/anime/128757",
-      "source_url": "https://anilist.co/anime/128757",
-      "related_work_id": "cb9d62c086be0384d40da2423",
-      "related_work_slug": "w-536a4b0a29"
     },
     {
       "id": "a7998863e31219b6b8fd64fe0",
@@ -13725,6 +13725,57 @@
       "related_work_slug": null
     },
     {
+      "id": "a32cafdc2c66cd1cf57fc26b3",
+      "slug": "meitantei-precure",
+      "anilist_id": 202957,
+      "mal_id": 63042,
+      "title_ja": "名探偵プリキュア！",
+      "title_romaji": "Meitantei Precure!",
+      "title_en": "Star Detective Precure!",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "airing",
+      "start_date": "2026-02-01",
+      "end_date": null,
+      "season": "winter",
+      "season_year": 2026,
+      "episode_count": 51,
+      "episode_duration_min": 24,
+      "studios": [
+        "Toei Animation"
+      ],
+      "main_cast": [
+        {
+          "character": "明智あんな",
+          "voice_actor": "千賀光莉"
+        },
+        {
+          "character": "小林みくる",
+          "voice_actor": "本渡楓"
+        },
+        {
+          "character": "帆羽くれあ",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "森亜るるか",
+          "voice_actor": "東山奈央"
+        }
+      ],
+      "average_score": 76,
+      "popularity": 7267,
+      "yuri_tag_rank": 60,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
+      "cover_source_url": "https://anilist.co/anime/202957",
+      "source_url": "https://anilist.co/anime/202957",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a2e1d0e41bccfd5100e4a5ea6",
       "slug": "saki-picture-drama",
       "anilist_id": 7759,
@@ -14983,73 +15034,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a9d145bc0d03c23f0c86b3b83",
-      "slug": "grotesqqque",
-      "anilist_id": 178972,
-      "mal_id": 59217,
-      "title_ja": "GROTESQQQUE-グロテスク-",
-      "title_romaji": "GROTESQQQUE",
-      "title_en": "GROTESQQQUE",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-06",
-      "season": "fall",
-      "season_year": 2026,
-      "episode_count": 3,
-      "episode_duration_min": 35,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "星戯英理杏",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "國蔵謙人",
-          "voice_actor": "星野源"
-        },
-        {
-          "character": "名無し",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "ステラ",
-          "voice_actor": "南沙良"
-        },
-        {
-          "character": "アヤメ",
-          "voice_actor": "井上和"
-        },
-        {
-          "character": "シオン",
-          "voice_actor": "中西アルノ"
-        },
-        {
-          "character": "カンナ",
-          "voice_actor": "冨里奈央"
-        },
-        {
-          "character": "モモ",
-          "voice_actor": "一ノ瀬美空"
-        }
-      ],
-      "average_score": 72,
-      "popularity": 19424,
-      "yuri_tag_rank": 58,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
-      "cover_source_url": "https://anilist.co/anime/178972",
-      "source_url": "https://anilist.co/anime/178972",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ac884b2588141728796bcac1c",
       "slug": "miru-tights",
       "anilist_id": 106967,
@@ -15435,6 +15419,73 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100010-FCSVBvRZ6Ifl.png",
       "cover_source_url": "https://anilist.co/anime/100010",
       "source_url": "https://anilist.co/anime/100010",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a9d145bc0d03c23f0c86b3b83",
+      "slug": "grotesqqque",
+      "anilist_id": 178972,
+      "mal_id": 59217,
+      "title_ja": "GROTESQQQUE-グロテスク-",
+      "title_romaji": "GROTESQQQUE",
+      "title_en": "GROTESQQQUE",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-11-06",
+      "end_date": "2026-11-06",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 3,
+      "episode_duration_min": 35,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "星戯英理杏",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "國蔵謙人",
+          "voice_actor": "星野源"
+        },
+        {
+          "character": "名無し",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "ステラ",
+          "voice_actor": "南沙良"
+        },
+        {
+          "character": "アヤメ",
+          "voice_actor": "井上和"
+        },
+        {
+          "character": "シオン",
+          "voice_actor": "中西アルノ"
+        },
+        {
+          "character": "カンナ",
+          "voice_actor": "冨里奈央"
+        },
+        {
+          "character": "モモ",
+          "voice_actor": "一ノ瀬美空"
+        }
+      ],
+      "average_score": 72,
+      "popularity": 19424,
+      "yuri_tag_rank": 56,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
+      "cover_source_url": "https://anilist.co/anime/178972",
+      "source_url": "https://anilist.co/anime/178972",
       "related_work_id": null,
       "related_work_slug": null
     },

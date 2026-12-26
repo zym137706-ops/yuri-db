@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:19:41.671532+00:00",
+  "generated_at": "2026-12-26T00:54:07.778560+00:00",
   "source": "an_anilist",
   "matched_works": 52,
   "matches": [
@@ -439,6 +439,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c3b021dd6ab14a6ce8fa13136",
+      "work_slug": "w-e6575916a8",
+      "anilist_id": 102680,
+      "title_native": "私に天使が舞い降りた！",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2019-01-08",
+      "broadcast_end": "2019-03-26",
+      "studio": "Doga Kobo",
+      "source_url": "https://anilist.co/anime/102680",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "c503324c539115244e3ac59ec",
       "work_slug": "w-503324c539",
       "anilist_id": 183385,
@@ -466,21 +481,6 @@
       "broadcast_end": "2023-03-23",
       "studio": "Studio Bind",
       "source_url": "https://anilist.co/anime/147864",
-      "adaptation_source": "manga"
-    },
-    {
-      "work_id": "c3b021dd6ab14a6ce8fa13136",
-      "work_slug": "w-e6575916a8",
-      "anilist_id": 102680,
-      "title_native": "私に天使が舞い降りた！",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2019-01-08",
-      "broadcast_end": "2019-03-26",
-      "studio": "Doga Kobo",
-      "source_url": "https://anilist.co/anime/102680",
       "adaptation_source": "manga"
     },
     {

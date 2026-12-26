@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:18:51.766908+00:00",
+  "generated_at": "2026-12-26T21:23:46.033425+00:00",
   "source": "an_anilist",
   "matched_works": 52,
   "matches": [
@@ -484,6 +484,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c52d04735b5afd56466458db8",
+      "work_slug": "w-fa5768cf0d",
+      "anilist_id": 201903,
+      "title_native": "超かぐや姫！",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "ona",
+      "episodes": 1,
+      "broadcast_start": "2026-01-22",
+      "broadcast_end": "2026-01-22",
+      "studio": "Studio Colorido",
+      "source_url": "https://anilist.co/anime/201903",
+      "adaptation_source": "original"
+    },
+    {
       "work_id": "c3db785f2afaacc3bc08d8e00",
       "work_slug": "w-3db785f2af",
       "anilist_id": 158,
@@ -737,21 +752,6 @@
       "studio": "CONNECT",
       "source_url": "https://anilist.co/anime/159039",
       "adaptation_source": "light_novel"
-    },
-    {
-      "work_id": "c52d04735b5afd56466458db8",
-      "work_slug": "w-fa5768cf0d",
-      "anilist_id": 201903,
-      "title_native": "超かぐや姫！",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "ona",
-      "episodes": 1,
-      "broadcast_start": "2026-01-22",
-      "broadcast_end": "2026-01-22",
-      "studio": "Studio Colorido",
-      "source_url": "https://anilist.co/anime/201903",
-      "adaptation_source": "original"
     },
     {
       "work_id": "ceabb5e50c4b504fbf9f9afc1",

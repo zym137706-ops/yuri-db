@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T00:54:09.761181+00:00",
-  "total": 1721,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-26T07:14:10.918214+00:00",
+  "total": 1732,
+  "latest_run_entries": 11,
   "entries": [
     {
       "entity_type": "work",
@@ -18933,6 +18933,127 @@
       "new_value": "announced",
       "source_id": "https://anilist.co/anime/184321",
       "detected_at": "2026-12-25T09:53:34.148417+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccc0e20f074cd80a6e2298706",
+      "work_id": "ccc0e20f074cd80a6e2298706",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "nocturne～きらめく夜、つむぐ永遠～",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c3d4c0e7aa44eee5d5b3f0eb8",
+      "work_id": "c3d4c0e7aa44eee5d5b3f0eb8",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "カノジョになりたい君と僕",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccbfdb54e0e24c04c45524967",
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "finished",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c6dd58deff72d724d1fcce8a8",
+      "work_id": "c6dd58deff72d724d1fcce8a8",
+      "change_type": "updated",
+      "field_name": "serialization_status",
+      "old_value": "ongoing",
+      "new_value": "completed",
+      "source_id": "https://anilist.co/manga/131538",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c6dd58deff72d724d1fcce8a8",
+      "work_id": "c6dd58deff72d724d1fcce8a8",
+      "change_type": "updated",
+      "field_name": "end_date",
+      "old_value": null,
+      "new_value": "2026-12-25",
+      "source_id": "https://anilist.co/manga/131538",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c6dd58deff72d724d1fcce8a8",
+      "work_id": "c6dd58deff72d724d1fcce8a8",
+      "change_type": "updated",
+      "field_name": "chapter_count",
+      "old_value": null,
+      "new_value": "68",
+      "source_id": "https://anilist.co/manga/131538",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c6dd58deff72d724d1fcce8a8",
+      "work_id": "c6dd58deff72d724d1fcce8a8",
+      "change_type": "updated",
+      "field_name": "volume_count_ja",
+      "old_value": null,
+      "new_value": "7",
+      "source_id": "https://anilist.co/manga/131538",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cef6301632e3e8a6944597f94",
+      "work_id": "cef6301632e3e8a6944597f94",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "百合にならなきゃ死ぬ",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7573b39178e7c44403d0b66d",
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "announced",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7f5b6ec7b065584b44a1f637",
+      "work_id": "c7f5b6ec7b065584b44a1f637",
+      "change_type": "deleted",
+      "field_name": null,
+      "old_value": "はなれないよ",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c2b0ea7bec328146e41690fab",
+      "work_id": "c2b0ea7bec328146e41690fab",
+      "change_type": "deleted",
+      "field_name": null,
+      "old_value": "タイガーリリー",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-26T07:14:10.918214+00:00"
     }
   ]
 }

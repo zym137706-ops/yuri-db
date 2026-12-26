@@ -10,7 +10,7 @@
         "http": 200,
         "bytes": 50282,
         "sha256": "f67a745b29977150",
-        "raw": "data/raw/ja_yurihime/20261225T072604-f67a745b.html",
+        "raw": "data/raw/ja_yurihime/20261226T065934-f67a745b.html",
         "error": ""
       }
     ],
@@ -29,7 +29,7 @@
         "http": 200,
         "bytes": 51662,
         "sha256": "5eeb38c195274893",
-        "raw": "data/raw/ja_galette/20261225T072606-5eeb38c1.html",
+        "raw": "data/raw/ja_galette/20261226T065937-5eeb38c1.html",
         "error": ""
       }
     ],
@@ -47,8 +47,8 @@
         "status_kind": "ok",
         "http": 200,
         "bytes": 35269,
-        "sha256": "c0024b14698985ef",
-        "raw": "data/raw/tw_tongli/20261225T072607-c0024b14.html",
+        "sha256": "51196b188aa9b164",
+        "raw": "data/raw/tw_tongli/20261226T065938-51196b18.html",
         "error": ""
       }
     ],

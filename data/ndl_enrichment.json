@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:37:06.300515+00:00",
+  "generated_at": "2026-12-26T07:10:41.283858+00:00",
   "source": "ja_ndl_search_sru_opensearch",
   "endpoint": "https://ndlsearch.ndl.go.jp/api/opensearch",
   "note": "只保留 category 为图书类的记录。publisher=出版社，label=seriesTitle（轻小说为文库名，漫画为レーベル名）。合并式写入：可分批多次运行逐步补全。",
@@ -20,7 +20,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "わたしが恋人になれるわけないじゃん、ムリムリ! (※ムリじゃなかった!?)",
+        "title": "週に一度クラスメイトを買う話 ～ふたりの時間、言い訳の五千円～",
         "media_type": "light_novel"
       },
       {
@@ -29,7 +29,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "わたしの百合も、営業だと思った？",
+        "title": "少女妄想中。",
         "media_type": "light_novel"
       },
       {
@@ -38,7 +38,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "クラスの姫は私のわんこ",
+        "title": "少女の望まぬ英雄譚",
         "media_type": "light_novel"
       },
       {
@@ -47,7 +47,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "処刑少女の生きる道（バージンロード）",
+        "title": "転生王女と天才令嬢の魔法革命 王宮秘話",
         "media_type": "light_novel"
       },
       {
@@ -56,7 +56,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "振り向きなさい、わたくしに！",
+        "title": "私の怪談師はポンコツ可愛い",
         "media_type": "light_novel"
       },
       {
@@ -65,7 +65,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私の初恋相手がキスしてた",
+        "title": "だれがわたしの百合なのか!?",
         "media_type": "light_novel"
       },
       {
@@ -74,7 +74,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "超かぐや姫！",
+        "title": "私、能力は平均値でって言ったよね！",
         "media_type": "light_novel"
       },
       {
@@ -83,7 +83,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "安達としまむら",
+        "title": "ガールズキングダム",
         "media_type": "light_novel"
       },
       {
@@ -92,7 +92,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私の推しは悪役令嬢。",
+        "title": "姉妹傭兵",
         "media_type": "light_novel"
       },
       {
@@ -101,7 +101,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "転生王女と天才令嬢の魔法革命",
+        "title": "百合にならなきゃ死ぬ",
         "media_type": "light_novel"
       },
       {
@@ -110,8 +110,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "やがて君になる 佐伯沙弥香について",
-        "media_type": "light_novel"
+        "title": "はなにあらし",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -119,8 +119,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "百合の間に挟まれたわたしが、勢いで二股してしまった話",
-        "media_type": "light_novel"
+        "title": "やがて君になる",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -128,8 +128,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "「お前ごときが魔王に勝てると思うな」と勇者パーティを追放されたので、王都で気ままに暮らしたい",
-        "media_type": "light_novel"
+        "title": "付き合ってあげてもいいかな",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -137,8 +137,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "安達としまむら99.9",
-        "media_type": "light_novel"
+        "title": "週に一度クラスメイトを買う話 ～ふたりの時間、言い訳の五千円～",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -146,8 +146,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "異世界に咲くは百合の花",
-        "media_type": "light_novel"
+        "title": "志乃と恋",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -155,8 +155,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "平民のくせに生意気な！",
-        "media_type": "light_novel"
+        "title": "草薙先生は試されている",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -164,8 +164,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "勇者になりたい少女と、勇者になるべき彼女",
-        "media_type": "light_novel"
+        "title": "우리집에 놀러와!",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -173,8 +173,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "忘れえぬ魔女の物語",
-        "media_type": "light_novel"
+        "title": "ヴァンピアーズ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -182,8 +182,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "性悪天才幼馴染との勝負に負けて初体験を全部奪われる話",
-        "media_type": "light_novel"
+        "title": "狼の皮をかぶった羊姫",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -191,8 +191,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "わたしが恋人になれるわけないじゃん、ムリムリ!(※ムリじゃなかった!?) 短編集",
-        "media_type": "light_novel"
+        "title": "百合オタに百合はご法度です!?",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -200,8 +200,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ユリ熊嵐",
-        "media_type": "light_novel"
+        "title": "行進子犬に恋文を",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -209,8 +209,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人妻教師が教え子の女子高生にドはまりする話",
-        "media_type": "light_novel"
+        "title": "그레이스 길들이기",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -218,8 +218,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "勇者殺しの花嫁",
-        "media_type": "light_novel"
+        "title": "Love My Life",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -227,8 +227,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "好きな子のいもうと",
-        "media_type": "light_novel"
+        "title": "prism",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -236,8 +236,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "安達としまむらSS",
-        "media_type": "light_novel"
+        "title": "きみが死ぬまで恋をしたい",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -245,8 +245,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "彼女のカノジョと不純な初恋",
-        "media_type": "light_novel"
+        "title": "ぜんぶ壊して地獄で愛して",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -254,8 +254,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "百合に挟まれてる女って、罪ですか？",
-        "media_type": "light_novel"
+        "title": "まことのももか",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -263,8 +263,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "見かけは超清楚な腹黒女子にもてあそばれる話",
-        "media_type": "light_novel"
+        "title": "もし、恋が見えたなら",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -272,8 +272,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "えびてん 綺譚奇譚",
-        "media_type": "light_novel"
+        "title": "ダメ犬彼女",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -281,8 +281,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "すぐケンカする都会ギャルと京美人を仲直りさせたいだけなのに! (※わたしを取り合うのはやめなさい!)",
-        "media_type": "light_novel"
+        "title": "作りたい女と食べたい女",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -290,8 +290,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?） SS集",
-        "media_type": "light_novel"
+        "title": "关于被班上绿茶威胁那件事",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -299,8 +299,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "アフタヌーンティーはいかがですか？ 私と先輩の、不純で一途なふたり暮らし",
-        "media_type": "light_novel"
+        "title": "女ともだちと結婚してみた。",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -308,8 +308,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "コールミー・バイ・ノーネーム",
-        "media_type": "light_novel"
+        "title": "好都合セミフレンド",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -317,8 +317,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ストロベリー・パニック！",
-        "media_type": "light_novel"
+        "title": "月が綺麗ですね",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -326,8 +326,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ハウリング・ブレイズ 葬焔の剣士と不死の魔女",
-        "media_type": "light_novel"
+        "title": "欠けた月とドーナッツ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -335,8 +335,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ヴァンパイアハンターに優しいギャル",
-        "media_type": "light_novel"
+        "title": "直女陷阱",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -344,8 +344,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人形遣い",
-        "media_type": "light_novel"
+        "title": "鎧塚さんをバブらせたい",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -353,8 +353,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人間ちゃんの警戒心が薄すぎる!",
-        "media_type": "light_novel"
+        "title": "이성연애박사",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -362,8 +362,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "優等生がアダルトグッズを買いに来た",
-        "media_type": "light_novel"
+        "title": "JKとともだちのオカン",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -371,8 +371,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "嫌い同士のわたしたちは一夜の過ちで",
-        "media_type": "light_novel"
+        "title": "LIBERTA-リベルタ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -380,8 +380,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "幽霊列車とこんぺい糖: メモリー・オブ・リガヤ",
-        "media_type": "light_novel"
+        "title": "あくまであまい私の彼女",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -389,8 +389,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "志乃と恋 Future",
-        "media_type": "light_novel"
+        "title": "おとなになっても",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -398,8 +398,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "想いの重なる楽園の戦場。そしてふたりは、武器をとった",
-        "media_type": "light_novel"
+        "title": "お菊さんはいちゃ憑きたい",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -407,8 +407,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "担当アイドルの熱愛がバレたけど、ノーダメだよね!(※お相手は男装したマネージャーの私だし)",
-        "media_type": "light_novel"
+        "title": "わたしのアンジェラ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -416,8 +416,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "溺れるベッドで、天使の寝顔を見たいだけ。 #ふたりで犯した秘密の校則違反",
-        "media_type": "light_novel"
+        "title": "ケイヤクシマイ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -425,8 +425,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "白いドレスと紅い月がとけあう夜に",
-        "media_type": "light_novel"
+        "title": "ヒーローさんと元女幹部さん",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -434,8 +434,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "秘蜜 黒の誓い",
-        "media_type": "light_novel"
+        "title": "フレンドガールフレンド",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -443,8 +443,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "花物語",
-        "media_type": "light_novel"
+        "title": "君としらない夏になる",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -452,8 +452,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "顔だけ良いクラスメイトが、やたらとグイグイ来る百合の話。",
-        "media_type": "light_novel"
+        "title": "君に紡ぐ傍白",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -461,8 +461,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "魔法少女ノ魔女裁判",
-        "media_type": "light_novel"
+        "title": "听星",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -470,8 +470,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "マリア様がみてる",
-        "media_type": "light_novel"
+        "title": "小姑孃",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -479,8 +479,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "紫色のクオリア",
-        "media_type": "light_novel"
+        "title": "帰り道",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -488,8 +488,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "〆切前には百合が捗る",
-        "media_type": "light_novel"
+        "title": "拝啓、在りし日に咲く花たちへ",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -497,8 +497,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "『人斬り』少女、公爵令嬢の護衛になる",
-        "media_type": "light_novel"
+        "title": "放課後",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -506,8 +506,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "エンドブルー",
-        "media_type": "light_novel"
+        "title": "星川銀座四丁目",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -515,8 +515,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人魚を助ける。クラスメイトを好きになる。",
-        "media_type": "light_novel"
+        "title": "毎月庭つき大家つき",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -524,8 +524,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "働く私と彼女の同棲",
-        "media_type": "light_novel"
+        "title": "無力聖女と無能王女～魔力ゼロで召喚された聖女の異世界救国記～",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -533,8 +533,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "幼馴染は、にゃあと鳴いてスカートのなか",
-        "media_type": "light_novel"
+        "title": "結局そんなきみが好き",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -542,8 +542,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "彼なんかより、私のほうがいいでしょ？",
-        "media_type": "light_novel"
+        "title": "隣の部屋から喘ぎ声がするんですけど…",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -551,8 +551,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "憧れのお姉様が「妹になりたい」って甘えてくるんだけど!?",
-        "media_type": "light_novel"
+        "title": "블루밍 시퀀스",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -560,8 +560,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "新しくできたお姉さんは、百合というのが好きみたい",
-        "media_type": "light_novel"
+        "title": "お姉さんは女子小学生に興味があります。",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -569,8 +569,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "猫ノ山寧々子はネコになる",
-        "media_type": "light_novel"
+        "title": "やがて君になる 公式コミックアンソロジー",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -578,8 +578,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "OBSTACLEシリーズ 激突のヘクセンナハト",
-        "media_type": "light_novel"
+        "title": "夢と恋ではつり合わない",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -587,8 +587,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ラブライブ！ School idol diary ～高坂穂乃果～",
-        "media_type": "light_novel"
+        "title": "定時にあがれたら",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -596,8 +596,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "君が僕を",
-        "media_type": "light_novel"
+        "title": "崖っぷち令嬢は黒騎士様を惚れさせたい！",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -605,8 +605,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "女だから、とパーティを追放されたので伝説の魔女と最強タッグを組みました",
-        "media_type": "light_novel"
+        "title": "白い部屋のふたり",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -614,8 +614,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ひきこまり吸血姫の悶々",
-        "media_type": "light_novel"
+        "title": "限界OLさんは悪役令嬢さまに仕えたい",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -623,8 +623,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "乙女ゲームのヒロインで最強サバイバル",
-        "media_type": "light_novel"
+        "title": "麻杆和大奶",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -632,8 +632,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "獄門撫子此処ニ在リ",
-        "media_type": "light_novel"
+        "title": "하얀천사에게 날개는 없다",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -641,8 +641,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "剣士を目指して入学したのに魔法適性9999なんですけど！？",
-        "media_type": "light_novel"
+        "title": "시선의 끝",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -650,8 +650,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "声優ラジオのウラオモテ",
-        "media_type": "light_novel"
+        "title": "「触れたい」は恋の始まり",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -659,8 +659,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "FLOWERS ―Le volume sur printemps- フラワーズ〈春篇〉",
-        "media_type": "light_novel"
+        "title": "いえない秘密の愛し方",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -668,8 +668,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "かませ役に転生した俺は、謎の最強美少女として暗躍したい",
-        "media_type": "light_novel"
+        "title": "おっぱい百合アンソロジー",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -677,8 +677,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "このぬくもりを君と呼ぶんだ",
-        "media_type": "light_novel"
+        "title": "この恋を星には願わない",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -686,8 +686,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "とにかく妹が欲しい最強の吸血姫は無自覚ご奉仕中!",
-        "media_type": "light_novel"
+        "title": "ななしのアステリズム",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -695,8 +695,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "どタイプお姉さんの誘惑が止まらないっ！ ちっちゃい頃から私のことがだいすきな年下従妹のお嫁さんになっちゃいました!?",
-        "media_type": "light_novel"
+        "title": "イケメンすぎです紫葵先パイ！",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -704,8 +704,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ステラ・ステップ",
-        "media_type": "light_novel"
+        "title": "ウィキッドスポット",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -713,8 +713,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "メイドに力負けするなんて恥ずかしくないんですか?",
-        "media_type": "light_novel"
+        "title": "キリング・ミー！",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -722,8 +722,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ワイルドブーケ想いを綴る花の名は",
-        "media_type": "light_novel"
+        "title": "ギャルメイドと悪役令嬢 ～おじょーさまのハッピーエンドしか勝たん！～",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -731,8 +731,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "世界の終わりの庭で",
-        "media_type": "light_novel"
+        "title": "クズ浪人生、人生が辛いので夜のお姉さんを呼んでみた",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -740,8 +740,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人生全部賭けても、銀の魔女に勝ちたい",
-        "media_type": "light_novel"
+        "title": "シスコンお姉ちゃんと気にしない妹",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -749,8 +749,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "付喪堂骨董店―“不思議”取り扱います",
-        "media_type": "light_novel"
+        "title": "シロップ 社会人百合アンソロジー",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -758,8 +758,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "十歳の最強魔導師",
-        "media_type": "light_novel"
+        "title": "ルミナス＝ブルー",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -767,8 +767,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "女子校の王子様なのに、キスがへたくそすぎる！",
-        "media_type": "light_novel"
+        "title": "レンズ越しに鬼はいない",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -776,8 +776,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "学園のお姫様系女子が、王子様系女子を攻略しようとする話",
-        "media_type": "light_novel"
+        "title": "不揃いの連理",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -785,8 +785,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "密かに推してた天使さまに逆プロデュースされることになっちゃいました!?",
-        "media_type": "light_novel"
+        "title": "今天的她也是如此可爱",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -794,8 +794,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "少女星間漂流記",
-        "media_type": "light_novel"
+        "title": "偽りのマリィゴールド",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -803,8 +803,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "悪ノ娘",
-        "media_type": "light_novel"
+        "title": "吸血鬼ちゃん×後輩ちゃん",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -812,8 +812,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "放課後の教室に、恋はつもる。",
-        "media_type": "light_novel"
+        "title": "意地悪な神様",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -821,8 +821,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "明日の世界で星は煌めく",
-        "media_type": "light_novel"
+        "title": "我的食物看起来很可爱",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -830,8 +830,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "甘い制服をまとって",
-        "media_type": "light_novel"
+        "title": "明日ちゃんのセーラー服",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -839,8 +839,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "白百合さんかく語りき。",
-        "media_type": "light_novel"
+        "title": "月とすっぴん",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -848,8 +848,8 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "邪悪なモンスター『人間』を殺してレベルアップ！〜虐げられ全てを奪われた私は、ダンジョンになった学園で化物と戦う力を手に入れました。復讐も人助けもやりたい放題です〜",
-        "media_type": "light_novel"
+        "title": "白月光女主总想独占我",
+        "media_type": "manga"
       },
       {
         "status": "failed",
@@ -857,7 +857,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "GIRL FRIENDS-ガールフレンズ",
+        "title": "私の百合はお仕事です！",
         "media_type": "manga"
       },
       {
@@ -866,7 +866,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "blue-ブルー",
+        "title": "羽山先生と寺野先生は付き合っている",
         "media_type": "manga"
       },
       {
@@ -875,7 +875,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "あの海の見える場所で。",
+        "title": "見えてますよ! 愛沢さん",
         "media_type": "manga"
       },
       {
@@ -884,7 +884,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "お姫様のひみつ",
+        "title": "雨でも晴れでも",
         "media_type": "manga"
       },
       {
@@ -893,7 +893,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ささめきこと",
+        "title": "雪解けとアガパンサス",
         "media_type": "manga"
       },
       {
@@ -902,7 +902,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ふ~ふ",
+        "title": "魔法少女にあこがれて",
         "media_type": "manga"
       },
       {
@@ -911,7 +911,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ぼっち怪物と盲目少女",
+        "title": "달래야",
         "media_type": "manga"
       },
       {
@@ -920,7 +920,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ゆりでなる♥えすぽわーる",
+        "title": "리빙 윌",
         "media_type": "manga"
       },
       {
@@ -929,7 +929,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ゆりキャン～ゆりかのキャンパスライフ～",
+        "title": "소라해나!",
         "media_type": "manga"
       },
       {
@@ -938,7 +938,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "オクターヴ",
+        "title": "はなものがたり",
         "media_type": "manga"
       },
       {
@@ -947,7 +947,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ケミカルロマンス",
+        "title": "冷たくて 柔らか",
         "media_type": "manga"
       },
       {
@@ -956,7 +956,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "センチメンタル ビーチサイド",
+        "title": "私の拳をうけとめて!",
         "media_type": "manga"
       },
       {
@@ -965,7 +965,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ハナとヒナは放課後",
+        "title": "그녀의 심청",
         "media_type": "manga"
       },
       {
@@ -974,7 +974,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ブルーフレンド",
+        "title": "2DK、Gペン、目覚まし時計。",
         "media_type": "manga"
       },
       {
@@ -983,7 +983,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "プアプアLIPS",
+        "title": "あなたみたいに",
         "media_type": "manga"
       },
       {
@@ -992,7 +992,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ボイギャル",
+        "title": "シュガーガール・ドリップ",
         "media_type": "manga"
       },
       {
@@ -1001,7 +1001,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "メジロバナの咲く",
+        "title": "ハロー、メランコリック！",
         "media_type": "manga"
       },
       {
@@ -1010,7 +1010,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "半熟女子",
+        "title": "僕らのアイは気持ち悪い",
         "media_type": "manga"
       },
       {
@@ -1019,7 +1019,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "合格のための！やさしい三角関係入門",
+        "title": "悪役令嬢のお嫁さま",
         "media_type": "manga"
       },
       {
@@ -1028,7 +1028,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "夢の端々",
+        "title": "神絵師JKとOL腐女子",
         "media_type": "manga"
       },
       {
@@ -1037,7 +1037,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "姉妹を卒業して恋人になりました",
+        "title": "私を喰べたい、ひとでなし",
         "media_type": "manga"
       },
       {
@@ -1046,7 +1046,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "嫌われ魔女令嬢と男装皇子の婚約",
+        "title": "애프터 커튼콜",
         "media_type": "manga"
       },
       {
@@ -1055,7 +1055,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "小春と湊 わたしのパートナーは女の子",
+        "title": "シルフの花姫",
         "media_type": "manga"
       },
       {
@@ -1064,7 +1064,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "悪いが私は百合じゃない",
+        "title": "スクールゾーン",
         "media_type": "manga"
       },
       {
@@ -1073,7 +1073,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "憎らしいほど愛してる",
+        "title": "亲爱的死对头",
         "media_type": "manga"
       },
       {
@@ -1082,7 +1082,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "明るい記憶喪失",
+        "title": "先輩、美味しいですか？",
         "media_type": "manga"
       },
       {
@@ -1091,7 +1091,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "春綴る、桜咲くこの部屋で",
+        "title": "王子さまなんていらない",
         "media_type": "manga"
       },
       {
@@ -1100,7 +1100,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "桜Trick",
+        "title": "白ギャルと黒ギャルの誘惑",
         "media_type": "manga"
       },
       {
@@ -1109,7 +1109,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "死に戻り王女は生き延びるために百合ハーレムを作ることにした",
+        "title": "シャイなあの子に懐かれたい",
         "media_type": "manga"
       },
       {
@@ -1118,7 +1118,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "田所さん",
+        "title": "スカーレット",
         "media_type": "manga"
       },
       {
@@ -1127,7 +1127,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "異種族女子に○○する話",
+        "title": "スケバンと転校生",
         "media_type": "manga"
       },
       {
@@ -1136,7 +1136,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私、エリート天使ですが難攻不落なJKに困ってます！",
+        "title": "ナツコイ",
         "media_type": "manga"
       },
       {
@@ -1145,7 +1145,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私の可愛い子猫ちゃん",
+        "title": "ハッピーシュガーライフ",
         "media_type": "manga"
       },
       {
@@ -1154,7 +1154,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私以外人類全員百合",
+        "title": "ファタールゲーム",
         "media_type": "manga"
       },
       {
@@ -1163,7 +1163,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "繭、纏う",
+        "title": "互いのガーディアン",
         "media_type": "manga"
       },
       {
@@ -1172,7 +1172,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "魔女が恋する5秒前",
+        "title": "今日、小柴葵に会えたら。",
         "media_type": "manga"
       },
       {
@@ -1181,7 +1181,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "관계지침",
+        "title": "出会い系サイトで妹と出会う話",
         "media_type": "manga"
       },
       {
@@ -1190,7 +1190,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "citrus",
+        "title": "寂しすぎる女社長がレズビアン風俗嬢に秒で落ちる話",
         "media_type": "manga"
       },
       {
@@ -1199,7 +1199,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "あの娘にキスと白百合を",
+        "title": "愛したぶんだけ愛してほしいっ！",
         "media_type": "manga"
       },
       {
@@ -1208,7 +1208,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）",
+        "title": "水野と茶山",
         "media_type": "manga"
       },
       {
@@ -1217,7 +1217,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "オトメの帝国",
+        "title": "白妙様、秘密ですよ",
         "media_type": "manga"
       },
       {
@@ -1226,7 +1226,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "加瀬さんシリーズ",
+        "title": "立花館To Lieあんぐる",
         "media_type": "manga"
       },
       {
@@ -1235,7 +1235,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "田所さん",
+        "title": "魔女と恋する5秒前",
         "media_type": "manga"
       },
       {
@@ -1244,7 +1244,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "あの頃の青い星",
+        "title": "킬 스위치",
         "media_type": "manga"
       },
       {
@@ -1253,7 +1253,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ささやくように恋を唄う",
+        "title": "すわっぷ⇔すわっぷ",
         "media_type": "manga"
       },
       {
@@ -1262,7 +1262,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ロンリーガールに逆らえない",
+        "title": "ペンライトより光って-アンコール-",
         "media_type": "manga"
       },
       {
@@ -1271,7 +1271,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "彩香ちゃんは弘子先輩に恋してる",
+        "title": "世界の終わりと魔女の恋",
         "media_type": "manga"
       },
       {
@@ -1280,7 +1280,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "捏造トラップ―NTR―",
+        "title": "君に贈る永遠",
         "media_type": "manga"
       },
       {
@@ -1289,7 +1289,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "请欺负我吧，恶役小姐！",
+        "title": "浮遊するからだ",
         "media_type": "manga"
       },
       {
@@ -1298,7 +1298,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "かけおちガール",
+        "title": "甘えさせて雛森さん！",
         "media_type": "manga"
       },
       {
@@ -1307,7 +1307,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "できそこないの姫君たち",
+        "title": "篠崎さん気をオタしかに!",
         "media_type": "manga"
       },
       {
@@ -1316,7 +1316,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ふたりべや",
+        "title": "陰キャギャルでもイキがりたい！",
         "media_type": "manga"
       },
       {
@@ -1325,7 +1325,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "サーク・アラクニ",
+        "title": "MURCIÉLAGO-ムルシエラゴ-",
         "media_type": "manga"
       },
       {
@@ -1334,7 +1334,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ピエタ",
+        "title": "かいじゅう色の島",
         "media_type": "manga"
       },
       {
@@ -1343,7 +1343,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "フラグタイム",
+        "title": "きみのために世界はある",
         "media_type": "manga"
       },
       {
@@ -1352,7 +1352,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "世界で一番おっぱいが好き！",
+        "title": "みゆりのしろちゃん",
         "media_type": "manga"
       },
       {
@@ -1361,7 +1361,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "她们的故事",
+        "title": "ゆりぐらし",
         "media_type": "manga"
       },
       {
@@ -1370,7 +1370,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "安達としまむら",
+        "title": "キミが吠えるための歌を、",
         "media_type": "manga"
       },
       {
@@ -1379,7 +1379,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "少女漫画主人公×ライバルさん",
+        "title": "フライデー・ナイトシネマ",
         "media_type": "manga"
       },
       {
@@ -1388,7 +1388,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "我比你危险",
+        "title": "君に好きっていわせたい",
         "media_type": "manga"
       },
       {
@@ -1397,7 +1397,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "私の推しは悪役令嬢。",
+        "title": "家庭教師と妹ちゃん",
         "media_type": "manga"
       },
       {
@@ -1406,7 +1406,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "青い花",
+        "title": "幼馴染BIG LOVE",
         "media_type": "manga"
       },
       {
@@ -1415,7 +1415,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "飛野さんのバカ",
+        "title": "御羊ちゃんは触りたい",
         "media_type": "manga"
       },
       {
@@ -1424,7 +1424,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "Lily",
+        "title": "月はヒツジを数えない",
         "media_type": "manga"
       },
       {
@@ -1433,7 +1433,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "Moonlight flowers: 月下美人",
+        "title": "玉緒乃恋",
         "media_type": "manga"
       },
       {
@@ -1442,7 +1442,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "Soulmate",
+        "title": "百合のはじまりは奴隷から",
         "media_type": "manga"
       },
       {
@@ -1451,7 +1451,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "Still Sick",
+        "title": "philosophia",
         "media_type": "manga"
       },
       {
@@ -1460,7 +1460,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "citrus+",
+        "title": "こわくのこわいの",
         "media_type": "manga"
       },
       {
@@ -1469,7 +1469,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "きたない君がいちばんかわいい",
+        "title": "ご主人様と獣耳の少女メル",
         "media_type": "manga"
       },
       {
@@ -1478,7 +1478,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "さよならローズガーデン",
+        "title": "さよならカストール",
         "media_type": "manga"
       },
       {
@@ -1487,7 +1487,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "どうしたら幼馴染の彼女になれますか！？",
+        "title": "ガンバレッド×シスターズ",
         "media_type": "manga"
       },
       {
@@ -1496,7 +1496,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "どれが恋かがわからない",
+        "title": "ラブ・バレット",
         "media_type": "manga"
       },
       {
@@ -1505,7 +1505,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ふたりはだいたいこんなかんじ",
+        "title": "吸血鬼と呼ばれたい",
         "media_type": "manga"
       },
       {
@@ -1514,7 +1514,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "イケメン女と箱入り娘",
+        "title": "推しとの百合はありえない！",
         "media_type": "manga"
       },
       {
@@ -1523,7 +1523,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "エクレア あなたに響く百合アンソロジー",
+        "title": "総合タワーリシチ",
         "media_type": "manga"
       },
       {
@@ -1532,7 +1532,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ストロベリー・フィールズをもう一度",
+        "title": "野村ナオと京極ヒナは",
         "media_type": "manga"
       },
       {
@@ -1541,7 +1541,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "レンアイマンガ",
+        "title": "魔女ノ結婚",
         "media_type": "manga"
       },
       {
@@ -1550,7 +1550,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "一度だけでも、後悔してます。",
+        "title": "オッドマン11",
         "media_type": "manga"
       },
       {
@@ -1559,7 +1559,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "君と綴るうたかた",
+        "title": "コンカフェ嬢は恋を着る",
         "media_type": "manga"
       },
       {
@@ -1568,7 +1568,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "安達としまむら",
+        "title": "ロックは淑女の嗜みでして",
         "media_type": "manga"
       },
       {
@@ -1577,7 +1577,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "少女たちの痕にくちづけを",
+        "title": "制服のヴァンピレスロード",
         "media_type": "manga"
       },
       {
@@ -1586,7 +1586,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "恋より青く",
+        "title": "犬神さんと猫山さん",
         "media_type": "manga"
       },
       {
@@ -1595,7 +1595,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "踊り場にスカートが鳴る",
+        "title": "羣青",
         "media_type": "manga"
       },
       {
@@ -1604,7 +1604,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "雨夜の月",
+        "title": "花と星",
         "media_type": "manga"
       },
       {
@@ -1613,7 +1613,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "나는 에이미를 사랑해",
+        "title": "네가 없었으면 좋겠어",
         "media_type": "manga"
       },
       {
@@ -1622,7 +1622,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "#ギャルとギャルの百合",
+        "title": "上伊那ぼたん、酔へる姿は百合の花",
         "media_type": "manga"
       },
       {
@@ -1631,7 +1631,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ただのいちにち",
+        "title": "裏世界ピクニック",
         "media_type": "manga"
       },
       {
@@ -1640,7 +1640,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "たとえとどかぬ糸だとしても",
+        "title": "Lit a Light",
         "media_type": "manga"
       },
       {
@@ -1649,7 +1649,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "アネモネは熱を帯びる",
+        "title": "No marriage, No magic",
         "media_type": "manga"
       },
       {
@@ -1658,7 +1658,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ロンリーウルフ・ロンリーシープ",
+        "title": "citrus Wedding Invitation",
         "media_type": "manga"
       },
       {
@@ -1667,7 +1667,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "人间百里锦",
+        "title": "あした天気になぁれ",
         "media_type": "manga"
       },
       {
@@ -1676,7 +1676,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "割り切った関係ですから。",
+        "title": "あしのあじ",
         "media_type": "manga"
       },
       {
@@ -1685,7 +1685,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "天国の箱庭",
+        "title": "ありのまんまのあなた",
         "media_type": "manga"
       },
       {
@@ -1694,7 +1694,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "柚子森さん",
+        "title": "おんなのからだ",
         "media_type": "manga"
       },
       {
@@ -1703,7 +1703,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "親がうるさいので後輩（♀）と偽装結婚してみた。",
+        "title": "くちびるためいきさくらいろ",
         "media_type": "manga"
       },
       {
@@ -1712,7 +1712,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "위장여친",
+        "title": "たゆたうはないろ",
         "media_type": "manga"
       },
       {
@@ -1721,7 +1721,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "７日間限定彼女",
+        "title": "つがい巫女の虹結び",
         "media_type": "manga"
       },
       {
@@ -1730,7 +1730,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "アフターアワーズ",
+        "title": "ふわもみ",
         "media_type": "manga"
       },
       {
@@ -1739,7 +1739,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ガールズ×ヴァンパイア",
+        "title": "まひろちゃんの隠し事",
         "media_type": "manga"
       },
       {
@@ -1748,7 +1748,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ベラドンナの恋人",
+        "title": "オハナホロホロ",
         "media_type": "manga"
       },
       {
@@ -1757,7 +1757,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "ラブデス。",
+        "title": "シークレットクローゼット",
         "media_type": "manga"
       },
       {
@@ -1766,7 +1766,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "今日はカノジョがいないから",
+        "title": "ジュリア・イン・ザ・ボックス！",
         "media_type": "manga"
       },
       {
@@ -1775,7 +1775,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "夢でフラれてはじまる百合",
+        "title": "センチメンタル・ジャーニー",
         "media_type": "manga"
       },
       {
@@ -1784,7 +1784,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "女同士とかありえないでしょと言い張る女の子を、百日間で徹底的に落とす百合のお話",
+        "title": "デモンズハーレム",
         "media_type": "manga"
       },
       {
@@ -1793,7 +1793,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "姉の親友、私の恋人。",
+        "title": "ヒロインとかよくわかんないから、悪役令嬢と逃げます。",
         "media_type": "manga"
       },
       {
@@ -1802,7 +1802,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "山田と加瀬さん。",
+        "title": "メッセージのあと",
         "media_type": "manga"
       },
       {
@@ -1811,7 +1811,7 @@
         "page_statuses": [
           "failed"
         ],
-        "title": "気になってる人が男じゃなかった",
+        "title": "ロケット☆ガール",
         "media_type": "manga"
       }
     ]

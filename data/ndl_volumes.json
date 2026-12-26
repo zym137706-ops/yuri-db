@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:40:33.524745+00:00",
+  "generated_at": "2026-12-26T07:14:09.326303+00:00",
   "source": "ja_ndl_search_sru_opensearch",
   "endpoint": "https://ndlsearch.ndl.go.jp/api/opensearch",
   "verified_locally": true,
@@ -30,15 +30,6 @@
       ],
       "work_slug": "925",
       "query_title": ".925"
-    },
-    {
-      "status": "failed",
-      "total_results": null,
-      "page_statuses": [
-        "failed"
-      ],
-      "work_slug": "16",
-      "query_title": "16歳の身体地図"
     },
     {
       "status": "failed",
@@ -309,6 +300,15 @@
       ],
       "work_slug": "obstacle",
       "query_title": "OBSTACLEシリーズ 激突のヘクセンナハト"
+    },
+    {
+      "status": "failed",
+      "total_results": null,
+      "page_statuses": [
+        "failed"
+      ],
+      "work_slug": "ovum",
+      "query_title": "OVUM育たないたまご"
     },
     {
       "status": "failed",

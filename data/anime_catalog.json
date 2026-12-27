@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:23:46.025133+00:00",
+  "generated_at": "2026-12-27T04:16:10.740063+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -116,22 +116,22 @@
     {
       "page": 19,
       "status": "ok",
-      "items": 1,
-      "total": 901
+      "items": 2,
+      "total": 902
     }
   ],
-  "raw_fetched": 901,
+  "raw_fetched": 902,
   "dropped": {
     "adult": 401,
     "non_jp": 17,
-    "low_rank": 167,
+    "low_rank": 166,
     "no_title": 0
   },
-  "total": 316,
+  "total": 318,
   "distribution": {
     "format": {
-      "tv": 180,
-      "movie": 41,
+      "tv": 181,
+      "movie": 42,
       "ova": 30,
       "ona": 26,
       "special": 20,
@@ -140,8 +140,8 @@
       "other": 3
     },
     "adaptation_source": {
-      "manga": 120,
-      "original": 115,
+      "manga": 121,
+      "original": 116,
       "other": 34,
       "light_novel": 28,
       "game": 9,
@@ -149,8 +149,8 @@
       "visual_novel": 4
     },
     "status": {
-      "finished": 302,
-      "announced": 12,
+      "finished": 303,
+      "announced": 13,
       "airing": 2
     }
   },
@@ -8821,6 +8821,47 @@
       "related_work_slug": null
     },
     {
+      "id": "a4da8e286c98576a1fede91b7",
+      "slug": "chou-kaguya-meshi",
+      "anilist_id": 221651,
+      "mal_id": null,
+      "title_ja": "超かぐやメシ！",
+      "title_romaji": "Chou Kaguya Meshi!",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "other",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": null,
+      "end_date": null,
+      "season": null,
+      "season_year": null,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [],
+      "main_cast": [
+        {
+          "character": "かぐや",
+          "voice_actor": "夏吉ゆうこ"
+        },
+        {
+          "character": "酒寄彩葉",
+          "voice_actor": "永瀬アンナ"
+        }
+      ],
+      "average_score": null,
+      "popularity": 0,
+      "yuri_tag_rank": 74,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221651-OutGynd8mPMh.png",
+      "cover_source_url": "https://anilist.co/anime/221651",
+      "source_url": "https://anilist.co/anime/221651",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a554434e03af1a7c62014e774",
       "slug": "fate-kaleid-liner-prismaillya",
       "anilist_id": 14829,
@@ -9987,47 +10028,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20991-bYPGhJvthBWI.png",
       "cover_source_url": "https://anilist.co/anime/20991",
       "source_url": "https://anilist.co/anime/20991",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a4da8e286c98576a1fede91b7",
-      "slug": "chou-kaguya-meshi",
-      "anilist_id": 221651,
-      "mal_id": null,
-      "title_ja": "超かぐやメシ！",
-      "title_romaji": "Chou Kaguya Meshi!",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "other",
-      "adaptation_source": "manga",
-      "status": "announced",
-      "start_date": null,
-      "end_date": null,
-      "season": null,
-      "season_year": null,
-      "episode_count": null,
-      "episode_duration_min": null,
-      "studios": [],
-      "main_cast": [
-        {
-          "character": "かぐや",
-          "voice_actor": "夏吉ゆうこ"
-        },
-        {
-          "character": "酒寄彩葉",
-          "voice_actor": "永瀬アンナ"
-        }
-      ],
-      "average_score": null,
-      "popularity": 0,
-      "yuri_tag_rank": 70,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221651-OutGynd8mPMh.png",
-      "cover_source_url": "https://anilist.co/anime/221651",
-      "source_url": "https://anilist.co/anime/221651",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -12243,6 +12243,45 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx87496-pB2CXbFGucn0.png",
       "cover_source_url": "https://anilist.co/anime/87496",
       "source_url": "https://anilist.co/anime/87496",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "ab791cbb3f7796ca3161506a4",
+      "slug": "null-meta",
+      "anilist_id": 218530,
+      "mal_id": 65214,
+      "title_ja": "ぬるめた",
+      "title_romaji": "Null Meta",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": "2027-01-01",
+      "end_date": null,
+      "season": null,
+      "season_year": null,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [
+        "Soigne"
+      ],
+      "main_cast": [
+        {
+          "character": "魚住くるみ",
+          "voice_actor": null
+        }
+      ],
+      "average_score": null,
+      "popularity": 1192,
+      "yuri_tag_rank": 60,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218530-4kfUJ8rFlCau.jpg",
+      "cover_source_url": "https://anilist.co/anime/218530",
+      "source_url": "https://anilist.co/anime/218530",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15081,6 +15120,73 @@
       "related_work_slug": null
     },
     {
+      "id": "a9d145bc0d03c23f0c86b3b83",
+      "slug": "grotesqqque",
+      "anilist_id": 178972,
+      "mal_id": 59217,
+      "title_ja": "GROTESQQQUE-グロテスク-",
+      "title_romaji": "GROTESQQQUE",
+      "title_en": "GROTESQQQUE",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-11-06",
+      "end_date": "2026-11-06",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 3,
+      "episode_duration_min": 35,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "星戯英理杏",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "國蔵謙人",
+          "voice_actor": "星野源"
+        },
+        {
+          "character": "名無し",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "ステラ",
+          "voice_actor": "南沙良"
+        },
+        {
+          "character": "アヤメ",
+          "voice_actor": "井上和"
+        },
+        {
+          "character": "シオン",
+          "voice_actor": "中西アルノ"
+        },
+        {
+          "character": "カンナ",
+          "voice_actor": "冨里奈央"
+        },
+        {
+          "character": "モモ",
+          "voice_actor": "一ノ瀬美空"
+        }
+      ],
+      "average_score": 74,
+      "popularity": 20321,
+      "yuri_tag_rank": 58,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
+      "cover_source_url": "https://anilist.co/anime/178972",
+      "source_url": "https://anilist.co/anime/178972",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "ac884b2588141728796bcac1c",
       "slug": "miru-tights",
       "anilist_id": 106967,
@@ -15470,73 +15576,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a9d145bc0d03c23f0c86b3b83",
-      "slug": "grotesqqque",
-      "anilist_id": 178972,
-      "mal_id": 59217,
-      "title_ja": "GROTESQQQUE-グロテスク-",
-      "title_romaji": "GROTESQQQUE",
-      "title_en": "GROTESQQQUE",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-06",
-      "season": "fall",
-      "season_year": 2026,
-      "episode_count": 3,
-      "episode_duration_min": 35,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "星戯英理杏",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "國蔵謙人",
-          "voice_actor": "星野源"
-        },
-        {
-          "character": "名無し",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "ステラ",
-          "voice_actor": "南沙良"
-        },
-        {
-          "character": "アヤメ",
-          "voice_actor": "井上和"
-        },
-        {
-          "character": "シオン",
-          "voice_actor": "中西アルノ"
-        },
-        {
-          "character": "カンナ",
-          "voice_actor": "冨里奈央"
-        },
-        {
-          "character": "モモ",
-          "voice_actor": "一ノ瀬美空"
-        }
-      ],
-      "average_score": 74,
-      "popularity": 20321,
-      "yuri_tag_rank": 56,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
-      "cover_source_url": "https://anilist.co/anime/178972",
-      "source_url": "https://anilist.co/anime/178972",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "aac2f165745c2bbfc6cded8b2",
       "slug": "sanda",
       "anilist_id": 179302,
@@ -15760,6 +15799,69 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20806-TFTl8bavYzvc.jpg",
       "cover_source_url": "https://anilist.co/anime/20806",
       "source_url": "https://anilist.co/anime/20806",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a4b5b20e5df6083e2b5bc43eb",
+      "slug": "mahou-shoujo-madokamagica-hangyaku-no-monogatari",
+      "anilist_id": 11981,
+      "mal_id": 11981,
+      "title_ja": "劇場版 魔法少女まどか☆マギカ 叛逆の物語",
+      "title_romaji": "Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari",
+      "title_en": "Puella Magi Madoka Magica the Movie -Rebellion-",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2013-10-26",
+      "end_date": "2013-10-26",
+      "season": "fall",
+      "season_year": 2013,
+      "episode_count": 1,
+      "episode_duration_min": 118,
+      "studios": [
+        "Shaft"
+      ],
+      "main_cast": [
+        {
+          "character": "鹿目まどか",
+          "voice_actor": "悠木碧"
+        },
+        {
+          "character": "暁美ほむら",
+          "voice_actor": "斎藤千和"
+        },
+        {
+          "character": "巴マミ",
+          "voice_actor": "水橋かおり"
+        },
+        {
+          "character": "美樹さやか",
+          "voice_actor": "喜多村英梨"
+        },
+        {
+          "character": "キュゥべぇ",
+          "voice_actor": "加藤英美里"
+        },
+        {
+          "character": "佐倉杏子",
+          "voice_actor": "野中藍"
+        },
+        {
+          "character": "百江なぎさ",
+          "voice_actor": "阿澄佳奈"
+        }
+      ],
+      "average_score": 84,
+      "popularity": 124215,
+      "yuri_tag_rank": 56,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b11981-koz1IoISs3eU.jpg",
+      "cover_source_url": "https://anilist.co/anime/11981",
+      "source_url": "https://anilist.co/anime/11981",
       "related_work_id": null,
       "related_work_slug": null
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:40:12.628037+00:00",
+  "generated_at": "2026-12-27T19:26:33.906337+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -7740,6 +7740,47 @@
       "related_work_slug": null
     },
     {
+      "id": "a4da8e286c98576a1fede91b7",
+      "slug": "chou-kaguya-meshi",
+      "anilist_id": 221651,
+      "mal_id": null,
+      "title_ja": "超かぐやメシ！",
+      "title_romaji": "Chou Kaguya Meshi!",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "other",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": null,
+      "end_date": null,
+      "season": null,
+      "season_year": null,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [],
+      "main_cast": [
+        {
+          "character": "かぐや",
+          "voice_actor": "夏吉ゆうこ"
+        },
+        {
+          "character": "酒寄彩葉",
+          "voice_actor": "永瀬アンナ"
+        }
+      ],
+      "average_score": null,
+      "popularity": 1976,
+      "yuri_tag_rank": 78,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221651-i4HxQUGYjXXk.jpg",
+      "cover_source_url": "https://anilist.co/anime/221651",
+      "source_url": "https://anilist.co/anime/221651",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "abbd027361e61a82784353402",
       "slug": "yuru-yuri-nachuyachumi",
       "anilist_id": 20625,
@@ -8821,47 +8862,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a4da8e286c98576a1fede91b7",
-      "slug": "chou-kaguya-meshi",
-      "anilist_id": 221651,
-      "mal_id": null,
-      "title_ja": "超かぐやメシ！",
-      "title_romaji": "Chou Kaguya Meshi!",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "other",
-      "adaptation_source": "manga",
-      "status": "announced",
-      "start_date": null,
-      "end_date": null,
-      "season": null,
-      "season_year": null,
-      "episode_count": null,
-      "episode_duration_min": null,
-      "studios": [],
-      "main_cast": [
-        {
-          "character": "かぐや",
-          "voice_actor": "夏吉ゆうこ"
-        },
-        {
-          "character": "酒寄彩葉",
-          "voice_actor": "永瀬アンナ"
-        }
-      ],
-      "average_score": null,
-      "popularity": 1976,
-      "yuri_tag_rank": 74,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221651-i4HxQUGYjXXk.jpg",
-      "cover_source_url": "https://anilist.co/anime/221651",
-      "source_url": "https://anilist.co/anime/221651",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "a554434e03af1a7c62014e774",
       "slug": "fate-kaleid-liner-prismaillya",
       "anilist_id": 14829,
@@ -8909,6 +8909,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx14829-PZVOr1ZxwOJV.png",
       "cover_source_url": "https://anilist.co/anime/14829",
       "source_url": "https://anilist.co/anime/14829",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a149a9aabc15b270769ae7f2d",
+      "slug": "kaijuu-iro-no-shima-pv",
+      "anilist_id": 130568,
+      "mal_id": 52823,
+      "title_ja": "かいじゅう色の島 - PV",
+      "title_romaji": "Kaijuu Iro no Shima PV",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "special",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2021-03-05",
+      "end_date": "2021-03-05",
+      "season": null,
+      "season_year": null,
+      "episode_count": 1,
+      "episode_duration_min": 2,
+      "studios": [
+        "Seven Arcs"
+      ],
+      "main_cast": [
+        {
+          "character": "一門歩流夏",
+          "voice_actor": "上坂すみれ"
+        },
+        {
+          "character": "千川棔",
+          "voice_actor": "東山奈央"
+        }
+      ],
+      "average_score": 62,
+      "popularity": 650,
+      "yuri_tag_rank": 73,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130568-WpTsF4Qr9x3H.jpg",
+      "cover_source_url": "https://anilist.co/anime/130568",
+      "source_url": "https://anilist.co/anime/130568",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -10614,73 +10657,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a41e1f074fea4d2e95e070f09",
-      "slug": "bang-dream-mygo-ave-mujica",
-      "anilist_id": 189121,
-      "mal_id": 61324,
-      "title_ja": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "title_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "other",
-      "status": "announced",
-      "start_date": "2027-01-09",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2027,
-      "episode_count": null,
-      "episode_duration_min": null,
-      "studios": [
-        "NICHICALINE"
-      ],
-      "main_cast": [
-        {
-          "character": "高松燈",
-          "voice_actor": "羊宮妃那"
-        },
-        {
-          "character": "三角初華",
-          "voice_actor": "佐々木李子"
-        },
-        {
-          "character": "千早愛音",
-          "voice_actor": "立石凛"
-        },
-        {
-          "character": "豊川祥子",
-          "voice_actor": "高尾奏音"
-        },
-        {
-          "character": "椎名立希",
-          "voice_actor": "林鼓子"
-        },
-        {
-          "character": "若葉睦",
-          "voice_actor": "渡瀬結月"
-        },
-        {
-          "character": "長崎そよ",
-          "voice_actor": "小日向美香"
-        },
-        {
-          "character": "八幡海鈴",
-          "voice_actor": "岡田夢以"
-        }
-      ],
-      "average_score": null,
-      "popularity": 5859,
-      "yuri_tag_rank": 66,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
-      "cover_source_url": "https://anilist.co/anime/189121",
-      "source_url": "https://anilist.co/anime/189121",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "afed70ce599e926de03ef12cf",
       "slug": "endro",
       "anilist_id": 103301,
@@ -11537,6 +11513,183 @@
       "related_work_slug": null
     },
     {
+      "id": "a9d145bc0d03c23f0c86b3b83",
+      "slug": "grotesqqque",
+      "anilist_id": 178972,
+      "mal_id": 59217,
+      "title_ja": "GROTESQQQUE-グロテスク-",
+      "title_romaji": "GROTESQQQUE",
+      "title_en": "GROTESQQQUE",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-11-06",
+      "end_date": "2026-11-06",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 3,
+      "episode_duration_min": 35,
+      "studios": [
+        "CloverWorks"
+      ],
+      "main_cast": [
+        {
+          "character": "星戯英理杏",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "國蔵謙人",
+          "voice_actor": "星野源"
+        },
+        {
+          "character": "名無し",
+          "voice_actor": "長谷川育美"
+        },
+        {
+          "character": "ステラ",
+          "voice_actor": "南沙良"
+        },
+        {
+          "character": "アヤメ",
+          "voice_actor": "井上和"
+        },
+        {
+          "character": "シオン",
+          "voice_actor": "中西アルノ"
+        },
+        {
+          "character": "カンナ",
+          "voice_actor": "冨里奈央"
+        },
+        {
+          "character": "モモ",
+          "voice_actor": "一ノ瀬美空"
+        }
+      ],
+      "average_score": 75,
+      "popularity": 20898,
+      "yuri_tag_rank": 63,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
+      "cover_source_url": "https://anilist.co/anime/178972",
+      "source_url": "https://anilist.co/anime/178972",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a750a0ce0eac78a846038ee10",
+      "slug": "sayonara-lara",
+      "anilist_id": 177637,
+      "mal_id": 58878,
+      "title_ja": "さよならララ",
+      "title_romaji": "Sayonara Lara",
+      "title_en": "Goodbye, Lara",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-07-06",
+      "end_date": "2026-09-21",
+      "season": "summer",
+      "season_year": 2026,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "main_cast": [
+        {
+          "character": "ララ",
+          "voice_actor": "菱川花菜"
+        },
+        {
+          "character": "大津茉里",
+          "voice_actor": "川石奈奈"
+        }
+      ],
+      "average_score": 76,
+      "popularity": 38780,
+      "yuri_tag_rank": 63,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177637-dZ8hF93HzstV.jpg",
+      "cover_source_url": "https://anilist.co/anime/177637",
+      "source_url": "https://anilist.co/anime/177637",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a41e1f074fea4d2e95e070f09",
+      "slug": "bang-dream-mygo-ave-mujica",
+      "anilist_id": 189121,
+      "mal_id": 61324,
+      "title_ja": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "title_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "other",
+      "status": "announced",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "season": "winter",
+      "season_year": 2027,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [
+        "NICHICALINE"
+      ],
+      "main_cast": [
+        {
+          "character": "高松燈",
+          "voice_actor": "羊宮妃那"
+        },
+        {
+          "character": "三角初華",
+          "voice_actor": "佐々木李子"
+        },
+        {
+          "character": "千早愛音",
+          "voice_actor": "立石凛"
+        },
+        {
+          "character": "豊川祥子",
+          "voice_actor": "高尾奏音"
+        },
+        {
+          "character": "椎名立希",
+          "voice_actor": "林鼓子"
+        },
+        {
+          "character": "若葉睦",
+          "voice_actor": "渡瀬結月"
+        },
+        {
+          "character": "長崎そよ",
+          "voice_actor": "小日向美香"
+        },
+        {
+          "character": "八幡海鈴",
+          "voice_actor": "岡田夢以"
+        }
+      ],
+      "average_score": null,
+      "popularity": 5859,
+      "yuri_tag_rank": 62,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
+      "cover_source_url": "https://anilist.co/anime/189121",
+      "source_url": "https://anilist.co/anime/189121",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "ad228ee54e236e4778542e0df",
       "slug": "vivid-strike",
       "anilist_id": 21871,
@@ -11834,116 +11987,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a9d145bc0d03c23f0c86b3b83",
-      "slug": "grotesqqque",
-      "anilist_id": 178972,
-      "mal_id": 59217,
-      "title_ja": "GROTESQQQUE-グロテスク-",
-      "title_romaji": "GROTESQQQUE",
-      "title_en": "GROTESQQQUE",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-06",
-      "season": "fall",
-      "season_year": 2026,
-      "episode_count": 3,
-      "episode_duration_min": 35,
-      "studios": [
-        "CloverWorks"
-      ],
-      "main_cast": [
-        {
-          "character": "星戯英理杏",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "國蔵謙人",
-          "voice_actor": "星野源"
-        },
-        {
-          "character": "名無し",
-          "voice_actor": "長谷川育美"
-        },
-        {
-          "character": "ステラ",
-          "voice_actor": "南沙良"
-        },
-        {
-          "character": "アヤメ",
-          "voice_actor": "井上和"
-        },
-        {
-          "character": "シオン",
-          "voice_actor": "中西アルノ"
-        },
-        {
-          "character": "カンナ",
-          "voice_actor": "冨里奈央"
-        },
-        {
-          "character": "モモ",
-          "voice_actor": "一ノ瀬美空"
-        }
-      ],
-      "average_score": 75,
-      "popularity": 20898,
-      "yuri_tag_rank": 61,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178972-THp4trZ9uR9b.jpg",
-      "cover_source_url": "https://anilist.co/anime/178972",
-      "source_url": "https://anilist.co/anime/178972",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a750a0ce0eac78a846038ee10",
-      "slug": "sayonara-lara",
-      "anilist_id": 177637,
-      "mal_id": 58878,
-      "title_ja": "さよならララ",
-      "title_romaji": "Sayonara Lara",
-      "title_en": "Goodbye, Lara",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-07-06",
-      "end_date": "2026-09-21",
-      "season": "summer",
-      "season_year": 2026,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Kinema Citrus"
-      ],
-      "main_cast": [
-        {
-          "character": "ララ",
-          "voice_actor": "菱川花菜"
-        },
-        {
-          "character": "大津茉里",
-          "voice_actor": "川石奈奈"
-        }
-      ],
-      "average_score": 76,
-      "popularity": 38780,
-      "yuri_tag_rank": 61,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177637-dZ8hF93HzstV.jpg",
-      "cover_source_url": "https://anilist.co/anime/177637",
-      "source_url": "https://anilist.co/anime/177637",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ad1db70719a674d4f3741563b",
       "slug": "yoru-no-kurage-wa-oyogenai",
       "anilist_id": 163078,
@@ -12175,49 +12218,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx339-xF2wp1NQuQ4r.png",
       "cover_source_url": "https://anilist.co/anime/339",
       "source_url": "https://anilist.co/anime/339",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a149a9aabc15b270769ae7f2d",
-      "slug": "kaijuu-iro-no-shima-pv",
-      "anilist_id": 130568,
-      "mal_id": 52823,
-      "title_ja": "かいじゅう色の島 - PV",
-      "title_romaji": "Kaijuu Iro no Shima PV",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "special",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2021-03-05",
-      "end_date": "2021-03-05",
-      "season": null,
-      "season_year": null,
-      "episode_count": 1,
-      "episode_duration_min": 2,
-      "studios": [
-        "Seven Arcs"
-      ],
-      "main_cast": [
-        {
-          "character": "一門歩流夏",
-          "voice_actor": "上坂すみれ"
-        },
-        {
-          "character": "千川棔",
-          "voice_actor": "東山奈央"
-        }
-      ],
-      "average_score": 62,
-      "popularity": 650,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx130568-WpTsF4Qr9x3H.jpg",
-      "cover_source_url": "https://anilist.co/anime/130568",
-      "source_url": "https://anilist.co/anime/130568",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -13822,7 +13822,7 @@
       "status": "finished",
       "start_date": "2013-06-19",
       "end_date": "2013-06-19",
-      "season": "summer",
+      "season": "spring",
       "season_year": 2013,
       "episode_count": 1,
       "episode_duration_min": 24,

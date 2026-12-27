@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:14:09.326303+00:00",
+  "generated_at": "2026-12-27T07:07:14.079808+00:00",
   "source": "ja_ndl_search_sru_opensearch",
   "endpoint": "https://ndlsearch.ndl.go.jp/api/opensearch",
   "verified_locally": true,
@@ -10,7 +10,7 @@
     "unexpected_empty": 0,
     "rate_limited": 0,
     "network_error": 0,
-    "failed": 59
+    "failed": 60
   },
   "last_run_runs": [
     {
@@ -462,6 +462,15 @@
       ],
       "work_slug": "missing-rink-side-syuri",
       "query_title": "missing rink: side syuri"
+    },
+    {
+      "status": "failed",
+      "total_results": null,
+      "page_statuses": [
+        "failed"
+      ],
+      "work_slug": "nocturne",
+      "query_title": "nocturne～きらめく夜、つむぐ永遠～"
     },
     {
       "status": "failed",

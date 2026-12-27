@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:16:11.128687+00:00",
+  "generated_at": "2026-12-27T07:07:14.302357+00:00",
   "source_records": {
     "yurihime": 36,
     "galette": 4,
@@ -188,11 +188,11 @@
   "works_with_cover": 845,
   "works_with_title_zh_tw": 17,
   "works_with_title_zh_cn": 0,
-  "anime_matched": 52,
-  "works_with_anime": 52,
+  "anime_matched": 50,
+  "works_with_anime": 50,
   "ndl_volumes_added": 8,
   "works_with_ja_volumes": 15,
   "merges": [],
   "schema_errors": [],
-  "raw_files": 1405
+  "raw_files": 1435
 }

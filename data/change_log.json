@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:35:09.040640+00:00",
-  "total": 1738,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-28T08:00:27.411174+00:00",
+  "total": 1746,
+  "latest_run_entries": 8,
   "entries": [
     {
       "entity_type": "work",
@@ -19120,6 +19120,94 @@
       "new_value": "announced",
       "source_id": "https://anilist.co/anime/184321",
       "detected_at": "2026-12-27T12:40:14.136728+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cc35675cb7a7d5341f36343d9",
+      "work_id": "cc35675cb7a7d5341f36343d9",
+      "change_type": "updated",
+      "field_name": "end_date",
+      "old_value": "2022-03-01",
+      "new_value": "2017-07-18",
+      "source_id": "https://anilist.co/manga/107898",
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cc35675cb7a7d5341f36343d9",
+      "work_id": "cc35675cb7a7d5341f36343d9",
+      "change_type": "updated",
+      "field_name": "chapter_count",
+      "old_value": "50",
+      "new_value": "4",
+      "source_id": "https://anilist.co/manga/107898",
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cc35675cb7a7d5341f36343d9",
+      "work_id": "cc35675cb7a7d5341f36343d9",
+      "change_type": "updated",
+      "field_name": "volume_count_ja",
+      "old_value": null,
+      "new_value": "1",
+      "source_id": "https://anilist.co/manga/107898",
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cd09d13cf4c4c8e1d0ca24afb",
+      "work_id": "cd09d13cf4c4c8e1d0ca24afb",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "ウは宇宙ヤバイのウ!〔新版〕",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccbfdb54e0e24c04c45524967",
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "finished",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "volume",
+      "entity_id": "c803245e0ff2a71825a87b6e4:zh_tw:4",
+      "work_id": "c803245e0ff2a71825a87b6e4",
+      "change_type": "created",
+      "field_name": "zh_tw_volume",
+      "old_value": null,
+      "new_value": "v4 ISBN=9786260290375",
+      "source_id": null,
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7573b39178e7c44403d0b66d",
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "announced",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cb1bf9187ef8187f718edbf37",
+      "work_id": "cb1bf9187ef8187f718edbf37",
+      "change_type": "deleted",
+      "field_name": null,
+      "old_value": "出会い系サイトで妹と出会う話",
+      "new_value": null,
+      "source_id": null,
+      "detected_at": "2026-12-28T08:00:27.411174+00:00"
     }
   ]
 }

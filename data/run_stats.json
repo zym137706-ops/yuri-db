@@ -10,7 +10,7 @@
         "http": 200,
         "bytes": 50282,
         "sha256": "f67a745b29977150",
-        "raw": "data/raw/ja_yurihime/20261227T065243-f67a745b.html",
+        "raw": "data/raw/ja_yurihime/20261228T074547-f67a745b.html",
         "error": ""
       }
     ],
@@ -29,7 +29,7 @@
         "http": 200,
         "bytes": 51662,
         "sha256": "5eeb38c195274893",
-        "raw": "data/raw/ja_galette/20261227T065245-5eeb38c1.html",
+        "raw": "data/raw/ja_galette/20261228T074550-5eeb38c1.html",
         "error": ""
       }
     ],
@@ -47,8 +47,8 @@
         "status_kind": "ok",
         "http": 200,
         "bytes": 35269,
-        "sha256": "125c84b3f2d79653",
-        "raw": "data/raw/tw_tongli/20261227T065246-125c84b3.html",
+        "sha256": "a0a8f30e29dd7651",
+        "raw": "data/raw/tw_tongli/20261228T074551-a0a8f30e.html",
         "error": ""
       }
     ],
@@ -358,7 +358,7 @@
         "status_kind": "ok"
       },
       {
-        "url": "https://api.openbd.jp/v1/get?isbn=9786260288976,9786260288983,9786260290498",
+        "url": "https://api.openbd.jp/v1/get?isbn=9786260288976,9786260288983,9786260290375,9786260290498",
         "status_kind": "ok"
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:35:07.374873+00:00",
+  "generated_at": "2026-12-28T08:00:26.397206+00:00",
   "source_records": {
     "yurihime": 36,
     "galette": 4,
@@ -8,25 +8,25 @@
     "total_records": 64
   },
   "works_total": 868,
-  "created_at_preserved": 868,
+  "created_at_preserved": 867,
   "by_media_type": {
-    "manga": 765,
-    "light_novel": 103
+    "manga": 764,
+    "light_novel": 104
   },
   "anilist_created": 823,
   "anilist_enriched": 11,
   "anilist_skipped_manga": 0,
   "anilist_dropped_duplicate_entries": 5,
-  "ndl_enriched_works": 222,
-  "ndl_label_set": 210,
+  "ndl_enriched_works": 221,
+  "ndl_label_set": 209,
   "by_status": {
-    "ongoing": 146,
-    "completed": 712,
+    "ongoing": 147,
+    "completed": 711,
     "unknown": 10
   },
   "by_magazine": {
     "サンデーうぇぶり少年サンデーコミックス": 1,
-    "unknown": 621,
+    "unknown": 622,
     "IDコミックス. Yurihime comics": 30,
     "キャノプリCOMICS": 1,
     "ﾔﾝｸﾞｶﾞﾝｶﾞﾝｺﾐｯｸｽ": 1,
@@ -49,7 +49,7 @@
     "Action comics : comic high's brand": 1,
     "ガガガ文庫": 5,
     "it COMICS": 2,
-    "電撃コミックスNEXT": 14,
+    "電撃コミックスNEXT": 13,
     "IDコミックス. YURIHIME COMICS": 1,
     "MFCキューンシリーズ": 7,
     "ガンガンコミックスONLINE": 1,
@@ -114,56 +114,56 @@
     "title_ja": 1.0,
     "authors": 0.9919,
     "media_type": 1.0,
-    "publisher_ja": 0.2995,
+    "publisher_ja": 0.2984,
     "serialization_status": 0.9885,
-    "magazine_or_platform": 0.2846,
+    "magazine_or_platform": 0.2834,
     "sources": 1.0,
     "last_checked": 1.0
   },
   "core_field_completeness_by_media_type": {
     "manga": {
-      "count": 765,
+      "count": 764,
       "title_ja": 1.0,
       "authors": 0.9908,
       "media_type": 1.0,
-      "publisher_ja": 0.2614,
+      "publisher_ja": 0.2605,
       "serialization_status": 0.9869,
-      "magazine_or_platform": 0.251,
+      "magazine_or_platform": 0.25,
       "sources": 1.0,
       "last_checked": 1.0
     },
     "light_novel": {
-      "count": 103,
+      "count": 104,
       "title_ja": 1.0,
       "authors": 1.0,
       "media_type": 1.0,
-      "publisher_ja": 0.5825,
+      "publisher_ja": 0.5769,
       "serialization_status": 1.0,
-      "magazine_or_platform": 0.534,
+      "magazine_or_platform": 0.5288,
       "sources": 1.0,
       "last_checked": 1.0
     }
   },
   "publisher_ja_coverage_by_media_type": {
-    "manga": 0.2614,
-    "light_novel": 0.5825
+    "manga": 0.2605,
+    "light_novel": 0.5769
   },
   "core_field_completeness_by_tier": {
     "curated": {
-      "count": 262,
+      "count": 261,
       "title_ja": 1.0,
       "authors": 1.0,
       "media_type": 1.0,
-      "publisher_ja": 0.9924,
-      "serialization_status": 0.9618,
-      "magazine_or_platform": 0.9427,
+      "publisher_ja": 0.9923,
+      "serialization_status": 0.9617,
+      "magazine_or_platform": 0.9425,
       "sources": 1.0,
       "last_checked": 1.0
     },
     "catalogue": {
-      "count": 606,
+      "count": 607,
       "title_ja": 1.0,
-      "authors": 0.9884,
+      "authors": 0.9885,
       "media_type": 1.0,
       "publisher_ja": 0.0,
       "serialization_status": 1.0,
@@ -177,22 +177,22 @@
     "volume_count_zh_tw": 0.0196,
     "start_date": 0.9608,
     "latest_chapter_label": 0.0035,
-    "chapter_count": 0.8007,
+    "chapter_count": 0.7995,
     "title_zh_tw": 0.0196,
     "magazine_or_platform_active": 0.0403
   },
   "works_with_zh_tw_volumes": 17,
-  "cross_language_linked": 13,
+  "cross_language_linked": 14,
   "works_created_from_tw_catalogue": 10,
-  "tw_records_without_original_title": 1,
+  "tw_records_without_original_title": 0,
   "works_with_cover": 845,
   "works_with_title_zh_tw": 17,
   "works_with_title_zh_cn": 0,
-  "anime_matched": 52,
-  "works_with_anime": 52,
+  "anime_matched": 50,
+  "works_with_anime": 50,
   "ndl_volumes_added": 8,
   "works_with_ja_volumes": 15,
   "merges": [],
   "schema_errors": [],
-  "raw_files": 1417
+  "raw_files": 1447
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:50:57.789971+00:00",
+  "generated_at": "2026-12-28T21:58:45.199767+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -124,13 +124,13 @@
   "dropped": {
     "adult": 402,
     "non_jp": 17,
-    "low_rank": 166,
+    "low_rank": 165,
     "no_title": 0
   },
-  "total": 318,
+  "total": 319,
   "distribution": {
     "format": {
-      "tv": 181,
+      "tv": 182,
       "movie": 42,
       "ova": 30,
       "ona": 26,
@@ -143,13 +143,13 @@
       "manga": 121,
       "original": 116,
       "other": 34,
-      "light_novel": 28,
+      "light_novel": 29,
       "game": 9,
       "unknown": 6,
       "visual_novel": 4
     },
     "status": {
-      "finished": 303,
+      "finished": 304,
       "announced": 13,
       "airing": 2
     }
@@ -8245,61 +8245,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a3c5642668316c4b8e9ad1cac",
-      "slug": "bang-dream-ave-mujica-prima-aurora",
-      "anilist_id": 197543,
-      "mal_id": 62270,
-      "title_ja": "BanG Dream! Ave Mujica prima aurora",
-      "title_romaji": "BanG Dream! Ave Mujica: prima aurora",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "movie",
-      "adaptation_source": "other",
-      "status": "finished",
-      "start_date": "2026-10-16",
-      "end_date": "2026-10-16",
-      "season": "fall",
-      "season_year": 2026,
-      "episode_count": 1,
-      "episode_duration_min": 56,
-      "studios": [
-        "NICHICALINE"
-      ],
-      "main_cast": [
-        {
-          "character": "豊川祥子",
-          "voice_actor": "高尾奏音"
-        },
-        {
-          "character": "三角初華",
-          "voice_actor": "佐々木李子"
-        },
-        {
-          "character": "若葉睦",
-          "voice_actor": "渡瀬結月"
-        },
-        {
-          "character": "八幡海鈴",
-          "voice_actor": "岡田夢以"
-        },
-        {
-          "character": "祐天寺にゃむ",
-          "voice_actor": "米澤茜"
-        }
-      ],
-      "average_score": 73,
-      "popularity": 4369,
-      "yuri_tag_rank": 76,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197543-UhIhht4Gku8z.png",
-      "cover_source_url": "https://anilist.co/anime/197543",
-      "source_url": "https://anilist.co/anime/197543",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "a1bf45bf33afb0fbae45744e4",
       "slug": "mahou-shoujo-lyrical-nanoha-vivid",
       "anilist_id": 20820,
@@ -10602,6 +10547,61 @@
       "related_work_slug": null
     },
     {
+      "id": "a3c5642668316c4b8e9ad1cac",
+      "slug": "bang-dream-ave-mujica-prima-aurora",
+      "anilist_id": 197543,
+      "mal_id": 62270,
+      "title_ja": "BanG Dream! Ave Mujica prima aurora",
+      "title_romaji": "BanG Dream! Ave Mujica: prima aurora",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "movie",
+      "adaptation_source": "other",
+      "status": "finished",
+      "start_date": "2026-10-16",
+      "end_date": "2026-10-16",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 1,
+      "episode_duration_min": 56,
+      "studios": [
+        "NICHICALINE"
+      ],
+      "main_cast": [
+        {
+          "character": "豊川祥子",
+          "voice_actor": "高尾奏音"
+        },
+        {
+          "character": "三角初華",
+          "voice_actor": "佐々木李子"
+        },
+        {
+          "character": "若葉睦",
+          "voice_actor": "渡瀬結月"
+        },
+        {
+          "character": "八幡海鈴",
+          "voice_actor": "岡田夢以"
+        },
+        {
+          "character": "祐天寺にゃむ",
+          "voice_actor": "米澤茜"
+        }
+      ],
+      "average_score": 73,
+      "popularity": 4369,
+      "yuri_tag_rank": 66,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197543-UhIhht4Gku8z.png",
+      "cover_source_url": "https://anilist.co/anime/197543",
+      "source_url": "https://anilist.co/anime/197543",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "ae9858e4281daa47f63b11b19",
       "slug": "bang-dream-it-s-mygo",
       "anilist_id": 163571,
@@ -12314,6 +12314,57 @@
       "related_work_slug": null
     },
     {
+      "id": "a095c16a17d9ab23e5481808a",
+      "slug": "tetsuryou-meet-with-tetsudou-musume",
+      "anilist_id": 199594,
+      "mal_id": 62615,
+      "title_ja": "てつりょー！meet with 鉄道むすめ",
+      "title_romaji": "Tetsuryou! meet with Tetsudou Musume",
+      "title_en": "TETSURYO! Meet With Tetsudou Musume",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "other",
+      "status": "finished",
+      "start_date": "2026-10-09",
+      "end_date": "2026-12-25",
+      "season": "fall",
+      "season_year": 2026,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "East Fish Studio"
+      ],
+      "main_cast": [
+        {
+          "character": "矢神うしお",
+          "voice_actor": "福嶋晴菜"
+        },
+        {
+          "character": "春立うさ",
+          "voice_actor": "月城日花"
+        },
+        {
+          "character": "折原こだま",
+          "voice_actor": "庄子真央"
+        },
+        {
+          "character": "佐多みさき",
+          "voice_actor": "橘めい"
+        }
+      ],
+      "average_score": 63,
+      "popularity": 5048,
+      "yuri_tag_rank": 60,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
+      "cover_source_url": "https://anilist.co/anime/199594",
+      "source_url": "https://anilist.co/anime/199594",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "ab791cbb3f7796ca3161506a4",
       "slug": "null-meta",
       "anilist_id": 218530,
@@ -12467,6 +12518,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101610-8vfcvNlYD84F.jpg",
       "cover_source_url": "https://anilist.co/anime/101610",
       "source_url": "https://anilist.co/anime/101610",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a91dc3e7cec8dff23416f401e",
+      "slug": "machikado-mazoku-2-choume",
+      "anilist_id": 123330,
+      "mal_id": 42745,
+      "title_ja": "まちカドまぞく 2丁目",
+      "title_romaji": "Machikado Mazoku: 2-Choume",
+      "title_en": "The Demon Girl Next Door Season 2",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2022-04-08",
+      "end_date": "2022-07-01",
+      "season": "spring",
+      "season_year": 2022,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "main_cast": [
+        {
+          "character": "千代田桃",
+          "voice_actor": "鬼頭明里"
+        },
+        {
+          "character": "吉田優子",
+          "voice_actor": "小原好美"
+        }
+      ],
+      "average_score": 78,
+      "popularity": 29251,
+      "yuri_tag_rank": 60,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx123330-AU2jllC75uSE.png",
+      "cover_source_url": "https://anilist.co/anime/123330",
+      "source_url": "https://anilist.co/anime/123330",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -15403,53 +15497,41 @@
       "related_work_slug": null
     },
     {
-      "id": "a095c16a17d9ab23e5481808a",
-      "slug": "tetsuryou-meet-with-tetsudou-musume",
-      "anilist_id": 199594,
-      "mal_id": 62615,
-      "title_ja": "てつりょー！meet with 鉄道むすめ",
-      "title_romaji": "Tetsuryou! meet with Tetsudou Musume",
-      "title_en": "TETSURYO! Meet With Tetsudou Musume",
+      "id": "ad2dd730383020c292796644f",
+      "slug": "majo-no-tabitabi",
+      "anilist_id": 112609,
+      "mal_id": 40571,
+      "title_ja": "魔女の旅々",
+      "title_romaji": "Majo no Tabitabi",
+      "title_en": "Wandering Witch: The Journey of Elaina",
       "title_zh_tw": null,
       "title_zh_cn": null,
       "format": "tv",
-      "adaptation_source": "other",
+      "adaptation_source": "light_novel",
       "status": "finished",
-      "start_date": "2026-10-09",
-      "end_date": "2026-12-25",
+      "start_date": "2020-10-02",
+      "end_date": "2020-12-18",
       "season": "fall",
-      "season_year": 2026,
+      "season_year": 2020,
       "episode_count": 12,
       "episode_duration_min": 24,
       "studios": [
-        "East Fish Studio"
+        "C2C"
       ],
       "main_cast": [
         {
-          "character": "矢神うしお",
-          "voice_actor": "福嶋晴菜"
-        },
-        {
-          "character": "春立うさ",
-          "voice_actor": "月城日花"
-        },
-        {
-          "character": "折原こだま",
-          "voice_actor": "庄子真央"
-        },
-        {
-          "character": "佐多みさき",
-          "voice_actor": "橘めい"
+          "character": "イレイナ",
+          "voice_actor": "本渡楓"
         }
       ],
-      "average_score": 63,
-      "popularity": 5048,
-      "yuri_tag_rank": 57,
+      "average_score": 74,
+      "popularity": 158391,
+      "yuri_tag_rank": 58,
       "is_adult": false,
       "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
-      "cover_source_url": "https://anilist.co/anime/199594",
-      "source_url": "https://anilist.co/anime/199594",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx112609-hBCbnYlEHluz.jpg",
+      "cover_source_url": "https://anilist.co/anime/112609",
+      "source_url": "https://anilist.co/anime/112609",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -16068,49 +16150,6 @@
       "source_url": "https://anilist.co/anime/130003",
       "related_work_id": "c1131ca58863ea1f56d6a6e73",
       "related_work_slug": "w-7be6c5a251"
-    },
-    {
-      "id": "a91dc3e7cec8dff23416f401e",
-      "slug": "machikado-mazoku-2-choume",
-      "anilist_id": 123330,
-      "mal_id": 42745,
-      "title_ja": "まちカドまぞく 2丁目",
-      "title_romaji": "Machikado Mazoku: 2-Choume",
-      "title_en": "The Demon Girl Next Door Season 2",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2022-04-08",
-      "end_date": "2022-07-01",
-      "season": "spring",
-      "season_year": 2022,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "J.C.STAFF"
-      ],
-      "main_cast": [
-        {
-          "character": "千代田桃",
-          "voice_actor": "鬼頭明里"
-        },
-        {
-          "character": "吉田優子",
-          "voice_actor": "小原好美"
-        }
-      ],
-      "average_score": 78,
-      "popularity": 29251,
-      "yuri_tag_rank": 55,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx123330-AU2jllC75uSE.png",
-      "cover_source_url": "https://anilist.co/anime/123330",
-      "source_url": "https://anilist.co/anime/123330",
-      "related_work_id": null,
-      "related_work_slug": null
     },
     {
       "id": "adc0e14b62bb18687a4db968b",

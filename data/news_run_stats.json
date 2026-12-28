@@ -21,13 +21,13 @@
   },
   {
     "source_id": "ln_ga_bunko",
-    "status": "partial",
+    "status": "ok",
     "feed": "https://ga.sbcr.jp/sitemap.rss",
-    "robots": "robots.txt returned an HTML page (503) -> no usable rules",
+    "robots": "ok (187 bytes)",
     "matched": 0,
-    "parsed": 0,
-    "http": 503,
-    "error": "HTTP 503"
+    "parsed": 50,
+    "http": 200,
+    "error": ""
   },
   {
     "source_id": "ln_web_action_prtimes",

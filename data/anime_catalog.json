@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:35:06.669103+00:00",
+  "generated_at": "2026-12-28T10:50:57.789971+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -116,13 +116,13 @@
     {
       "page": 19,
       "status": "ok",
-      "items": 2,
-      "total": 902
+      "items": 3,
+      "total": 903
     }
   ],
-  "raw_fetched": 902,
+  "raw_fetched": 903,
   "dropped": {
-    "adult": 401,
+    "adult": 402,
     "non_jp": 17,
     "low_rank": 166,
     "no_title": 0
@@ -1119,6 +1119,49 @@
       "related_work_slug": null
     },
     {
+      "id": "a3b28f58bfc09a2a39db68f9f",
+      "slug": "amayo-no-tsuki",
+      "anilist_id": 184321,
+      "mal_id": 60301,
+      "title_ja": "雨夜の月",
+      "title_romaji": "Amayo no Tsuki",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": "2027-01-01",
+      "end_date": null,
+      "season": null,
+      "season_year": null,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [
+        "CompTown"
+      ],
+      "main_cast": [
+        {
+          "character": "及川奏音",
+          "voice_actor": "雨宮天"
+        },
+        {
+          "character": "金田一咲希",
+          "voice_actor": "佐伯伊織"
+        }
+      ],
+      "average_score": null,
+      "popularity": 8826,
+      "yuri_tag_rank": 95,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184321-NMRDVG3iNXxh.jpg",
+      "cover_source_url": "https://anilist.co/anime/184321",
+      "source_url": "https://anilist.co/anime/184321",
+      "related_work_id": "c7573b39178e7c44403d0b66d",
+      "related_work_slug": "w-cdf24065f7"
+    },
+    {
       "id": "ae36b7176446afaf6205b9be3",
       "slug": "mahou-shoujo-ni-akogarete",
       "anilist_id": 162780,
@@ -1443,49 +1486,6 @@
       "source_url": "https://anilist.co/anime/149028",
       "related_work_id": "c009677445f18827d060696ef",
       "related_work_slug": "w-3c76df09f6"
-    },
-    {
-      "id": "a3b28f58bfc09a2a39db68f9f",
-      "slug": "amayo-no-tsuki",
-      "anilist_id": 184321,
-      "mal_id": 60301,
-      "title_ja": "雨夜の月",
-      "title_romaji": "Amayo no Tsuki",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "announced",
-      "start_date": "2027-01-01",
-      "end_date": null,
-      "season": null,
-      "season_year": null,
-      "episode_count": null,
-      "episode_duration_min": null,
-      "studios": [
-        "CompTown"
-      ],
-      "main_cast": [
-        {
-          "character": "及川奏音",
-          "voice_actor": "雨宮天"
-        },
-        {
-          "character": "金田一咲希",
-          "voice_actor": "佐伯伊織"
-        }
-      ],
-      "average_score": null,
-      "popularity": 8826,
-      "yuri_tag_rank": 94,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx184321-NMRDVG3iNXxh.jpg",
-      "cover_source_url": "https://anilist.co/anime/184321",
-      "source_url": "https://anilist.co/anime/184321",
-      "related_work_id": "c7573b39178e7c44403d0b66d",
-      "related_work_slug": "w-cdf24065f7"
     },
     {
       "id": "a8ddda5ded06293b6cee6cd3e",
@@ -7770,7 +7770,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 1976,
+      "popularity": 2464,
       "yuri_tag_rank": 78,
       "is_adult": false,
       "country_of_origin": "JP",
@@ -12342,7 +12342,7 @@
         }
       ],
       "average_score": null,
-      "popularity": 1195,
+      "popularity": 1202,
       "yuri_tag_rank": 60,
       "is_adult": false,
       "country_of_origin": "JP",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:32:45.986412+00:00",
+  "generated_at": "2026-12-29T21:44:37.491240+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -116,15 +116,15 @@
     {
       "page": 19,
       "status": "ok",
-      "items": 3,
-      "total": 903
+      "items": 4,
+      "total": 904
     }
   ],
-  "raw_fetched": 903,
+  "raw_fetched": 904,
   "dropped": {
     "adult": 402,
     "non_jp": 17,
-    "low_rank": 165,
+    "low_rank": 166,
     "no_title": 0
   },
   "total": 319,
@@ -11666,6 +11666,73 @@
       "related_work_slug": null
     },
     {
+      "id": "a2983d725a3bb12c298deefea",
+      "slug": "strike-witches-2",
+      "anilist_id": 6381,
+      "mal_id": 6381,
+      "title_ja": "ストライクウィッチーズ 2",
+      "title_romaji": "Strike Witches 2",
+      "title_en": "Strike Witches 2",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2010-07-08",
+      "end_date": "2010-09-23",
+      "season": "summer",
+      "season_year": 2010,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "AIC Spirits"
+      ],
+      "main_cast": [
+        {
+          "character": "宮藤芳佳",
+          "voice_actor": "福圓美里"
+        },
+        {
+          "character": "坂本美緒",
+          "voice_actor": "世戸さおり"
+        },
+        {
+          "character": "ぺリーヌ・クロステルマン",
+          "voice_actor": "沢城みゆき"
+        },
+        {
+          "character": "リネット・ビショップ",
+          "voice_actor": "名塚佳織"
+        },
+        {
+          "character": "シャーロット・E・イェーガー",
+          "voice_actor": "小清水亜美"
+        },
+        {
+          "character": "エイラ・イルマタル・ユーティライネン",
+          "voice_actor": "大橋歩夕"
+        },
+        {
+          "character": "フランチェスカ・ルッキーニ",
+          "voice_actor": "斎藤千和"
+        },
+        {
+          "character": "ミーナ・ディートリンデ・ヴィルケ",
+          "voice_actor": "田中理恵"
+        }
+      ],
+      "average_score": 71,
+      "popularity": 19158,
+      "yuri_tag_rank": 63,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx6381-57sST6qDyFPD.jpg",
+      "cover_source_url": "https://anilist.co/anime/6381",
+      "source_url": "https://anilist.co/anime/6381",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a41e1f074fea4d2e95e070f09",
       "slug": "bang-dream-mygo-ave-mujica",
       "anilist_id": 189121,
@@ -12845,73 +12912,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx17821-mavryN2JncDI.png",
       "cover_source_url": "https://anilist.co/anime/17821",
       "source_url": "https://anilist.co/anime/17821",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a2983d725a3bb12c298deefea",
-      "slug": "strike-witches-2",
-      "anilist_id": 6381,
-      "mal_id": 6381,
-      "title_ja": "ストライクウィッチーズ 2",
-      "title_romaji": "Strike Witches 2",
-      "title_en": "Strike Witches 2",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2010-07-08",
-      "end_date": "2010-09-23",
-      "season": "summer",
-      "season_year": 2010,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "AIC Spirits"
-      ],
-      "main_cast": [
-        {
-          "character": "宮藤芳佳",
-          "voice_actor": "福圓美里"
-        },
-        {
-          "character": "坂本美緒",
-          "voice_actor": "世戸さおり"
-        },
-        {
-          "character": "ぺリーヌ・クロステルマン",
-          "voice_actor": "沢城みゆき"
-        },
-        {
-          "character": "リネット・ビショップ",
-          "voice_actor": "名塚佳織"
-        },
-        {
-          "character": "シャーロット・E・イェーガー",
-          "voice_actor": "小清水亜美"
-        },
-        {
-          "character": "エイラ・イルマタル・ユーティライネン",
-          "voice_actor": "大橋歩夕"
-        },
-        {
-          "character": "フランチェスカ・ルッキーニ",
-          "voice_actor": "斎藤千和"
-        },
-        {
-          "character": "ミーナ・ディートリンデ・ヴィルケ",
-          "voice_actor": "田中理恵"
-        }
-      ],
-      "average_score": 71,
-      "popularity": 19158,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx6381-57sST6qDyFPD.jpg",
-      "cover_source_url": "https://anilist.co/anime/6381",
-      "source_url": "https://anilist.co/anime/6381",
       "related_work_id": null,
       "related_work_slug": null
     },

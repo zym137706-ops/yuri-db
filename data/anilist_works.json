@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:48:32.758366+00:00",
+  "generated_at": "2026-12-29T07:57:32.319773+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅取作品介绍所需字段；Yuri 标签相关度一并保留以便说明收录理由。",
@@ -177,12 +177,12 @@
   "raw_fetched": 1389,
   "dropped": {
     "adult": 157,
-    "low_rank": 373,
+    "low_rank": 372,
     "no_title": 20
   },
-  "total": 839,
+  "total": 840,
   "by_media_type": {
-    "manga": 735,
+    "manga": 736,
     "light_novel": 104
   },
   "entries": [
@@ -8186,6 +8186,38 @@
     },
     {
       "source_id": "an_anilist",
+      "anilist_id": 99017,
+      "mal_id": 107384,
+      "slug": "deai-kei-site-de-imouto-to-deau-hanashi",
+      "title_ja": "出会い系サイトで妹と出会う話",
+      "title_romaji": "Deai-kei Site de Imouto to Deau Hanashi",
+      "title_en": null,
+      "media_type": "manga",
+      "anilist_format": "MANGA",
+      "status": "completed",
+      "start_date": "2017-05-23",
+      "end_date": "2017-12-16",
+      "volume_count": 2,
+      "chapter_count": 31,
+      "authors": [
+        "もちオーレ"
+      ],
+      "illustrators": [
+        "もちオーレ"
+      ],
+      "genres": [
+        "百合"
+      ],
+      "yuri_tag_rank": 86,
+      "average_score": 65,
+      "popularity": 2064,
+      "country_of_origin": "JP",
+      "is_adult": false,
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99017-Rt3WhhxQV1nf.jpg",
+      "source_url": "https://anilist.co/manga/99017"
+    },
+    {
+      "source_id": "an_anilist",
       "anilist_id": 136739,
       "mal_id": 138839,
       "slug": "sabishisugiru-onna-shachou-ga-lesbian-fuuzokujou-ni-byou",
@@ -12218,7 +12250,7 @@
       ],
       "yuri_tag_rank": 79,
       "average_score": null,
-      "popularity": 133,
+      "popularity": 147,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx219689-NkKUrbnKGl71.png",
@@ -17533,7 +17565,7 @@
       ],
       "yuri_tag_rank": 76,
       "average_score": null,
-      "popularity": 57,
+      "popularity": 58,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx218549-HTTxjpXpxl5c.jpg",
@@ -18364,7 +18396,7 @@
       ],
       "yuri_tag_rank": 75,
       "average_score": null,
-      "popularity": 100,
+      "popularity": 101,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx221244-r5Mz2VerZKeh.jpg",
@@ -19673,7 +19705,7 @@
       ],
       "yuri_tag_rank": 73,
       "average_score": null,
-      "popularity": 36,
+      "popularity": 37,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx216493-3UeusEVyoJLS.jpg",
@@ -20218,7 +20250,7 @@
       ],
       "yuri_tag_rank": 73,
       "average_score": null,
-      "popularity": 63,
+      "popularity": 65,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx218827-83d4hVz5en3w.jpg",
@@ -23332,7 +23364,7 @@
       ],
       "yuri_tag_rank": 60,
       "average_score": null,
-      "popularity": 21,
+      "popularity": 22,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220582-FxK3wYaRwGwM.jpg",
@@ -26247,7 +26279,7 @@
       ],
       "yuri_tag_rank": 60,
       "average_score": null,
-      "popularity": 13,
+      "popularity": 14,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx221017-aJSoo4XlaM20.jpg",
@@ -26375,7 +26407,7 @@
       ],
       "yuri_tag_rank": 60,
       "average_score": null,
-      "popularity": 50,
+      "popularity": 51,
       "country_of_origin": "JP",
       "is_adult": false,
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220458-7DjjG0LqkUdU.png",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T05:54:08.558461+00:00",
-  "total": 1748,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-29T08:09:27.303673+00:00",
+  "total": 1751,
+  "latest_run_entries": 3,
   "entries": [
     {
       "entity_type": "work",
@@ -19230,6 +19230,39 @@
       "new_value": "announced",
       "source_id": "https://anilist.co/anime/184321",
       "detected_at": "2026-12-28T10:51:00.099240+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccbfdb54e0e24c04c45524967",
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "finished",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-29T08:09:27.303673+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "cb1bf9187ef8187f718edbf37",
+      "work_id": "cb1bf9187ef8187f718edbf37",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "出会い系サイトで妹と出会う話",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-29T08:09:27.303673+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7573b39178e7c44403d0b66d",
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "announced",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-29T08:09:27.303673+00:00"
     }
   ]
 }

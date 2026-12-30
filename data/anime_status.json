@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:40:04.379727+00:00",
+  "generated_at": "2026-12-30T23:46:17.526674+00:00",
   "source": "an_anilist",
   "matched_works": 52,
   "matches": [
@@ -649,6 +649,21 @@
       "adaptation_source": "manga"
     },
     {
+      "work_id": "c4a1fc3c24b21d6ef397db188",
+      "work_slug": "w-4a1fc3c24b",
+      "anilist_id": 107490,
+      "title_native": "まちカドまぞく",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2019-07-12",
+      "broadcast_end": "2019-09-27",
+      "studio": "J.C.STAFF",
+      "source_url": "https://anilist.co/anime/107490",
+      "adaptation_source": "manga"
+    },
+    {
       "work_id": "c4668b49519efd37364181236",
       "work_slug": "w-4668b49519",
       "anilist_id": 179694,
@@ -679,21 +694,6 @@
       "adaptation_source": "other"
     },
     {
-      "work_id": "c4a1fc3c24b21d6ef397db188",
-      "work_slug": "w-4a1fc3c24b",
-      "anilist_id": 107490,
-      "title_native": "まちカドまぞく",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2019-07-12",
-      "broadcast_end": "2019-09-27",
-      "studio": "J.C.STAFF",
-      "source_url": "https://anilist.co/anime/107490",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "c94f4b14057dc29ead4b14a4d",
       "work_slug": "w-90d6a720cf",
       "anilist_id": 116287,
@@ -707,6 +707,21 @@
       "studio": "LIDENFILMS",
       "source_url": "https://anilist.co/anime/116287",
       "adaptation_source": "other"
+    },
+    {
+      "work_id": "ceabb5e50c4b504fbf9f9afc1",
+      "work_slug": "star-4",
+      "anilist_id": 9756,
+      "title_native": "魔法少女まどか☆マギカ",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2011-01-07",
+      "broadcast_end": "2011-04-22",
+      "studio": "Shaft",
+      "source_url": "https://anilist.co/anime/9756",
+      "adaptation_source": "original"
     },
     {
       "work_id": "ccbfdb54e0e24c04c45524967",
@@ -752,21 +767,6 @@
       "studio": "CONNECT",
       "source_url": "https://anilist.co/anime/159039",
       "adaptation_source": "light_novel"
-    },
-    {
-      "work_id": "ceabb5e50c4b504fbf9f9afc1",
-      "work_slug": "star-4",
-      "anilist_id": 9756,
-      "title_native": "魔法少女まどか☆マギカ",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2011-01-07",
-      "broadcast_end": "2011-04-22",
-      "studio": "Shaft",
-      "source_url": "https://anilist.co/anime/9756",
-      "adaptation_source": "original"
     },
     {
       "work_id": "c1131ca58863ea1f56d6a6e73",

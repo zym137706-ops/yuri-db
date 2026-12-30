@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:40:04.364418+00:00",
+  "generated_at": "2026-12-30T23:46:17.518823+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -116,15 +116,15 @@
     {
       "page": 19,
       "status": "ok",
-      "items": 4,
-      "total": 904
+      "items": 5,
+      "total": 905
     }
   ],
-  "raw_fetched": 904,
+  "raw_fetched": 905,
   "dropped": {
     "adult": 402,
     "non_jp": 17,
-    "low_rank": 166,
+    "low_rank": 167,
     "no_title": 0
   },
   "total": 319,
@@ -8304,6 +8304,50 @@
       "related_work_slug": null
     },
     {
+      "id": "ad55c9f0495648bd6bc723bdd",
+      "slug": "murcielago",
+      "anilist_id": 213877,
+      "mal_id": 64555,
+      "title_ja": "ムルシエラゴ",
+      "title_romaji": "MURCIÉLAGO",
+      "title_en": "MURCIÉLAGO",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "announced",
+      "start_date": "2027-01-09",
+      "end_date": null,
+      "season": "winter",
+      "season_year": 2027,
+      "episode_count": null,
+      "episode_duration_min": null,
+      "studios": [
+        "Satelight",
+        "Staple Entertainment"
+      ],
+      "main_cast": [
+        {
+          "character": "紅守黒湖",
+          "voice_actor": "上田瞳"
+        },
+        {
+          "character": "屠桜ひな子",
+          "voice_actor": "鈴木みのり"
+        }
+      ],
+      "average_score": null,
+      "popularity": 7495,
+      "yuri_tag_rank": 76,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
+      "cover_source_url": "https://anilist.co/anime/213877",
+      "source_url": "https://anilist.co/anime/213877",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "ae33f6e885444561aaf336b94",
       "slug": "kobayashi-san-chi-no-maidragon",
       "anilist_id": 21776,
@@ -8349,6 +8393,49 @@
       "source_url": "https://anilist.co/anime/21776",
       "related_work_id": "cefa18bd5a0238eaf39e15b85",
       "related_work_slug": "w-efa18bd5a0"
+    },
+    {
+      "id": "ab5d97294b492e73f28b47cc1",
+      "slug": "kidou-senshi-gundam-suisei-no-majo",
+      "anilist_id": 139274,
+      "mal_id": 49828,
+      "title_ja": "機動戦士ガンダム 水星の魔女",
+      "title_romaji": "Kidou Senshi Gundam: Suisei no Majo",
+      "title_en": "Mobile Suit Gundam: The Witch from Mercury",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2022-10-02",
+      "end_date": "2023-01-08",
+      "season": "fall",
+      "season_year": 2022,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Sunrise"
+      ],
+      "main_cast": [
+        {
+          "character": "スレッタ・マーキュリー",
+          "voice_actor": "市ノ瀬加那"
+        },
+        {
+          "character": "ミオリネ・レンブラン",
+          "voice_actor": "Lynn"
+        }
+      ],
+      "average_score": 78,
+      "popularity": 75842,
+      "yuri_tag_rank": 76,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx139274-0NJTOKWHdDew.png",
+      "cover_source_url": "https://anilist.co/anime/139274",
+      "source_url": "https://anilist.co/anime/139274",
+      "related_work_id": null,
+      "related_work_slug": null
     },
     {
       "id": "a1bf45bf33afb0fbae45744e4",
@@ -8653,50 +8740,6 @@
       "related_work_slug": null
     },
     {
-      "id": "ad55c9f0495648bd6bc723bdd",
-      "slug": "murcielago",
-      "anilist_id": 213877,
-      "mal_id": 64555,
-      "title_ja": "ムルシエラゴ",
-      "title_romaji": "MURCIÉLAGO",
-      "title_en": "MURCIÉLAGO",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "announced",
-      "start_date": "2027-01-09",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2027,
-      "episode_count": null,
-      "episode_duration_min": null,
-      "studios": [
-        "Satelight",
-        "Staple Entertainment"
-      ],
-      "main_cast": [
-        {
-          "character": "紅守黒湖",
-          "voice_actor": "上田瞳"
-        },
-        {
-          "character": "屠桜ひな子",
-          "voice_actor": "鈴木みのり"
-        }
-      ],
-      "average_score": null,
-      "popularity": 7495,
-      "yuri_tag_rank": 74,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
-      "cover_source_url": "https://anilist.co/anime/213877",
-      "source_url": "https://anilist.co/anime/213877",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ab05a1b79a746f83a176e3e16",
       "slug": "lycoris-recoil-shinsaku-animation",
       "anilist_id": 161410,
@@ -8778,49 +8821,6 @@
       "source_url": "https://anilist.co/anime/155419",
       "related_work_id": "cd51f5d991e269dcb4330d4d4",
       "related_work_slug": "w-e5c3d06d11"
-    },
-    {
-      "id": "ab5d97294b492e73f28b47cc1",
-      "slug": "kidou-senshi-gundam-suisei-no-majo",
-      "anilist_id": 139274,
-      "mal_id": 49828,
-      "title_ja": "機動戦士ガンダム 水星の魔女",
-      "title_romaji": "Kidou Senshi Gundam: Suisei no Majo",
-      "title_en": "Mobile Suit Gundam: The Witch from Mercury",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2022-10-02",
-      "end_date": "2023-01-08",
-      "season": "fall",
-      "season_year": 2022,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Sunrise"
-      ],
-      "main_cast": [
-        {
-          "character": "スレッタ・マーキュリー",
-          "voice_actor": "市ノ瀬加那"
-        },
-        {
-          "character": "ミオリネ・レンブラン",
-          "voice_actor": "Lynn"
-        }
-      ],
-      "average_score": 78,
-      "popularity": 75842,
-      "yuri_tag_rank": 74,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx139274-0NJTOKWHdDew.png",
-      "cover_source_url": "https://anilist.co/anime/139274",
-      "source_url": "https://anilist.co/anime/139274",
-      "related_work_id": null,
-      "related_work_slug": null
     },
     {
       "id": "ab30cb4799432c0b32c1c880a",
@@ -10476,6 +10476,49 @@
       "related_work_slug": null
     },
     {
+      "id": "a8fc914d1a0de50f42e2d27dd",
+      "slug": "machikado-mazoku",
+      "anilist_id": 107490,
+      "mal_id": 39071,
+      "title_ja": "まちカドまぞく",
+      "title_romaji": "Machikado Mazoku",
+      "title_en": "The Demon Girl Next Door",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2019-07-12",
+      "end_date": "2019-09-27",
+      "season": "summer",
+      "season_year": 2019,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "main_cast": [
+        {
+          "character": "千代田桃",
+          "voice_actor": "鬼頭明里"
+        },
+        {
+          "character": "吉田優子",
+          "voice_actor": "小原好美"
+        }
+      ],
+      "average_score": 75,
+      "popularity": 66812,
+      "yuri_tag_rank": 67,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx107490-OaUP9KSAJQt9.png",
+      "cover_source_url": "https://anilist.co/anime/107490",
+      "source_url": "https://anilist.co/anime/107490",
+      "related_work_id": "c4a1fc3c24b21d6ef397db188",
+      "related_work_slug": "w-4a1fc3c24b"
+    },
+    {
       "id": "a40862fa054ffa15bbfb63aef",
       "slug": "girls-band-cry",
       "anilist_id": 164212,
@@ -11249,49 +11292,6 @@
       "related_work_slug": null
     },
     {
-      "id": "a8fc914d1a0de50f42e2d27dd",
-      "slug": "machikado-mazoku",
-      "anilist_id": 107490,
-      "mal_id": 39071,
-      "title_ja": "まちカドまぞく",
-      "title_romaji": "Machikado Mazoku",
-      "title_en": "The Demon Girl Next Door",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2019-07-12",
-      "end_date": "2019-09-27",
-      "season": "summer",
-      "season_year": 2019,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "J.C.STAFF"
-      ],
-      "main_cast": [
-        {
-          "character": "千代田桃",
-          "voice_actor": "鬼頭明里"
-        },
-        {
-          "character": "吉田優子",
-          "voice_actor": "小原好美"
-        }
-      ],
-      "average_score": 75,
-      "popularity": 66812,
-      "yuri_tag_rank": 65,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx107490-OaUP9KSAJQt9.png",
-      "cover_source_url": "https://anilist.co/anime/107490",
-      "source_url": "https://anilist.co/anime/107490",
-      "related_work_id": "c4a1fc3c24b21d6ef397db188",
-      "related_work_slug": "w-4a1fc3c24b"
-    },
-    {
       "id": "a2953faef3056c4da1739a91d",
       "slug": "lycoris-recoil-friends-are-thieves-of-time",
       "anilist_id": 179706,
@@ -11461,6 +11461,49 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/667.jpg",
       "cover_source_url": "https://anilist.co/anime/667",
       "source_url": "https://anilist.co/anime/667",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a750a0ce0eac78a846038ee10",
+      "slug": "sayonara-lara",
+      "anilist_id": 177637,
+      "mal_id": 58878,
+      "title_ja": "さよならララ",
+      "title_romaji": "Sayonara Lara",
+      "title_en": "Goodbye, Lara",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2026-07-06",
+      "end_date": "2026-09-21",
+      "season": "summer",
+      "season_year": 2026,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Kinema Citrus"
+      ],
+      "main_cast": [
+        {
+          "character": "ララ",
+          "voice_actor": "菱川花菜"
+        },
+        {
+          "character": "大津茉里",
+          "voice_actor": "川石奈奈"
+        }
+      ],
+      "average_score": 76,
+      "popularity": 38931,
+      "yuri_tag_rank": 64,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177637-dZ8hF93HzstV.jpg",
+      "cover_source_url": "https://anilist.co/anime/177637",
+      "source_url": "https://anilist.co/anime/177637",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -11635,49 +11678,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181284-JJafhd5gDT53.jpg",
       "cover_source_url": "https://anilist.co/anime/181284",
       "source_url": "https://anilist.co/anime/181284",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a750a0ce0eac78a846038ee10",
-      "slug": "sayonara-lara",
-      "anilist_id": 177637,
-      "mal_id": 58878,
-      "title_ja": "さよならララ",
-      "title_romaji": "Sayonara Lara",
-      "title_en": "Goodbye, Lara",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2026-07-06",
-      "end_date": "2026-09-21",
-      "season": "summer",
-      "season_year": 2026,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Kinema Citrus"
-      ],
-      "main_cast": [
-        {
-          "character": "ララ",
-          "voice_actor": "菱川花菜"
-        },
-        {
-          "character": "大津茉里",
-          "voice_actor": "川石奈奈"
-        }
-      ],
-      "average_score": 76,
-      "popularity": 38931,
-      "yuri_tag_rank": 63,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177637-dZ8hF93HzstV.jpg",
-      "cover_source_url": "https://anilist.co/anime/177637",
-      "source_url": "https://anilist.co/anime/177637",
       "related_work_id": null,
       "related_work_slug": null
     },
@@ -12213,6 +12213,65 @@
       "source_url": "https://anilist.co/anime/163078",
       "related_work_id": null,
       "related_work_slug": null
+    },
+    {
+      "id": "ab20080327649d30d76d4e5c9",
+      "slug": "mahou-shoujo-madokamagica",
+      "anilist_id": 9756,
+      "mal_id": 9756,
+      "title_ja": "魔法少女まどか☆マギカ",
+      "title_romaji": "Mahou Shoujo Madoka☆Magica",
+      "title_en": "Puella Magi Madoka Magica",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "original",
+      "status": "finished",
+      "start_date": "2011-01-07",
+      "end_date": "2011-04-22",
+      "season": "winter",
+      "season_year": 2011,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Shaft"
+      ],
+      "main_cast": [
+        {
+          "character": "鹿目まどか",
+          "voice_actor": "悠木碧"
+        },
+        {
+          "character": "暁美ほむら",
+          "voice_actor": "斎藤千和"
+        },
+        {
+          "character": "巴マミ",
+          "voice_actor": "水橋かおり"
+        },
+        {
+          "character": "美樹さやか",
+          "voice_actor": "喜多村英梨"
+        },
+        {
+          "character": "キュゥべぇ",
+          "voice_actor": "加藤英美里"
+        },
+        {
+          "character": "佐倉杏子",
+          "voice_actor": "野中藍"
+        }
+      ],
+      "average_score": 83,
+      "popularity": 339131,
+      "yuri_tag_rank": 61,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9756-QnUGwlwwnsuN.jpg",
+      "cover_source_url": "https://anilist.co/anime/9756",
+      "source_url": "https://anilist.co/anime/9756",
+      "related_work_id": "ceabb5e50c4b504fbf9f9afc1",
+      "related_work_slug": "star-4"
     },
     {
       "id": "a590d9bce540d91d6996e335b",
@@ -15098,65 +15157,6 @@
       "source_url": "https://anilist.co/anime/177008",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "ab20080327649d30d76d4e5c9",
-      "slug": "mahou-shoujo-madokamagica",
-      "anilist_id": 9756,
-      "mal_id": 9756,
-      "title_ja": "魔法少女まどか☆マギカ",
-      "title_romaji": "Mahou Shoujo Madoka☆Magica",
-      "title_en": "Puella Magi Madoka Magica",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "original",
-      "status": "finished",
-      "start_date": "2011-01-07",
-      "end_date": "2011-04-22",
-      "season": "winter",
-      "season_year": 2011,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Shaft"
-      ],
-      "main_cast": [
-        {
-          "character": "鹿目まどか",
-          "voice_actor": "悠木碧"
-        },
-        {
-          "character": "暁美ほむら",
-          "voice_actor": "斎藤千和"
-        },
-        {
-          "character": "巴マミ",
-          "voice_actor": "水橋かおり"
-        },
-        {
-          "character": "美樹さやか",
-          "voice_actor": "喜多村英梨"
-        },
-        {
-          "character": "キュゥべぇ",
-          "voice_actor": "加藤英美里"
-        },
-        {
-          "character": "佐倉杏子",
-          "voice_actor": "野中藍"
-        }
-      ],
-      "average_score": 83,
-      "popularity": 339131,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx9756-QnUGwlwwnsuN.jpg",
-      "cover_source_url": "https://anilist.co/anime/9756",
-      "source_url": "https://anilist.co/anime/9756",
-      "related_work_id": "ceabb5e50c4b504fbf9f9afc1",
-      "related_work_slug": "star-4"
     },
     {
       "id": "ac6b5c61e7130dfd1fdf4e5bf",

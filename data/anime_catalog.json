@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:44:37.491240+00:00",
+  "generated_at": "2026-12-30T04:54:35.276947+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -11312,57 +11312,6 @@
       "related_work_slug": "w-90d6a720cf"
     },
     {
-      "id": "a9001cf1fb52b3d413f762dd1",
-      "slug": "hibike-euphonium",
-      "anilist_id": 20912,
-      "mal_id": 27989,
-      "title_ja": "響け！ユーフォニアム",
-      "title_romaji": "Hibike! Euphonium",
-      "title_en": "Sound! Euphonium",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "other",
-      "status": "finished",
-      "start_date": "2015-04-08",
-      "end_date": "2015-07-01",
-      "season": "spring",
-      "season_year": 2015,
-      "episode_count": 13,
-      "episode_duration_min": 24,
-      "studios": [
-        "Kyoto Animation"
-      ],
-      "main_cast": [
-        {
-          "character": "黄前久美子",
-          "voice_actor": "黒沢ともよ"
-        },
-        {
-          "character": "高坂麗奈",
-          "voice_actor": "安済知佳"
-        },
-        {
-          "character": "加藤葉月",
-          "voice_actor": "朝井彩加"
-        },
-        {
-          "character": "川島緑輝",
-          "voice_actor": "豊田萌絵"
-        }
-      ],
-      "average_score": 80,
-      "popularity": 156161,
-      "yuri_tag_rank": 65,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20912-SiiG4HPrjQlX.jpg",
-      "cover_source_url": "https://anilist.co/anime/20912",
-      "source_url": "https://anilist.co/anime/20912",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
       "id": "ab73796111b9203a479cc6789",
       "slug": "cutie-honey-universe",
       "anilist_id": 100814,
@@ -11729,6 +11678,57 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx6381-57sST6qDyFPD.jpg",
       "cover_source_url": "https://anilist.co/anime/6381",
       "source_url": "https://anilist.co/anime/6381",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
+      "id": "a9001cf1fb52b3d413f762dd1",
+      "slug": "hibike-euphonium",
+      "anilist_id": 20912,
+      "mal_id": 27989,
+      "title_ja": "響け！ユーフォニアム",
+      "title_romaji": "Hibike! Euphonium",
+      "title_en": "Sound! Euphonium",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "other",
+      "status": "finished",
+      "start_date": "2015-04-08",
+      "end_date": "2015-07-01",
+      "season": "spring",
+      "season_year": 2015,
+      "episode_count": 13,
+      "episode_duration_min": 24,
+      "studios": [
+        "Kyoto Animation"
+      ],
+      "main_cast": [
+        {
+          "character": "黄前久美子",
+          "voice_actor": "黒沢ともよ"
+        },
+        {
+          "character": "高坂麗奈",
+          "voice_actor": "安済知佳"
+        },
+        {
+          "character": "加藤葉月",
+          "voice_actor": "朝井彩加"
+        },
+        {
+          "character": "川島緑輝",
+          "voice_actor": "豊田萌絵"
+        }
+      ],
+      "average_score": 80,
+      "popularity": 156161,
+      "yuri_tag_rank": 63,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20912-SiiG4HPrjQlX.jpg",
+      "cover_source_url": "https://anilist.co/anime/20912",
+      "source_url": "https://anilist.co/anime/20912",
       "related_work_id": null,
       "related_work_slug": null
     },

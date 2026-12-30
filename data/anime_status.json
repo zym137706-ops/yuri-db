@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T04:54:35.288884+00:00",
+  "generated_at": "2026-12-30T07:40:15.764748+00:00",
   "source": "an_anilist",
-  "matched_works": 52,
+  "matched_works": 50,
   "matches": [
     {
       "work_id": "ceb82d175c46b7f8559bc5f10",
@@ -121,21 +121,6 @@
       "broadcast_end": "2026-09-29",
       "studio": "ROLL2",
       "source_url": "https://anilist.co/anime/187260",
-      "adaptation_source": "manga"
-    },
-    {
-      "work_id": "c7573b39178e7c44403d0b66d",
-      "work_slug": "w-cdf24065f7",
-      "anilist_id": 184321,
-      "title_native": "雨夜の月",
-      "status": "announced",
-      "our_status": "announced",
-      "format": "tv",
-      "episodes": null,
-      "broadcast_start": "2027-01-01",
-      "broadcast_end": null,
-      "studio": "CompTown",
-      "source_url": "https://anilist.co/anime/184321",
       "adaptation_source": "manga"
     },
     {
@@ -349,21 +334,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "c506959c2949ba96b18dabc25",
-      "work_slug": "w-506959c294",
-      "anilist_id": 159808,
-      "title_native": "ひきこまり吸血姫の悶々",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2023-10-07",
-      "broadcast_end": "2023-12-30",
-      "studio": "project No.9",
-      "source_url": "https://anilist.co/anime/159808",
-      "adaptation_source": "light_novel"
-    },
-    {
       "work_id": "c4d7b145f648dcd3a6e58757b",
       "work_slug": "w-b1e3e3e078",
       "anilist_id": 129193,
@@ -407,6 +377,21 @@
       "studio": "J.C.STAFF",
       "source_url": "https://anilist.co/anime/440",
       "adaptation_source": "original"
+    },
+    {
+      "work_id": "c506959c2949ba96b18dabc25",
+      "work_slug": "w-506959c294",
+      "anilist_id": 159808,
+      "title_native": "ひきこまり吸血姫の悶々",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2023-10-07",
+      "broadcast_end": "2023-12-30",
+      "studio": "project No.9",
+      "source_url": "https://anilist.co/anime/159808",
+      "adaptation_source": "light_novel"
     },
     {
       "work_id": "ca478c82ba3c36ab50129c500",
@@ -529,21 +514,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "c10b01b62b63b316e0e403703",
-      "work_slug": "w-10b01b62b6",
-      "anilist_id": 101351,
-      "title_native": "ハッピーシュガーライフ",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2018-07-14",
-      "broadcast_end": "2018-09-29",
-      "studio": "Ezo’la",
-      "source_url": "https://anilist.co/anime/101351",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "cefa18bd5a0238eaf39e15b85",
       "work_slug": "w-efa18bd5a0",
       "anilist_id": 21776,
@@ -556,6 +526,21 @@
       "broadcast_end": "2017-04-06",
       "studio": "Kyoto Animation",
       "source_url": "https://anilist.co/anime/21776",
+      "adaptation_source": "manga"
+    },
+    {
+      "work_id": "c10b01b62b63b316e0e403703",
+      "work_slug": "w-10b01b62b6",
+      "anilist_id": 101351,
+      "title_native": "ハッピーシュガーライフ",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2018-07-14",
+      "broadcast_end": "2018-09-29",
+      "studio": "Ezo’la",
+      "source_url": "https://anilist.co/anime/101351",
       "adaptation_source": "manga"
     },
     {
@@ -707,21 +692,6 @@
       "studio": "LIDENFILMS",
       "source_url": "https://anilist.co/anime/116287",
       "adaptation_source": "other"
-    },
-    {
-      "work_id": "ccbfdb54e0e24c04c45524967",
-      "work_slug": "w-4238aac837",
-      "anilist_id": 1629,
-      "title_native": "デビルマンレディー",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 26,
-      "broadcast_start": "1998-10-10",
-      "broadcast_end": "1999-05-08",
-      "studio": "TMS Entertainment",
-      "source_url": "https://anilist.co/anime/1629",
-      "adaptation_source": "manga"
     },
     {
       "work_id": "c387ae0b492b8d4e72077893d",

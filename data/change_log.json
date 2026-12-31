@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T04:58:43.998751+00:00",
-  "total": 1757,
-  "latest_run_entries": 0,
+  "generated_at": "2026-12-31T07:57:58.975304+00:00",
+  "total": 1761,
+  "latest_run_entries": 4,
   "entries": [
     {
       "entity_type": "work",
@@ -19329,6 +19329,50 @@
       "new_value": "announced",
       "source_id": "https://anilist.co/anime/184321",
       "detected_at": "2026-12-30T13:40:05.728700+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c03649c4b6646b5e1e7bebf15",
+      "work_id": "c03649c4b6646b5e1e7bebf15",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "「え、私がそっちなの！？」子犬系後輩彼女に食べられるカッコいい私",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-31T07:57:58.975304+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "ccbfdb54e0e24c04c45524967",
+      "work_id": "ccbfdb54e0e24c04c45524967",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "finished",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-31T07:57:58.975304+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c4711ea8c05e004d6fdeab7d8",
+      "work_id": "c4711ea8c05e004d6fdeab7d8",
+      "change_type": "created",
+      "field_name": null,
+      "old_value": null,
+      "new_value": "放課後のヒロコ",
+      "source_id": "AniList GraphQL API（第三者の作品DB）",
+      "detected_at": "2026-12-31T07:57:58.975304+00:00"
+    },
+    {
+      "entity_type": "work",
+      "entity_id": "c7573b39178e7c44403d0b66d",
+      "work_id": "c7573b39178e7c44403d0b66d",
+      "change_type": "updated",
+      "field_name": "anime_status",
+      "old_value": "announced",
+      "new_value": "none",
+      "source_id": null,
+      "detected_at": "2026-12-31T07:57:58.975304+00:00"
     }
   ]
 }

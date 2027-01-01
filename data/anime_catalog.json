@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:12:15.222753+00:00",
+  "generated_at": "2027-01-01T05:19:54.259242+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -5302,7 +5302,16 @@
       "studios": [
         "Ishikawa Pro"
       ],
-      "main_cast": [],
+      "main_cast": [
+        {
+          "character": "うろこ",
+          "voice_actor": "梓来有未"
+        },
+        {
+          "character": "るみな",
+          "voice_actor": "吉田瑠衣"
+        }
+      ],
       "average_score": null,
       "popularity": 102,
       "yuri_tag_rank": 79,
@@ -11335,6 +11344,73 @@
       "related_work_slug": null
     },
     {
+      "id": "a985b39e3d013f53e89e0862a",
+      "slug": "love-live-hasunosora-jogakuin-school-idol-club",
+      "anilist_id": 210157,
+      "mal_id": 63851,
+      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+      "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+      "title_en": null,
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "other",
+      "status": "announced",
+      "start_date": "2027-01-10",
+      "end_date": null,
+      "season": "winter",
+      "season_year": 2027,
+      "episode_count": 7,
+      "episode_duration_min": null,
+      "studios": [
+        "Sublimation"
+      ],
+      "main_cast": [
+        {
+          "character": "徒町小鈴",
+          "voice_actor": "葉山風花"
+        },
+        {
+          "character": "セラス 柳田 リリエンフェルト",
+          "voice_actor": "三宅美羽"
+        },
+        {
+          "character": "安養寺姫芽",
+          "voice_actor": "来栖りん"
+        },
+        {
+          "character": "百生吟子",
+          "voice_actor": "櫻井陽菜"
+        },
+        {
+          "character": "桂城泉",
+          "voice_actor": "進藤あまね"
+        },
+        {
+          "character": "錦上マイカ",
+          "voice_actor": "星宮じゅりあ"
+        },
+        {
+          "character": "令沢葵",
+          "voice_actor": "朝陽花菜"
+        },
+        {
+          "character": "紫輪みおん",
+          "voice_actor": "湯浅かなえ"
+        }
+      ],
+      "average_score": null,
+      "popularity": 1933,
+      "yuri_tag_rank": 65,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
+      "cover_source_url": "https://anilist.co/anime/210157",
+      "source_url": "https://anilist.co/anime/210157",
+      "related_work_id": null,
+      "related_work_slug": null
+    },
+    {
       "id": "a2953faef3056c4da1739a91d",
       "slug": "lycoris-recoil-friends-are-thieves-of-time",
       "anilist_id": 179706,
@@ -13815,73 +13891,6 @@
       "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx8917-mmUSOxFEQj3f.png",
       "cover_source_url": "https://anilist.co/anime/8917",
       "source_url": "https://anilist.co/anime/8917",
-      "related_work_id": null,
-      "related_work_slug": null
-    },
-    {
-      "id": "a985b39e3d013f53e89e0862a",
-      "slug": "love-live-hasunosora-jogakuin-school-idol-club",
-      "anilist_id": 210157,
-      "mal_id": 63851,
-      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
-      "title_romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
-      "title_en": null,
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "other",
-      "status": "announced",
-      "start_date": "2027-01-10",
-      "end_date": null,
-      "season": "winter",
-      "season_year": 2027,
-      "episode_count": 7,
-      "episode_duration_min": null,
-      "studios": [
-        "Sublimation"
-      ],
-      "main_cast": [
-        {
-          "character": "徒町小鈴",
-          "voice_actor": "葉山風花"
-        },
-        {
-          "character": "セラス 柳田 リリエンフェルト",
-          "voice_actor": "三宅美羽"
-        },
-        {
-          "character": "安養寺姫芽",
-          "voice_actor": "来栖りん"
-        },
-        {
-          "character": "百生吟子",
-          "voice_actor": "櫻井陽菜"
-        },
-        {
-          "character": "桂城泉",
-          "voice_actor": "進藤あまね"
-        },
-        {
-          "character": "錦上マイカ",
-          "voice_actor": "星宮じゅりあ"
-        },
-        {
-          "character": "令沢葵",
-          "voice_actor": "朝陽花菜"
-        },
-        {
-          "character": "紫輪みおん",
-          "voice_actor": "湯浅かなえ"
-        }
-      ],
-      "average_score": null,
-      "popularity": 1933,
-      "yuri_tag_rank": 60,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
-      "cover_source_url": "https://anilist.co/anime/210157",
-      "source_url": "https://anilist.co/anime/210157",
       "related_work_id": null,
       "related_work_slug": null
     },

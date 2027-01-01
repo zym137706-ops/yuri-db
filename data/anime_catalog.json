@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:30:19.802099+00:00",
+  "generated_at": "2027-01-01T21:35:19.712172+00:00",
   "source": "an_anilist",
   "endpoint": "https://graphql.anilist.co",
   "license_note": "AniList ToS: 非商用；禁止当数据存储/备份；禁止 hoarding。仅保留作品介绍所需字段。",
@@ -116,13 +116,13 @@
     {
       "page": 19,
       "status": "ok",
-      "items": 6,
-      "total": 906
+      "items": 5,
+      "total": 905
     }
   ],
-  "raw_fetched": 906,
+  "raw_fetched": 905,
   "dropped": {
-    "adult": 402,
+    "adult": 401,
     "non_jp": 17,
     "low_rank": 167,
     "no_title": 0
@@ -8471,6 +8471,57 @@
       "related_work_slug": "w-efa18bd5a0"
     },
     {
+      "id": "ac45b883a70e136d06e177822",
+      "slug": "hoshikuzu-telepath",
+      "anilist_id": 155419,
+      "mal_id": 53262,
+      "title_ja": "星屑テレパス",
+      "title_romaji": "Hoshikuzu Telepath",
+      "title_en": "Stardust Telepath",
+      "title_zh_tw": null,
+      "title_zh_cn": null,
+      "format": "tv",
+      "adaptation_source": "manga",
+      "status": "finished",
+      "start_date": "2023-10-09",
+      "end_date": "2023-12-25",
+      "season": "fall",
+      "season_year": 2023,
+      "episode_count": 12,
+      "episode_duration_min": 24,
+      "studios": [
+        "Studio Gokumi"
+      ],
+      "main_cast": [
+        {
+          "character": "小ノ星海果",
+          "voice_actor": "船戸ゆり絵"
+        },
+        {
+          "character": "明内ユウ",
+          "voice_actor": "深川芹亜"
+        },
+        {
+          "character": "雷門瞬",
+          "voice_actor": "青木志貴"
+        },
+        {
+          "character": "宝木遥乃",
+          "voice_actor": "永牟田萌"
+        }
+      ],
+      "average_score": 70,
+      "popularity": 26745,
+      "yuri_tag_rank": 76,
+      "is_adult": false,
+      "country_of_origin": "JP",
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155419-tPkRvXYb9ffC.png",
+      "cover_source_url": "https://anilist.co/anime/155419",
+      "source_url": "https://anilist.co/anime/155419",
+      "related_work_id": "cd51f5d991e269dcb4330d4d4",
+      "related_work_slug": "w-e5c3d06d11"
+    },
+    {
       "id": "ab5d97294b492e73f28b47cc1",
       "slug": "kidou-senshi-gundam-suisei-no-majo",
       "anilist_id": 139274,
@@ -8846,57 +8897,6 @@
       "source_url": "https://anilist.co/anime/161410",
       "related_work_id": null,
       "related_work_slug": null
-    },
-    {
-      "id": "ac45b883a70e136d06e177822",
-      "slug": "hoshikuzu-telepath",
-      "anilist_id": 155419,
-      "mal_id": 53262,
-      "title_ja": "星屑テレパス",
-      "title_romaji": "Hoshikuzu Telepath",
-      "title_en": "Stardust Telepath",
-      "title_zh_tw": null,
-      "title_zh_cn": null,
-      "format": "tv",
-      "adaptation_source": "manga",
-      "status": "finished",
-      "start_date": "2023-10-09",
-      "end_date": "2023-12-25",
-      "season": "fall",
-      "season_year": 2023,
-      "episode_count": 12,
-      "episode_duration_min": 24,
-      "studios": [
-        "Studio Gokumi"
-      ],
-      "main_cast": [
-        {
-          "character": "小ノ星海果",
-          "voice_actor": "船戸ゆり絵"
-        },
-        {
-          "character": "明内ユウ",
-          "voice_actor": "深川芹亜"
-        },
-        {
-          "character": "雷門瞬",
-          "voice_actor": "青木志貴"
-        },
-        {
-          "character": "宝木遥乃",
-          "voice_actor": "永牟田萌"
-        }
-      ],
-      "average_score": 70,
-      "popularity": 26745,
-      "yuri_tag_rank": 74,
-      "is_adult": false,
-      "country_of_origin": "JP",
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155419-tPkRvXYb9ffC.png",
-      "cover_source_url": "https://anilist.co/anime/155419",
-      "source_url": "https://anilist.co/anime/155419",
-      "related_work_id": "cd51f5d991e269dcb4330d4d4",
-      "related_work_slug": "w-e5c3d06d11"
     },
     {
       "id": "ab30cb4799432c0b32c1c880a",

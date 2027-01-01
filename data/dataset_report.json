@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:19:54.766242+00:00",
+  "generated_at": "2027-01-01T08:07:29.208646+00:00",
   "source_records": {
     "yurihime": 36,
     "galette": 4,
@@ -7,13 +7,13 @@
     "tongli_details": 24,
     "total_records": 64
   },
-  "works_total": 871,
+  "works_total": 872,
   "created_at_preserved": 871,
   "by_media_type": {
     "manga": 766,
-    "light_novel": 105
+    "light_novel": 106
   },
-  "anilist_created": 826,
+  "anilist_created": 827,
   "anilist_enriched": 11,
   "anilist_skipped_manga": 0,
   "anilist_dropped_duplicate_entries": 5,
@@ -21,12 +21,12 @@
   "ndl_label_set": 210,
   "by_status": {
     "ongoing": 148,
-    "completed": 713,
+    "completed": 714,
     "unknown": 10
   },
   "by_magazine": {
     "サンデーうぇぶり少年サンデーコミックス": 1,
-    "unknown": 624,
+    "unknown": 625,
     "IDコミックス. Yurihime comics": 30,
     "キャノプリCOMICS": 1,
     "ﾔﾝｸﾞｶﾞﾝｶﾞﾝｺﾐｯｸｽ": 1,
@@ -114,9 +114,9 @@
     "title_ja": 1.0,
     "authors": 0.992,
     "media_type": 1.0,
-    "publisher_ja": 0.2985,
+    "publisher_ja": 0.2982,
     "serialization_status": 0.9885,
-    "magazine_or_platform": 0.2836,
+    "magazine_or_platform": 0.2833,
     "sources": 1.0,
     "last_checked": 1.0
   },
@@ -133,20 +133,20 @@
       "last_checked": 1.0
     },
     "light_novel": {
-      "count": 105,
+      "count": 106,
       "title_ja": 1.0,
       "authors": 1.0,
       "media_type": 1.0,
-      "publisher_ja": 0.5714,
+      "publisher_ja": 0.566,
       "serialization_status": 1.0,
-      "magazine_or_platform": 0.5238,
+      "magazine_or_platform": 0.5189,
       "sources": 1.0,
       "last_checked": 1.0
     }
   },
   "publisher_ja_coverage_by_media_type": {
     "manga": 0.2611,
-    "light_novel": 0.5714
+    "light_novel": 0.566
   },
   "core_field_completeness_by_tier": {
     "curated": {
@@ -161,7 +161,7 @@
       "last_checked": 1.0
     },
     "catalogue": {
-      "count": 609,
+      "count": 610,
       "title_ja": 1.0,
       "authors": 0.9885,
       "media_type": 1.0,
@@ -173,26 +173,26 @@
     }
   },
   "extended_field_completeness": {
-    "volume_count_ja": 0.3594,
+    "volume_count_ja": 0.3601,
     "volume_count_zh_tw": 0.0195,
     "start_date": 0.961,
     "latest_chapter_label": 0.0034,
-    "chapter_count": 0.7991,
+    "chapter_count": 0.7993,
     "title_zh_tw": 0.0195,
-    "magazine_or_platform_active": 0.0402
+    "magazine_or_platform_active": 0.0401
   },
   "works_with_zh_tw_volumes": 17,
   "cross_language_linked": 14,
   "works_created_from_tw_catalogue": 10,
   "tw_records_without_original_title": 0,
-  "works_with_cover": 848,
+  "works_with_cover": 849,
   "works_with_title_zh_tw": 17,
   "works_with_title_zh_cn": 0,
-  "anime_matched": 52,
-  "works_with_anime": 52,
+  "anime_matched": 50,
+  "works_with_anime": 50,
   "ndl_volumes_added": 8,
   "works_with_ja_volumes": 15,
   "merges": [],
   "schema_errors": [],
-  "raw_files": 1507
+  "raw_files": 1537
 }

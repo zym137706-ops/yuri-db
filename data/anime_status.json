@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:35:19.724565+00:00",
+  "generated_at": "2027-01-02T04:49:50.823973+00:00",
   "source": "an_anilist",
   "matched_works": 52,
   "matches": [
@@ -574,21 +574,6 @@
       "adaptation_source": "manga"
     },
     {
-      "work_id": "cad4adcf77cdad0372a31af36",
-      "work_slug": "w-ad4adcf77c",
-      "anilist_id": 19429,
-      "title_native": "悪魔のリドル",
-      "status": "finished",
-      "our_status": "finished",
-      "format": "tv",
-      "episodes": 12,
-      "broadcast_start": "2014-04-04",
-      "broadcast_end": "2014-06-20",
-      "studio": "diomedéa",
-      "source_url": "https://anilist.co/anime/19429",
-      "adaptation_source": "manga"
-    },
-    {
       "work_id": "c45b607036d36a511d592e03c",
       "work_slug": "w-45b607036d",
       "anilist_id": 143270,
@@ -602,6 +587,21 @@
       "studio": "A-1 Pictures",
       "source_url": "https://anilist.co/anime/143270",
       "adaptation_source": "original"
+    },
+    {
+      "work_id": "cad4adcf77cdad0372a31af36",
+      "work_slug": "w-ad4adcf77c",
+      "anilist_id": 19429,
+      "title_native": "悪魔のリドル",
+      "status": "finished",
+      "our_status": "finished",
+      "format": "tv",
+      "episodes": 12,
+      "broadcast_start": "2014-04-04",
+      "broadcast_end": "2014-06-20",
+      "studio": "diomedéa",
+      "source_url": "https://anilist.co/anime/19429",
+      "adaptation_source": "manga"
     },
     {
       "work_id": "cbf8837f3ce52407bead6870c",
